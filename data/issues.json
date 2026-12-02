@@ -113,10 +113,226 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.11.30",
-      "period": "2026.11.29 08:00 ~ 2026.11.30 08:00",
-      "updatedAt": "2026.11.30 08:00 KST",
+      "latestDate": "2026.12.03",
+      "period": "2026.12.02 08:00 ~ 2026.12.03 08:00",
+      "updatedAt": "2026.12.03 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261203-1",
+          "date": "2026.12.03",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "이 대통령 '가석방 없는 무기형' 신속 추진 지시…흉악범 영구 격리",
+          "summary": "이재명 대통령이 1일 국무회의에서 흉악범을 영구 격리하는 '가석방 없는 무기형' 도입을 신속히 추진하라고 지시했다. 세종 중학교 흉기 피습 등 강력 사건이 이어진 것이 계기다.",
+          "why": "강력·이상동기 범죄가 잇따르며 국민 불안이 커졌다.",
+          "soWhat": "입법이 진행되면 무기형 수형자의 가석방 가능성이 사라지고 사형 대체 논쟁이 다시 커질 수 있다.",
+          "context": {
+            "background": "현재 무기형 수형자는 20년 이상 복역하면 가석방 대상이 될 수 있다. 법무부는 2023년 도입안을 입법예고했으나 국회에서 폐기됐다.",
+            "issueContext": "재범 차단 효과와 교화 기회 박탈·위헌 소지가 맞선다.",
+            "coreQuestion": "가석방 없는 무기형은 흉악범 재범을 막는 현실적 대안일까요, 과도한 형벌일까요?",
+            "resolution": "대통령 지시가 나왔을 뿐 법안은 아직 확정되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "세계일보",
+              "url": "https://www.segye.com/newsView/20261201516672"
+            }
+          ],
+          "related": {
+            "title": "[사설] 잇단 강력사건 국민 불안 흉악범 영구격리 속도 내나",
+            "source": "충청투데이",
+            "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241310",
+            "type": "반박"
+          },
+          "topics": [
+            "사형제",
+            "재범방지",
+            "법무부",
+            "흉악범",
+            "대통령"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-pol-20261203-2",
+          "date": "2026.12.03",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "825조 내년도 예산안 법정시한 내 국회 본회의 통과…미래대응기금 절충",
+          "summary": "국회가 2일 본회의에서 역대 최대 825조원 규모 내년도 예산안을 찬성 181표로 처리했다. 법정 처리 시한을 20여 분 남기고 여야가 미래대응기금을 절충했다.",
+          "why": "여야가 미래대응기금 재원과 운용 재량을 두고 막판 합의를 이뤘다.",
+          "soWhat": "확대 재정 아래 국채 발행 규모와 기금 운용 한도가 달라진다.",
+          "context": {
+            "background": "정부안은 대규모 기금을 통한 재정 확대를 담았고 국회 심의에서 쟁점이 됐다.",
+            "issueContext": "기금 규모와 정부의 지출 변경 재량을 어디까지 허용할지가 쟁점이었다.",
+            "coreQuestion": "대폭 늘어난 예산은 민생을 살릴까요, 재정 부담만 키울까요?",
+            "resolution": "국민의힘은 반대·기권 표결로 비판 입장을 유지했다."
+          },
+          "sources": [
+            {
+              "name": "SBS",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875090"
+            }
+          ],
+          "related": {
+            "title": "\"미래 약탈\" 외치고 4.1조 더 늘렸다…여야 '825조 수퍼예산' 통과",
+            "source": "네이트 뉴스",
+            "url": "https://m.news.nate.com/view/20261202n38985",
+            "type": "반박"
+          },
+          "topics": [
+            "예산",
+            "미래대응기금",
+            "국회",
+            "국채",
+            "재정"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261203-1",
+          "date": "2026.12.03",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "코스피 5거래일 연속 상승해 5348.86 마감…외국인 순매수",
+          "summary": "코스피가 2일 전 거래일보다 1.22% 오른 5348.86에 마감해 5거래일 연속 올랐다. 외국인이 순매수를 이끌었고 개인과 기관은 순매도했다.",
+          "why": "외국인 매수세와 미국 증시 강세, AI 밸류체인 반등이 겹쳤다.",
+          "soWhat": "미국 반도체 수출 규제 불확실성이 상승 폭을 좌우할 수 있다.",
+          "context": {
+            "background": "코스피는 14거래일 만에 5300선을 회복했다.",
+            "issueContext": "장중 5461까지 올랐다가 상승 폭을 일부 반납했다.",
+            "coreQuestion": "외국인 매수는 계속 이어질까요, 규제 변수에 꺾일까요?",
+            "resolution": "외국인 순매수액은 매체별 집계가 8056억~9570억원으로 갈린다."
+          },
+          "sources": [
+            {
+              "name": "폴리뉴스",
+              "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749820"
+            }
+          ],
+          "related": {
+            "title": "코스피, 외국인 9570억 순매수에 5일째 상승…5348.86 마감",
+            "source": "산경투데이",
+            "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64549",
+            "type": "다름"
+          },
+          "topics": [
+            "코스피",
+            "증시",
+            "외국인투자",
+            "반도체",
+            "환율"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261203-2",
+          "date": "2026.12.03",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "원·엔 환율 100엔당 820원대…19년 만에 최저",
+          "summary": "원·엔 재정환율이 2일 100엔당 824원대로 내려가 약 19년 만의 최저 수준을 기록했다. 원화 강세와 엔화 약세가 겹쳤다.",
+          "why": "반도체 수출 호조로 원화가 강한 반면 미·일 금리차와 일본 재정 우려로 엔화가 약하다.",
+          "soWhat": "일본 여행·구매 비용은 줄지만 일본은행의 12월 인상 여부가 변수다.",
+          "context": {
+            "background": "2024년 '슈퍼 엔저' 때도 850원대까지 내려간 바 있다.",
+            "issueContext": "일본 재무상은 필요시 단호한 조치를 시사했다.",
+            "coreQuestion": "엔화 약세는 일본은행 금리 인상으로 멈출까요, 이어질까요?",
+            "resolution": "원·달러는 1326.2원으로 보합 마감했다."
+          },
+          "sources": [
+            {
+              "name": "이투데이",
+              "url": "https://www.etoday.co.kr/news/view/2656098"
+            }
+          ],
+          "related": {
+            "title": "\"싸다고 샀는데 더 떨어졌다\"…엔화, 19년 만의 최저에도 반등은 '안갯속'",
+            "source": "시사통신",
+            "url": "https://www.sisats.com/news/articleView.html?idxno=317622",
+            "type": "반박"
+          },
+          "topics": [
+            "엔화",
+            "환율",
+            "일본은행",
+            "엔저",
+            "다카이치"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-oth-20261203-1",
+          "date": "2026.12.03",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "세종 중학교 흉기 피습 후속…교육부 학교 방문예약제 의무화 추진",
+          "summary": "교육부가 세종 중학교 흉기 피습 사건 이후 학교 방문 예약제 의무화와 전국 학교 출입관리 전수조사 등 대책을 2일 국회에 보고했다. 행정실 직원 1명이 숨졌다.",
+          "why": "전직 교육청 공무원이 학교에서 교직원에게 흉기를 휘두른 사건이 발생했다.",
+          "soWhat": "학교 출입 통제와 보안 인력이 전국적으로 강화될 전망이다.",
+          "context": {
+            "background": "기존 방문 예약제는 권고 사항이었다.",
+            "issueContext": "청와대는 교육부·경찰 합동 안전 TF 설치를 지시했다.",
+            "coreQuestion": "강화된 출입 통제는 학교 안전을 지킬 수 있을까요?",
+            "resolution": "대책은 대부분 추진·검토 단계다."
+          },
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202612011010034178"
+            }
+          ],
+          "related": {
+            "title": "교원단체들 \"세종 중학교 피습 사망 애도…학교 안전대책 마련 촉구\"(종합)",
+            "source": "노컷뉴스",
+            "url": "https://www.nocutnews.co.kr/news/6615183",
+            "type": "반박"
+          },
+          "topics": [
+            "학교",
+            "안전",
+            "교육",
+            "경찰",
+            "대책"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-oth-20261203-2",
+          "date": "2026.12.03",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "강릉 성산면 새벽 산불로 575명 대피…6시간 56분 만에 주불 진화",
+          "summary": "1일 새벽 강원 강릉 성산면에서 난 산불로 주민과 학생 575명이 대피했고 약 7시간 만에 주불이 잡혔다. 인명 피해는 확인되지 않았다.",
+          "why": "건조주의보와 강풍 속에서 주택 화재 불씨가 번진 것으로 추정된다.",
+          "soWhat": "겨울철 동해안 산불 경계가 더 강화될 전망이다.",
+          "context": {
+            "background": "동해안에는 건조특보가 이어지고 있다.",
+            "issueContext": "주택 화재와 산불의 인과 여부를 경찰·산림 당국이 확인 중이다.",
+            "coreQuestion": "주택 화재 불씨가 산불의 원인일까요, 별개의 원인일까요?",
+            "resolution": "피해 면적은 보도마다 30~38ha로 엇갈린다."
+          },
+          "sources": [
+            {
+              "name": "아시아경제",
+              "url": "https://view.asiae.co.kr/article/2026120109181460677"
+            }
+          ],
+          "related": {
+            "title": "강릉 성산면 산불로 주민 575명 대피…건조주의보 속 오전 강풍이 변수",
+            "source": "농민신문",
+            "url": "https://www.nongmin.com/article/20261201500038",
+            "type": "유사"
+          },
+          "topics": [
+            "산불",
+            "기상",
+            "재난",
+            "대피",
+            "경보"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261130-1",
           "date": "2026.11.30",
@@ -17550,10 +17766,154 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.11.30",
-      "period": "2026.11.29 08:00 ~ 2026.11.30 08:00",
-      "updatedAt": "2026.11.30 08:00 KST",
+      "latestDate": "2026.12.03",
+      "period": "2026.12.02 08:00 ~ 2026.12.03 08:00",
+      "updatedAt": "2026.12.03 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261203-1",
+          "date": "2026.12.03",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "슈머, 상원 민주당 원내대표 재선출…반 홀런 도전 격퇴",
+          "summary": "상원 민주당 의원총회가 1일 비밀투표에서 슈머를 38대 12로 재선출했다. 수십 년 만의 경합 선거였고 반 홀런 의원이 도전했다.",
+          "why": "중간선거 압승 뒤 진보 진영의 지도부 교체 요구가 커졌다.",
+          "soWhat": "슈머는 다음 의회 다수당 지도부를 맡지만 당내 불만은 남는다.",
+          "context": {
+            "background": "슈머는 현재 소수당 원내대표다.",
+            "issueContext": "일부 당선자가 반 홀런에게 투표했다고 밝혔다.",
+            "coreQuestion": "슈머 체제는 당내 불만을 잠재울 수 있을까요?",
+            "resolution": "투표 집계는 보도에 따라 기권 수가 다르다."
+          },
+          "sources": [
+            {
+              "name": "Fast Company",
+              "url": "https://www.fastcompany.com/91650851/congress-democrats-leadership-schumer-van-hollen-news-updates"
+            }
+          ],
+          "related": {
+            "title": "The Senators Who Voted for Van Hollen Over Schumer for Democratic Majority Leader",
+            "source": "TIME",
+            "url": "https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vote-democrats/",
+            "type": "반박"
+          },
+          "topics": [
+            "민주당",
+            "상원",
+            "선거",
+            "지도부",
+            "미국"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-pol-20261203-2",
+          "date": "2026.12.03",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "하원, 인허가 개혁 BAAJA 249대 176 통과…트럼프 서명 대기",
+          "summary": "하원이 1일 인허가 절차를 줄이는 초당적 법안을 249대 176으로 통과시켜 트럼프 대통령에게 넘겼다. 민주당 내부가 갈렸다.",
+          "why": "인허가 지연이 청정에너지와 화석연료 사업 모두의 걸림돌이라는 인식이 있었다.",
+          "soWhat": "환경 심사가 줄고 에너지·인프라 사업이 빨라질 수 있지만 환경 보호 약화 논란이 남는다.",
+          "context": {
+            "background": "상원은 11월 19일 62대 33으로 먼저 통과시켰다.",
+            "issueContext": "제프리스 등 민주당 지도부는 환경법 약화를 이유로 반대했다.",
+            "coreQuestion": "인허가 간소화는 에너지 전환을 앞당길까요, 환경 보호를 해칠까요?",
+            "resolution": "대통령 서명 여부가 남았다."
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja"
+            }
+          ],
+          "related": {
+            "title": "House passes permitting reform bill that divided Democrats",
+            "source": "Yahoo News",
+            "url": "https://www.yahoo.com/news/politics/articles/house-passes-permitting-reform-bill-231848695.html",
+            "type": "반박"
+          },
+          "topics": [
+            "규제",
+            "인프라",
+            "에너지",
+            "민주당",
+            "의회"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261203-1",
+          "date": "2026.12.03",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "미국 증시 혼조 마감…다우 상승·나스닥 하락, 엔비디아 약세",
+          "summary": "2일 미국 증시에서 다우는 0.63% 올랐고 S&P 500은 0.04% 내렸으며 나스닥은 0.45% 하락했다. 엔비디아 약세가 기술주를 눌렀다.",
+          "why": "자금이 기술주에서 헬스케어·유틸리티 등으로 이동했다.",
+          "soWhat": "기술주 변동성이 커지며 지수 방향성이 엇갈릴 수 있다.",
+          "context": {
+            "background": "전날 나스닥은 1.31% 올랐다.",
+            "issueContext": "S&P 500은 상승 종목이 하락 종목보다 많았다.",
+            "coreQuestion": "기술주 약세는 일시적 순환매일까요, 조정의 시작일까요?",
+            "resolution": "다우는 51,262.14에 마감했다."
+          },
+          "sources": [
+            {
+              "name": "InvestingLive",
+              "url": "https://investinglive.com/stocks/us-stocks-close-mixed-as-dow-rises-and-nasdaq-slips/"
+            }
+          ],
+          "related": {
+            "title": "S&P 500 Closes Nearly Flat as the Dow and Nasdaq Split Sharply",
+            "source": "24/7 Wall St.",
+            "url": "https://247wallst.com/cards/money-rotated-inside-the-market-the-dow-added-364-points-wh-gspc-market-bell-01m8w95bej9pdr49dcrybjgv7q",
+            "type": "유사"
+          },
+          "topics": [
+            "다우",
+            "나스닥",
+            "엔비디아",
+            "증시",
+            "미국"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261203-2",
+          "date": "2026.12.03",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "젠슨 황 의회 증언 후 엔비디아 주가 하락…중국 유입 인정 논란",
+          "summary": "젠슨 황이 약 11시간 비공개 증언에서 일부 엔비디아 칩이 중국으로 흘러갔음을 인정했다고 의원들이 밝혔고, 2일 주가가 하락했다. 황은 목요일 상원 공개 증언 예정이다.",
+          "why": "칩 밀수 수사와 수출통제 위반 의혹이 커졌다.",
+          "soWhat": "수출통제 강화 압력과 법적 리스크가 엔비디아에 커질 수 있다.",
+          "context": {
+            "background": "엔비디아는 모든 수출통제법을 준수했다고 밝혀 왔다.",
+            "issueContext": "법무부가 증인 자격으로 소환장을 보냈다고 보도됐다.",
+            "coreQuestion": "엔비디아는 중국 유입에 책임이 있을까요?",
+            "resolution": "낙폭은 보도마다 3~5%로 다르다."
+          },
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+            }
+          ],
+          "related": {
+            "title": "Jensen Huang's 11-Hour Congressional Marathon: Nvidia Shares Still Climb 2.7%",
+            "source": "BigGo Finance",
+            "url": "https://finance.biggo.com/news/a9a23cb8-5404-41be-ac5c-e0e7d712e4c4",
+            "type": "다름"
+          },
+          "topics": [
+            "엔비디아",
+            "수출통제",
+            "중국",
+            "AI",
+            "반도체"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261130-1",
           "date": "2026.11.30",
@@ -34656,10 +35016,154 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.11.30",
-      "period": "2026.11.29 08:00 ~ 2026.11.30 08:00",
-      "updatedAt": "2026.11.30 08:00 KST",
+      "latestDate": "2026.12.03",
+      "period": "2026.12.02 08:00 ~ 2026.12.03 08:00",
+      "updatedAt": "2026.12.03 08:00 KST",
       "issues": [
+        {
+          "id": "cn-pol-20261203-1",
+          "date": "2026.12.03",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "시진핑, 김정은과 회담…김 위원장 첫 국빈 방중",
+          "summary": "시진핑 주석이 1일 인민대회당에서 김정은 총비서와 회담했고 2일 차 모임을 가졌다. 중국 통신은 고위급 교류와 실무 협력 확대를 밝혔다.",
+          "why": "북·중이 고위급 교류와 협력 확대를 확인하려 했다.",
+          "soWhat": "미·중 경쟁 국면에서 북·중 밀착 신호로 읽힌다.",
+          "context": {
+            "background": "시진핑은 올해 6월 평양을 방문한 바 있다.",
+            "issueContext": "발표문에는 한반도 비핵화 언급이 없었다.",
+            "coreQuestion": "이번 회담은 북·중 관계의 새 국면일까요, 의례적 교류일까요?",
+            "resolution": "새로 체결된 협정은 공개되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "澎湃新闻",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34602845"
+            }
+          ],
+          "related": {
+            "title": "习近平会金正恩 分析认为北京拉拢朝鲜为“后特朗普时代”布局",
+            "source": "자유아시아방송",
+            "url": "https://www.rfa.org/mandarin/yataibaodao/2026/12/02/kim-xi-meeting-implication/",
+            "type": "다름"
+          },
+          "topics": [
+            "북한",
+            "시진핑",
+            "중국",
+            "외교",
+            "한반도"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-pol-20261203-2",
+          "date": "2026.12.03",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "영국, 런던 중국대사관 전기충격 무기 의혹에 주영 대사 초치",
+          "summary": "영국이 1일 런던 중국 공관 경비원이 시위대에 전기충격 무기를 들이댔다는 의혹으로 중국 대사를 불러들였다. 중국은 영국의 요구에 반대했다.",
+          "why": "경찰 수사에서 중국이 외교 면책 포기 요청을 거부했다.",
+          "soWhat": "영중 외교 갈등이 더 커질 수 있다.",
+          "context": {
+            "background": "경찰은 최근 두 건의 사건을 수사했다.",
+            "issueContext": "중국 외교부는 입장을 이미 전달했다고 밝혔다.",
+            "coreQuestion": "영국의 대응은 정당할까요, 중국의 반발이 맞을까요?",
+            "resolution": "중국 대사관 공식 반박 상세는 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "Washington Times",
+              "url": "https://www.washingtontimes.com/news/2026/dec/1/britain-summons-chinas-ambassador-alleged-use-stun-weapon-embassy/"
+            }
+          ],
+          "related": {
+            "title": "2026年12月2日外交部发言人毛宁主持例行记者会",
+            "source": "网易新闻",
+            "url": "https://www.163.com/news/article/LD5VV4OU0001899O.html",
+            "type": "반박"
+          },
+          "topics": [
+            "영국",
+            "중국",
+            "외교",
+            "보안",
+            "인권"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-eco-20261203-1",
+          "date": "2026.12.03",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "11월 중국 제조업 PMI 49.4%…두 달 연속 위축 구간",
+          "summary": "국가통계국은 11월 제조업 PMI가 49.4%로 전월보다 0.1포인트 올랐지만 기준선 50 아래라고 밝혔다. 생산지수는 50.5%로 확장 구간에 복귀했다.",
+          "why": "생산은 회복됐지만 신규 주문은 49.4%에 머물렀다.",
+          "soWhat": "내수 부진 속 수출과 첨단 제조업이 성장을 떠받칠 전망이다.",
+          "context": {
+            "background": "10월 PMI는 49.3%였다.",
+            "issueContext": "첨단 제조업 PMI는 50.9%였다.",
+            "coreQuestion": "중국 경기는 바닥을 다지는 중일까요, 정체일까요?",
+            "resolution": "민간 지표는 별도로 집계된다."
+          },
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/fortune/20261130/f80eb68d23444497ba9dc3eb2fd186ed/c.html"
+            }
+          ],
+          "related": {
+            "title": "China Manufacturing PMI Falls to 51.6 in November 2026",
+            "source": "IndexBox",
+            "url": "https://www.indexbox.io/blog/chinas-manufacturing-pmi-slips-to-516-in-november-as-orders-and-exports-lose-momentum/",
+            "type": "다름"
+          },
+          "topics": [
+            "PMI",
+            "제조업",
+            "중국",
+            "경기",
+            "수출"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-oth-20261203-1",
+          "date": "2026.12.03",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "중국, 리젠 1호로 톈강 시스템 01조 위성 발사",
+          "summary": "중국이 1일 리젠 1호 운반로켓으로 톈강 시스템 01조 위성을 예정 궤도에 올렸다. 리젠 1호의 17번째 비행이다.",
+          "why": "중국이 상업·위성 발사 횟수를 늘리고 있다.",
+          "soWhat": "위성 시스템 구축이 진행되며 발사 일정이 이어질 전망이다.",
+          "context": {
+            "background": "발사는 광둥 양장 인근 해상에서 이뤄졌다.",
+            "issueContext": "톈강 시스템의 구체적 용도는 보도문에 상세히 나오지 않았다.",
+            "coreQuestion": "톈강 위성 시스템은 어떤 역할을 맡게 될까요?",
+            "resolution": "발사는 성공했다고 발표됐다."
+          },
+          "sources": [
+            {
+              "name": "中新网",
+              "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740441.shtml"
+            }
+          ],
+          "related": {
+            "title": "我国成功发射天罡系统01组卫星",
+            "source": "人民网",
+            "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843727.html",
+            "type": "유사"
+          },
+          "topics": [
+            "위성",
+            "발사",
+            "우주",
+            "중국",
+            "항천"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-pol-20261130-1",
           "date": "2026.11.30",
@@ -50484,10 +50988,154 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.11.30",
-      "period": "2026.11.29 08:00 ~ 2026.11.30 08:00",
-      "updatedAt": "2026.11.30 08:00 KST",
+      "latestDate": "2026.12.03",
+      "period": "2026.12.02 08:00 ~ 2026.12.03 08:00",
+      "updatedAt": "2026.12.03 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261203-1",
+          "date": "2026.12.03",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "다카이치 총리, 소비세 감세·의원정수 삭감 법안 회기 내 성립 지시",
+          "summary": "다카이치 총리가 2일 자민당 간부에게 12일 회기 말까지 소비세 감세 관련 법안과 중의원 정수 삭감 법안 성립을 요청했다.",
+          "why": "회기 말이 열흘 남았다.",
+          "soWhat": "성립 여부에 따라 회기 연장 논쟁이 커질 수 있다.",
+          "context": {
+            "background": "회기 말은 12월 12일이다.",
+            "issueContext": "여당은 두 법안의 병행 심의를 원하고 야당은 신중 심의를 요구한다.",
+            "coreQuestion": "두 법안은 회기 안에 성립할 수 있을까요?",
+            "resolution": "성립은 아직 확정되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "新潟日報(共同通信)",
+              "url": "https://www.niigata-nippo.co.jp/articles/-/954085"
+            }
+          ],
+          "related": {
+            "title": "国会会期末へ 与党“2法案会期内成立を”野党“延長か判断を”",
+            "source": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261203de85369",
+            "type": "반박"
+          },
+          "topics": [
+            "소비세",
+            "정수삭감",
+            "다카이치",
+            "임시국회",
+            "자민당"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-pol-20261203-2",
+          "date": "2026.12.03",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "문과상 문책결의 4표 차 부결…총리 무소속 의원 '직접 전화' 논란",
+          "summary": "렌호 의원이 2일 다카이치 총리가 무소속 의원에게 문책결의안 반대를 직접 전화로 요청했다고 자민당이 인정했다고 밝혔다. 결의안은 4표 차로 부결됐다.",
+          "why": "세키 문과상의 정치자금 파티 문제가 배경이다.",
+          "soWhat": "야당의 문과상 책임 추궁이 이어질 전망이다.",
+          "context": {
+            "background": "결의안은 11월 27일 참의원에서 부결됐다.",
+            "issueContext": "자민당은 법적으로 문제없다는 입장으로 보도됐다.",
+            "coreQuestion": "총리의 직접 요청은 정치적으로 문제일까요?",
+            "resolution": "세키 문과상은 유임될 전망이다."
+          },
+          "sources": [
+            {
+              "name": "J-CAST",
+              "url": "https://www.j-cast.com/2026/12/02519524.html"
+            }
+          ],
+          "related": {
+            "title": "参院、文科相の問責決議案を否決 4票差、首相は続投させる構え",
+            "source": "共同通信(Yahoo!ニュース)",
+            "url": "https://news.yahoo.co.jp/articles/3a39b289f1ac41e06e889981aa702dbb04e79212",
+            "type": "유사"
+          },
+          "topics": [
+            "다카이치",
+            "자민당",
+            "입헌민주당",
+            "참의원",
+            "정치자금"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261203-1",
+          "date": "2026.12.03",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "우에다 일본은행 총재, 12월 금리 인상 시사",
+          "summary": "우에다 총재가 11월 30일 강연에서 다음 회의를 포함해 매 회의에서 적절히 판단하겠다며 12월 17~18일 금리 인상 가능성을 시사했다.",
+          "why": "물가 상승 경계감이 커졌다.",
+          "soWhat": "인상 시 정책금리가 약 1.5%가 될 전망이다.",
+          "context": {
+            "background": "일본은행은 단계적 금리 인상 중이다.",
+            "issueContext": "시장은 인상을 앞서 반영하나 재무성은 보류 옵션도 본다.",
+            "coreQuestion": "일본은행은 12월에 금리를 올릴까요, 보류할까요?",
+            "resolution": "결정은 12월 회의에서 나온다."
+          },
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/jp/news/articles/2026-11-30/TP5H7CKJH6V400"
+            }
+          ],
+          "related": {
+            "title": "【日銀総裁】政策判断へ思惑にじむ 市場は前のめり",
+            "source": "佐賀新聞",
+            "url": "https://www.saga-s.co.jp/articles/-/1841148",
+            "type": "다름"
+          },
+          "topics": [
+            "일본은행",
+            "금리",
+            "엔화",
+            "통화정책",
+            "물가"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261203-2",
+          "date": "2026.12.03",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "닛케이평균 5일 연속 상승…6만632엔 마감",
+          "summary": "2일 닛케이평균은 276.88엔 오른 6만632.73엔으로 마감해 5일 연속 올랐다. 오전에는 AI·반도체주가 올라 한때 6만1000엔을 넘었다.",
+          "why": "AI·반도체주 매수가 이어졌다.",
+          "soWhat": "상승 폭이 줄어 고점 부담이 보인다.",
+          "context": {
+            "background": "전날 종가는 6만355.85엔이었다.",
+            "issueContext": "오후에 상승 폭이 줄며 저가권에서 마감했다.",
+            "coreQuestion": "닛케이 상승세는 계속될까요?",
+            "resolution": "상승 폭은 +0.46%였다."
+          },
+          "sources": [
+            {
+              "name": "新潟日報(共同通信)",
+              "url": "https://www.niigata-nippo.co.jp/articles/-/953865"
+            }
+          ],
+          "related": {
+            "title": "日経平均サマリー（2日）",
+            "source": "OANDA",
+            "url": "https://www.oanda.jp/lab-education/market_news/mn_1046874_202612021753/",
+            "type": "유사"
+          },
+          "topics": [
+            "닛케이평균",
+            "증시",
+            "반도체",
+            "AI",
+            "일본"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261130-1",
           "date": "2026.11.30",
