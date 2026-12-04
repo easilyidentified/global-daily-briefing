@@ -113,10 +113,46 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.03",
-      "period": "2026.12.02 08:00 ~ 2026.12.03 08:00",
-      "updatedAt": "2026.12.03 08:00 KST",
+      "latestDate": "2026.12.04",
+      "period": "2026.12.03 08:00 ~ 2026.12.04 08:00",
+      "updatedAt": "2026.12.04 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261204-1",
+          "date": "2026.12.04",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "국회, 사상 최대 825조원 내년 예산안 처리…정부안보다 4.1조 순증",
+          "summary": "국회가 2일 밤 본회의에서 825조원 규모의 내년도 예산안을 재석 251명 중 찬성 181명으로 가결했다. 정부안(820조9000억원)보다 4조1000억원 늘었다.",
+          "why": "여야가 헌법이 정한 12월 2일 법정 시한 안에 합의 처리하면서 감액·증액 조정이 한꺼번에 이뤄졌다.",
+          "soWhat": "미래대응기금 지출 규모가 줄고 자체 변경 범위가 30%에서 20%로 좁아져, 내년 재정 집행과 국가채무 논쟁이 이어질 수 있다.",
+          "context": {
+            "background": "정부는 820조9000억원 규모 예산안을 제출했고 국회가 감액 6조2000억원, 증액 10조3000억원으로 수정했다.",
+            "issueContext": "예산 규모와 실세 지역구 사업 증액, 미래대응기금 통제 수준을 두고 평가가 갈린다.",
+            "coreQuestion": "사상 최대 예산 증액은 성장 회복을 위한 불가피한 선택일까요, 재정 부담을 키우는 선심성 확대일까요?",
+            "resolution": "예산안은 본회의를 통과해 확정됐다."
+          },
+          "sources": [
+            {
+              "name": "전자신문",
+              "url": "https://www.etnews.com/20261203000002"
+            }
+          ],
+          "related": {
+            "title": "수퍼예산 욕하더니…괴물예산 만든 국회",
+            "source": "네이트 뉴스",
+            "url": "https://m.news.nate.com/view/20261203n00342",
+            "type": "반박"
+          },
+          "topics": [
+            "예산",
+            "국회",
+            "미래대응기금",
+            "재정",
+            "정부예산"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261203-1",
           "date": "2026.12.03",
@@ -17766,10 +17802,45 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.03",
-      "period": "2026.12.02 08:00 ~ 2026.12.03 08:00",
-      "updatedAt": "2026.12.03 08:00 KST",
+      "latestDate": "2026.12.04",
+      "period": "2026.12.03 08:00 ~ 2026.12.04 08:00",
+      "updatedAt": "2026.12.04 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261204-1",
+          "date": "2026.12.04",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "슈머, 밴홀런 도전 뿌리치고 상원 민주당 대표 재선출",
+          "summary": "상원 민주당 의원단이 1일 비공개 투표에서 척 슈머 의원을 38대 12로 대표에 재선출했다. 크리스 밴홀런 의원의 도전을 막아냈다.",
+          "why": "중간선거 이후 다수당이 되는 민주당 내에서 세대교체 요구가 제기되며 이례적인 경쟁 투표가 열렸다.",
+          "soWhat": "슈머는 내년 상원 다수당 대표로서 건강보험·관세·행정부 감독을 우선 과제로 삼을 전망이다.",
+          "context": {
+            "background": "슈머는 수년간 상원 민주당을 이끌어 왔고 진보 단체들이 교체를 요구해 왔다.",
+            "issueContext": "당내 개혁 요구와 기존 지도부 유지 사이의 균열이 드러났다.",
+            "coreQuestion": "슈머 체제 유지는 안정을 위한 선택일까요, 변화 요구를 외면한 것일까요?",
+            "resolution": "슈머가 재선출됐고 두 사람은 당 단합을 약속했다."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
+            }
+          ],
+          "related": {
+            "title": "56% of Democratic Voters Wanted Schumer Out. Senate Democrats Voted 38–12 to Keep Him.",
+            "source": "Latin Times",
+            "url": "https://www.latintimes.com/56-democratic-voters-wanted-schumer-out-senate-democrats-voted-38-12-keep-him-602079",
+            "type": "반박"
+          },
+          "topics": [
+            "민주당",
+            "상원",
+            "지도부",
+            "중간선거"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261203-1",
           "date": "2026.12.03",
@@ -35016,10 +35087,46 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.03",
-      "period": "2026.12.02 08:00 ~ 2026.12.03 08:00",
-      "updatedAt": "2026.12.03 08:00 KST",
+      "latestDate": "2026.12.04",
+      "period": "2026.12.03 08:00 ~ 2026.12.04 08:00",
+      "updatedAt": "2026.12.04 08:00 KST",
       "issues": [
+        {
+          "id": "cn-pol-20261204-1",
+          "date": "2026.12.04",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "시진핑·김정은 베이징 정상회담…북한 지도자 44년 만의 국빈 방문",
+          "summary": "시진핑 주석이 12월 1일 베이징에서 김정은 북한 국무위원장과 회담했다. 북한 지도자의 중국 국빈 방문은 44년 만이며, 김 위원장은 4일 귀국했다.",
+          "why": "북중이 경제 협력과 국경 인프라 확충을 포함한 관계 강화를 과시하려는 의도로 보인다.",
+          "soWhat": "한반도 정세와 북핵 문제를 둘러싼 중국의 입장이 주목받게 됐다.",
+          "context": {
+            "background": "시 주석은 환영식과 회담에 이어 만찬을 열었다.",
+            "issueContext": "한국 대통령실은 중국의 반응이 북한의 핵보유국 지위 수용으로 읽혀서는 안 된다고 밝혔다.",
+            "coreQuestion": "북중 밀착은 한반도 대화의 계기가 될까요, 대북 제재 공조를 약화시킬까요?",
+            "resolution": "회담은 마무리됐고 김 위원장은 귀국했다."
+          },
+          "sources": [
+            {
+              "name": "신화망",
+              "url": "https://xinhuanet.com/politics/leaders/20261201/878a165d79c94905820b86613e5f8739/c.html"
+            }
+          ],
+          "related": {
+            "title": "Kim Jong-un meets Xi Jinping in Beijing on North Korea's first state visit in 44 years",
+            "source": "Korea JoongAng Daily",
+            "url": "https://www.koreajoongangdaily.com/korea/kim-jongun-meets-xi-jinping-in-beijing-on-north-koreas-first-state-visit-in-44-years/12999949",
+            "type": "유사"
+          },
+          "topics": [
+            "시진핑",
+            "북한",
+            "정상회담",
+            "한반도",
+            "북핵"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-pol-20261203-1",
           "date": "2026.12.03",
@@ -50988,10 +51095,45 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.03",
-      "period": "2026.12.02 08:00 ~ 2026.12.03 08:00",
-      "updatedAt": "2026.12.03 08:00 KST",
+      "latestDate": "2026.12.04",
+      "period": "2026.12.03 08:00 ~ 2026.12.04 08:00",
+      "updatedAt": "2026.12.04 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261204-1",
+          "date": "2026.12.04",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "일본 정부, 이재명 대통령 내년 1월 방일 정상회담 조율",
+          "summary": "일본 외무성 관계자가 3일 한국 대통령을 내년 1월 일본에서 맞는 방향으로 조율 중이라고 밝혔다. 일본 언론은 후쿠이현 온천 마을을 개최지로 보도했다.",
+          "why": "양국이 셔틀외교를 이어 가기로 해 정상 간 상호 방문 일정이 이어지고 있다.",
+          "soWhat": "다카이치 총리와 이 대통령의 회담은 한일관계와 대중국 공조 논의로 이어질 수 있다.",
+          "context": {
+            "background": "올해 1월 나라에서 정상회담이 열렸고 이후에도 셔틀외교가 이어졌다.",
+            "issueContext": "개최지와 일정은 아직 공식 확정되지 않았다.",
+            "coreQuestion": "한일 정상회담은 협력 심화로 이어질까요, 현안 확인에 그칠까요?",
+            "resolution": "양국 정부가 일정을 조율 중이다."
+          },
+          "sources": [
+            {
+              "name": "The Korea Times",
+              "url": "https://koreatimes.co.kr/foreignaffairs/20261203/japan-to-host-south-korean-president-in-january-tokyo"
+            }
+          ],
+          "related": {
+            "title": "Japanese Media: South Korea and Japan Arranging Summit in Fukui Hot Spring Town in Early January",
+            "source": "SBS News",
+            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008877438",
+            "type": "유사"
+          },
+          "topics": [
+            "한일관계",
+            "정상회담",
+            "다카이치",
+            "이재명"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261203-1",
           "date": "2026.12.03",
