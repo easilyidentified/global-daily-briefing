@@ -113,10 +113,84 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.04",
-      "period": "2026.12.03 08:00 ~ 2026.12.04 08:00",
-      "updatedAt": "2026.12.04 08:00 KST",
+      "latestDate": "2026.12.05",
+      "period": "2026.12.04 08:00 ~ 2026.12.05 08:00",
+      "updatedAt": "2026.12.05 08:00 KST",
       "issues": [
+        {
+          "id": "kr-eco-20261205-1",
+          "date": "2026.12.05",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "코스피 5.01% 급락한 5241.55 마감…코스닥 5.92%↓·양대 시장 매도 사이드카",
+          "summary": "4일 코스피가 276.72포인트(5.01%) 내린 5241.55에 마감해 6거래일 연속 상승이 끝났고, 코스닥도 5.92% 급락했다. 외국인이 코스피에서 약 9,579억 원을 순매도했고 두 시장 모두 오후에 매도 사이드카가 발동됐다.",
+          "why": "장 초반 반도체주 강세로 5,682까지 올랐다가 오후 들어 AI 투자심리가 급격히 꺾이며 대형 반도체주 중심으로 매물이 쏟아졌다.",
+          "soWhat": "AI·반도체 쏠림이 큰 국내 증시는 해외 AI 관련 뉴스에 변동성이 더 커질 수 있고, 원/달러 환율은 1,322.7원으로 소폭 올랐다.",
+          "context": {
+            "background": "코스피는 11월 26일부터 상승세를 이어 오며 5,500선을 넘어섰고 삼성전자·SK하이닉스 비중이 매우 높다.",
+            "issueContext": "삼성전자(-6.07%)와 SK하이닉스(-6.28%)가 크게 하락했고, 하락 종목이 상승 종목의 6배 가까이 됐다.",
+            "coreQuestion": "이번 급락은 일시적 조정일까요, AI 투자 열기가 식는 신호일까요?",
+            "resolution": "5일 현재 추가 반등 여부는 확인되지 않았고, 시장은 AI 관련 후속 보도와 외국인 수급을 주시하고 있다."
+          },
+          "sources": [
+            {
+              "name": "서울신문",
+              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500201"
+            }
+          ],
+          "related": {
+            "title": "[마감시황] 오픈AI발 충격에 한국 증시 급락…코스피 5.01%·코스닥 5.92% 하락",
+            "source": "비즈니스코리아",
+            "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282980",
+            "type": "다름"
+          },
+          "topics": [
+            "코스피",
+            "코스닥",
+            "사이드카",
+            "반도체",
+            "외국인",
+            "환율",
+            "오픈AI"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-oth-20261205-1",
+          "date": "2026.12.05",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "교육부, 범죄 피해자 근무 학교에 가해자 접근금지 추진…부교육감 긴급 화상회의",
+          "summary": "교육부가 4일 16개 시도교육청 부교육감과 긴급 화상회의를 열고 범죄 가해자가 피해자 근무 학교에 접근하지 못하게 하는 방안을 추진한다고 밝혔다. 학교·교육청·경찰 간 정보 공유와 공동 대응 비상체계도 구축하기로 했다.",
+          "why": "학교 현장의 안전 우려가 커지면서 교육부가 후속 대책을 서두르고 있다.",
+          "soWhat": "교사 등 학교 구성원이 가해자 접근 위험에서 법적으로 보호받는 장치가 마련될 가능성이 커졌다.",
+          "context": {
+            "background": "최근 학교 내 흉기 피습 사건으로 학교 안전에 대한 사회적 관심이 높아졌다.",
+            "issueContext": "기존 제도에는 피해자 근무지인 학교에 대한 가해자 접근을 막는 명시적 장치가 부족하다는 지적이 있다.",
+            "coreQuestion": "접근금지 조치는 학교 안전을 실질적으로 높일 수 있을까요?",
+            "resolution": "교육부는 관계 기관과 협의해 구체적인 접근금지 방안과 비상체계를 마련할 계획이다."
+          },
+          "sources": [
+            {
+              "name": "세계일보",
+              "url": "https://www.segye.com/newsView/20261204514535"
+            }
+          ],
+          "related": {
+            "title": "교육부, 범죄 가해자 피해자 근무 학교 접근금지 방안 추진(종합)",
+            "source": "서플(연합뉴스)",
+            "url": "https://supple.kr/news/cmx8sltaq49if134or9vn6nk9",
+            "type": "유사"
+          },
+          "topics": [
+            "교육",
+            "학교",
+            "안전",
+            "경찰",
+            "재범방지"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261204-1",
           "date": "2026.12.04",
@@ -17802,10 +17876,85 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.04",
-      "period": "2026.12.03 08:00 ~ 2026.12.04 08:00",
-      "updatedAt": "2026.12.04 08:00 KST",
+      "latestDate": "2026.12.05",
+      "period": "2026.12.04 08:00 ~ 2026.12.05 08:00",
+      "updatedAt": "2026.12.05 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261205-1",
+          "date": "2026.12.05",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "트럼프, 새 엡스타인 파일 공개법 서명 여부 즉답 피해…'아직 책상에 안 왔다'",
+          "summary": "트럼프 대통령이 4일 하원(419대 4)과 상원(만장일치)을 통과한 제2 엡스타인 파일 투명성법에 서명할지 밝히지 않았다. 그는 법안이 아직 자신의 책상에 오지 않았다고만 말했다.",
+          "why": "2025년 11월 서명된 첫 법에도 법무부가 공개한 파일 상당수가 가려져 미공개분이 약 250만 건 남아 있다.",
+          "soWhat": "서명하면 피해자 등이 불법 은폐·삭제된 기록을 두고 법무장관을 상대로 소송할 수 있게 되고, 서명하지 않으면 정치적 부담이 커진다.",
+          "context": {
+            "background": "첫 엡스타인 파일법은 2025년 11월 트럼프가 서명해 발효됐다.",
+            "issueContext": "법무부는 300만 건 넘는 파일을 공개했지만 다수가 크게 가려졌고 백악관은 피해자 보호 때문이라고 설명한다.",
+            "coreQuestion": "트럼프는 새 법에 서명할까요, 거부할까요?",
+            "resolution": "백악관은 다른 법안처럼 검토하겠다는 입장이며, 법안이 도착하면 대통령은 일요일을 제외한 10일 안에 서명·거부를 정해야 한다."
+          },
+          "sources": [
+            {
+              "name": "알자지라",
+              "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill"
+            }
+          ],
+          "related": {
+            "title": "Trump says Epstein bill hasn't reached his desk",
+            "source": "워싱턴 이그재미너",
+            "url": "https://www.washingtonexaminer.com/news/white-house/4822971/trump-jeffrey-epstein-bill/",
+            "type": "유사"
+          },
+          "topics": [
+            "트럼프",
+            "상원",
+            "의회",
+            "법무부",
+            "법안",
+            "엡스타인"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-pol-20261205-2",
+          "date": "2026.12.05",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "트럼프, 인허가 개혁법 BAAJA 서명…환경단체 '역대 최대 환경 규제 후퇴' 반발",
+          "summary": "트럼프 대통령이 3일 초당적 인허가 개혁법(BAAJA)에 서명했다. 백악관은 1조 5천억 달러 투자 효과를 내세웠지만 환경단체와 민주당 일부는 환경 규제 후퇴라며 반발한다.",
+          "why": "에너지·인프라·AI 데이터센터 사업의 승인이 오래 걸린다는 불만에 여야가 타협해 법안이 처리됐다.",
+          "soWhat": "환경영향평가와 소송 절차가 제한되어 에너지·인프라 사업 속도가 빨라지지만 환경 분쟁이 커질 수 있다. 트럼프는 서명하며 취소됐던 키스톤XL 송유관의 완공 가능성도 언급했다.",
+          "context": {
+            "background": "하원이 249대 176으로 이 법을 통과시켜 대통령 서명만 남아 있었다.",
+            "issueContext": "법은 환경영향평가 기한(1년·2년)은 유지하되 인허가 관련 소송과 검토 범위를 제한한다.",
+            "coreQuestion": "속도 경쟁을 위해 환경 심사를 줄이는 것이 바람직할까요?",
+            "resolution": "법이 발효됐고, 향후 개별 사업 승인과 소송 대응이 쟁점이 된다."
+          },
+          "sources": [
+            {
+              "name": "악시오스",
+              "url": "https://www.axios.com/2026/12/03/trump-signs-energy-bill-fossil-fuels-renewables-climate"
+            }
+          ],
+          "related": {
+            "title": "What does the permitting bill Trump is signing actually change?",
+            "source": "더 메리 수",
+            "url": "https://www.themarysue.com/white-house-says-a-bipartisan-permitting-bill-trump-is-signing-could-unlock-1-5-trillion-a-top-house-democrat-warns-its-an-environmental-rollback/",
+            "type": "반박"
+          },
+          "topics": [
+            "트럼프",
+            "법안",
+            "규제",
+            "환경",
+            "에너지",
+            "데이터센터",
+            "인허가"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261204-1",
           "date": "2026.12.04",
@@ -35087,10 +35236,48 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.04",
-      "period": "2026.12.03 08:00 ~ 2026.12.04 08:00",
-      "updatedAt": "2026.12.04 08:00 KST",
+      "latestDate": "2026.12.05",
+      "period": "2026.12.04 08:00 ~ 2026.12.05 08:00",
+      "updatedAt": "2026.12.05 08:00 KST",
       "issues": [
+        {
+          "id": "cn-pol-20261205-1",
+          "date": "2026.12.05",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "중국 외교부, 투스크 폴란드 총리 12월 7~9일 공식 방중 발표",
+          "summary": "중국 외교부가 4일 정례브리핑에서 투스크 폴란드 총리가 리창 총리 초청으로 7~9일 중국을 공식 방문한다고 밝혔다. 시진핑 주석과 리창 총리, 자오러지 상무위원장이 각각 면담·회담할 예정이다.",
+          "why": "2026년이 중국·폴란드 포괄적 전략 동반자 관계 10주년이어서 고위급 교류를 이어가려는 의도다.",
+          "soWhat": "중국은 유럽 내 협력 고리를 넓히고, 폴란드는 우크라이나 문제 등에서 중국의 입장을 가늠할 기회로 삼을 수 있다.",
+          "context": {
+            "background": "폴란드는 중국과 가장 먼저 수교하고 일대일로 협력 문서에 일찍 서명한 국가다.",
+            "issueContext": "폴란드 총리의 방중은 2017년 이후 처음이라는 보도가 있다.",
+            "coreQuestion": "이번 방중은 중·폴 관계를 실질 협력으로 이끌까요, 안보 이견만 확인할까요?",
+            "resolution": "방문은 7일부터 시작되며 구체적 합의는 아직 나오지 않았다."
+          },
+          "sources": [
+            {
+              "name": "소후닷컴(중국 외교부 발표)",
+              "url": "https://www.sohu.com/a/1110418958_121443915"
+            }
+          ],
+          "related": {
+            "title": "Tusk odwiedzi Pekin. Pierwsza wizyta polskiego premiera od 2017 roku",
+            "source": "Defence24",
+            "url": "https://defence24.pl/polityka-obronna/tusk-odwiedzi-pekin-pierwsza-wizyta-polskiego-premiera-od-2017-roku",
+            "type": "다름"
+          },
+          "topics": [
+            "중국",
+            "폴란드",
+            "외교",
+            "시진핑",
+            "리창",
+            "우크라이나",
+            "일대일로"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-pol-20261204-1",
           "date": "2026.12.04",
@@ -51095,10 +51282,46 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.04",
-      "period": "2026.12.03 08:00 ~ 2026.12.04 08:00",
-      "updatedAt": "2026.12.04 08:00 KST",
+      "latestDate": "2026.12.05",
+      "period": "2026.12.04 08:00 ~ 2026.12.05 08:00",
+      "updatedAt": "2026.12.05 08:00 KST",
       "issues": [
+        {
+          "id": "jp-eco-20261205-1",
+          "date": "2026.12.05",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "닛케이평균 1665엔 급락한 5만9944엔…7거래일 만에 반락, 6만엔 선 붕괴",
+          "summary": "4일 닛케이평균이 1,665.17엔 내린 59,944.73엔에 마감해 7거래일 만에 반락하며 11월 27일 이후 처음 6만엔 아래로 내려왔다. 낮 무렵 오픈AI 매출이 내부 목표에 못 미친다는 보도가 나오자 반도체·AI 관련주가 팔렸다.",
+          "why": "오픈AI 실적 우려가 AI 투자 열기에 찬물을 끼얹으며 반도체·AI주 매도로 이어졌다.",
+          "soWhat": "AI 관련주 비중이 큰 일본 증시는 오픈AI 등 해외 AI 뉴스에 민감하게 흔들릴 수 있다.",
+          "context": {
+            "background": "닛케이평균은 6거래일 연속 올라 6만 엔대를 이어 오고 있었다.",
+            "issueContext": "아침에는 62,158엔까지 올랐다가 일중 변동폭이 2,409엔에 달했다.",
+            "coreQuestion": "이번 하락은 AI 랠리의 분기점일까요, 일시적 조정일까요?",
+            "resolution": "5일 현재 후속 반등 여부는 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "요미우리(인포시크)",
+              "url": "https://news.infoseek.co.jp/article/yomiuri_20261204_gyt1t00224/"
+            }
+          ],
+          "related": {
+            "title": "日経平均が6万円割れ、1,665円安 オープンAI報道でAI・半導体株に売り",
+            "source": "OANDA증권",
+            "url": "https://www.oanda.jp/lab-education/market_news/20261204_nikkei_60000_drop/",
+            "type": "유사"
+          },
+          "topics": [
+            "닛케이평균",
+            "반도체",
+            "오픈AI",
+            "주가",
+            "급락"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261204-1",
           "date": "2026.12.04",
