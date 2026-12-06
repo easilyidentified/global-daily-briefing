@@ -113,10 +113,85 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.05",
-      "period": "2026.12.04 08:00 ~ 2026.12.05 08:00",
-      "updatedAt": "2026.12.05 08:00 KST",
+      "latestDate": "2026.12.06",
+      "period": "2026.12.05 08:00 ~ 2026.12.06 08:00",
+      "updatedAt": "2026.12.06 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261206-1",
+          "date": "2026.12.06",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "국민의힘 장동혁, 구미 규탄대회서 '이재명은 주적'…대통령 재판 재개 요구",
+          "summary": "장동혁 국민의힘 대표가 6일 경북 구미 규탄대회에서 이재명 대통령을 '내란 우두머리'라 부르며 대통령 관련 재판 재개를 요구했다. 민주당은 장외집회 대신 국회에 복귀하라고 맞받았다.",
+          "why": "여당이 조희대 대법원장 탄핵과 '조작기소 특검'을 밀어붙이자 국민의힘이 이를 사법 독립 침해로 규정하고 장외 투쟁에 나섰다.",
+          "soWhat": "여야 대치가 길어지면 탄핵·특검 관련 국회 일정이 더 경색될 수 있다.",
+          "context": {
+            "background": "국민의힘은 사법 독립을 내세워 대통령 재판 재개와 탄핵 중단을 요구해 왔다.",
+            "issueContext": "민주당은 특검에 문제가 있으면 국회에서 따지라며 국민의힘의 국회 복귀를 촉구하고 있다.",
+            "coreQuestion": "장외 투쟁과 국회 논의 중 어느 쪽이 갈등 해소에 도움이 될까요?",
+            "resolution": "6일 현재 국민의힘의 국회 복귀나 탄핵 표결 일정은 검색 결과에서 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "디지털타임스",
+              "url": "https://www.dt.co.kr/article/12099140"
+            }
+          ],
+          "related": {
+            "title": "與 \"국민의힘, 장외집회에 쏟는 열의의 반만이라도 민생에 쏟아야\"",
+            "source": "뉴스핌",
+            "url": "https://www.newspim.com/news/view/20261206000014",
+            "type": "반박"
+          },
+          "topics": [
+            "국민의힘",
+            "민주당",
+            "장동혁",
+            "특검",
+            "조희대",
+            "탄핵",
+            "장외투쟁"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261206-1",
+          "date": "2026.12.06",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "5,700 넘보던 코스피 하루 만에 5,200선…FOMC·AI 불확실성이 반등 시험대",
+          "summary": "4일 5%대 급락으로 5,200선까지 밀린 코스피가 다음 주 반등을 시험받는다. 전문가들은 8~9일 FOMC 이후 금리와 AI 불확실성이 해소되는지가 관건이라고 본다.",
+          "why": "WSJ가 오픈AI 매출이 4분기 내부 목표를 20%가량 밑돈다고 보도하면서 AI·반도체 쏠림 장세가 흔들렸다.",
+          "soWhat": "AI·반도체 비중이 큰 국내 증시는 FOMC 결과와 해외 AI 뉴스에 변동성이 커질 수 있다.",
+          "context": {
+            "background": "코스피는 6거래일 연속 상승하며 5,600선까지 올랐고 외국인이 대규모로 순매수해 왔다.",
+            "issueContext": "4일 외국인이 정오 이후 순매도로 돌아서며 대형 반도체주 중심으로 매물이 쏟아졌다.",
+            "coreQuestion": "이번 급락 뒤 코스피는 V자로 반등할까요, 조정이 이어질까요?",
+            "resolution": "6일 현재 다음 주 반등 여부는 확인되지 않았고 시장은 FOMC 결과를 기다리고 있다."
+          },
+          "sources": [
+            {
+              "name": "서울경제",
+              "url": "https://m.sedaily.com/article/20123158"
+            }
+          ],
+          "related": {
+            "title": "오픈AI 악재에 코스피 급락…V자 반등이냐 일시적 반등이냐",
+            "source": "진일보",
+            "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089993",
+            "type": "유사"
+          },
+          "topics": [
+            "코스피",
+            "반도체",
+            "오픈AI",
+            "외국인",
+            "연준",
+            "증시"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-eco-20261205-1",
           "date": "2026.12.05",
@@ -17876,10 +17951,84 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.05",
-      "period": "2026.12.04 08:00 ~ 2026.12.05 08:00",
-      "updatedAt": "2026.12.05 08:00 KST",
+      "latestDate": "2026.12.06",
+      "period": "2026.12.05 08:00 ~ 2026.12.06 08:00",
+      "updatedAt": "2026.12.06 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261206-1",
+          "date": "2026.12.06",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "하원의원 38명, 트럼프에 위트코프 특사 우크라이나 협상서 교체 요구",
+          "summary": "초당적 하원의원 38명이 트럼프 대통령과 루비오 장관에게 스티브 위트코프 특사를 우크라이나 평화협상에서 빼고 직업 외교관으로 교체하라는 서한을 보냈다. 서한은 러시아의 침략에 보상하는 합의가 있어서는 안 된다고 밝혔다.",
+          "why": "위트코프가 크렘린에 우호적이라는 우려가 의회에서 제기돼 왔다.",
+          "soWhat": "교체 여부에 따라 미국의 우크라이나 협상 방향과 유럽 동맹의 신뢰가 달라질 수 있다.",
+          "context": {
+            "background": "위트코프와 재러드 쿠슈너는 러시아·우크라이나와의 3자 회담 등 협상을 이끌어 왔다.",
+            "issueContext": "3일 두 특사는 유럽 안보보좌관들을 워싱턴에서 만났고 참석자들은 생산적이었다고 평가했다.",
+            "coreQuestion": "협상을 이끌 인물을 바꾸는 것이 평화 합의에 도움이 될까요?",
+            "resolution": "백악관은 두 특사의 역할을 칭찬했고, 실제 진전이 있었는지는 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "키이우 인디펜던트",
+              "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/"
+            }
+          ],
+          "related": {
+            "title": "Ukraine peace talks in Washington bring optimism but no details",
+            "source": "EU Perspectives",
+            "url": "https://euperspectives.eu/2026/12/trump-envoys-european-advisers-ukraine-peace-talks/",
+            "type": "다름"
+          },
+          "topics": [
+            "트럼프",
+            "우크라이나",
+            "러시아",
+            "의회",
+            "외교",
+            "위트코프"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261206-1",
+          "date": "2026.12.06",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "미국 11월 고용 6,000명 감소…실업률 4.0%, 12월 FOMC 앞두고 금리 전망 엇갈려",
+          "summary": "미국 11월 비농업 고용이 6,000명 줄어 예상치(약 8만 명 증가)를 크게 밑돌았다. 실업률은 경제활동참가율 하락 영향으로 4.1%에서 4.0%로 내렸고 9~10월 수치도 7만8천 명 하향 수정됐다.",
+          "why": "고용 증가세가 둔화된 가운데 이전 두 달치가 아래로 수정됐다.",
+          "soWhat": "8~9일 FOMC 결과에 따라 금리와 증시 방향이 갈릴 수 있다.",
+          "context": {
+            "background": "연준은 12월 회의를 앞두고 인상 가능성이 거론돼 왔다.",
+            "issueContext": "언론마다 이번 지표가 금리 인상을 막을지 여부를 다르게 해석한다.",
+            "coreQuestion": "고용 부진은 연준의 12월 결정을 바꿀까요?",
+            "resolution": "연준의 결정은 8~9일 회의에서 나올 예정이다."
+          },
+          "sources": [
+            {
+              "name": "데저렛 뉴스",
+              "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
+            }
+          ],
+          "related": {
+            "title": "November jobs report shows -6,000 payrolls, unemployment at 4%",
+            "source": "하우징와이어",
+            "url": "https://www.housingwire.com/articles/november-jobs-report-fed/",
+            "type": "다름"
+          },
+          "topics": [
+            "고용",
+            "실업률",
+            "연준",
+            "금리",
+            "통화정책",
+            "인플레이션"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261205-1",
           "date": "2026.12.05",
@@ -35236,10 +35385,46 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.05",
-      "period": "2026.12.04 08:00 ~ 2026.12.05 08:00",
-      "updatedAt": "2026.12.05 08:00 KST",
+      "latestDate": "2026.12.06",
+      "period": "2026.12.05 08:00 ~ 2026.12.06 08:00",
+      "updatedAt": "2026.12.06 08:00 KST",
       "issues": [
+        {
+          "id": "cn-pol-20261206-1",
+          "date": "2026.12.06",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "신화, 이와야 전 외상 '일중관계 악화의 최초 원인은 일본' 발언 부각",
+          "summary": "신화통신이 일본 자민당 이와야 다케시 전 외상의 발언을 인용해 일본이 중일관계 악화의 책임을 져야 한다는 중국 측 논조로 보도했다. 이와야는 4일 강연에서 다카이치 총리의 대만 관련 국회 답변을 겨냥해 '최초의 원인이 일본에 있었던 것은 사실'이라 했다.",
+          "why": "중국은 일본 내부에서 나온 비판을 중일 갈등의 책임이 일본에 있다는 주장의 근거로 활용한다.",
+          "soWhat": "중일 대화 재개 여부와 양국 여론에 영향을 줄 수 있다.",
+          "context": {
+            "background": "다카이치 총리는 지난해 11월 대만 유사시가 존립위기사태가 될 수 있다는 취지로 답변했다.",
+            "issueContext": "이와야는 대화의 문을 열어두는 데서 나아가 문을 두드리려는 노력이 필요하다고 말했다.",
+            "coreQuestion": "일본 내부의 이런 발언이 양국 관계 개선의 계기가 될까요, 중국의 선전에 쓰일 뿐일까요?",
+            "resolution": "일본 정부의 새 공식 발표나 중국 측 추가 조치는 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "신화망(新华网)",
+              "url": "https://www.news.cn/world/20261205/a0be76320eea44d3b8837460cd0190bb/c.html"
+            }
+          ],
+          "related": {
+            "title": "岩屋氏、中国の高市首相冷遇に「大国らしからぬ」 習近平氏の理念「ごもっともだが…」",
+            "source": "산케이신문(야후 재전재)",
+            "url": "https://news.yahoo.co.jp/articles/ba483ce0e9863fde41c9adfcea83ee77169e47cf",
+            "type": "다름"
+          },
+          "topics": [
+            "중국",
+            "일본",
+            "중일관계",
+            "대만",
+            "외교"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-pol-20261205-1",
           "date": "2026.12.05",
@@ -51282,10 +51467,84 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.05",
-      "period": "2026.12.04 08:00 ~ 2026.12.05 08:00",
-      "updatedAt": "2026.12.05 08:00 KST",
+      "latestDate": "2026.12.06",
+      "period": "2026.12.05 08:00 ~ 2026.12.06 08:00",
+      "updatedAt": "2026.12.06 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261206-1",
+          "date": "2026.12.06",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "참원 자민·입헌, 소비세 감세법안 7일 총리 출석 질의 합의",
+          "summary": "참의원 자민당과 입헌민주당 국회대책위원장이 소비세 감세 법안을 두고 7일 다카이치 총리를 출석시켜 질의하기로 합의했다. 회기 말은 12일이다.",
+          "why": "여당은 회기 안 성립을 목표로 하고 야당은 총리 책임 추궁과 신중한 심의를 요구한다.",
+          "soWhat": "7일 질의 이후 법안 성립 여부와 회기 연장(18~20일 거론) 가능성이 갈린다.",
+          "context": {
+            "background": "법안은 식료품 소비세를 2027년 4월부터 2년간 1%로 낮추는 내용으로 중의원을 통과했다.",
+            "issueContext": "여당은 의원정수 삭감 법안과 병행 심의를 원하지만 야당 6당은 병행 심의를 인정하지 않는다.",
+            "coreQuestion": "소비세 감세와 정수 삭감 법안은 회기 안에 모두 성립할까요?",
+            "resolution": "7일 질의가 예정돼 있고 성립 여부는 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86201"
+            }
+          ],
+          "related": {
+            "title": "定数３１減、審議めど立たず 高市首相「会期内」指示、駆け引き激化へ",
+            "source": "지지통신",
+            "url": "https://www.jiji.com/jc/article?k=2026120301515&g=pol&m=rss",
+            "type": "다름"
+          },
+          "topics": [
+            "소비세",
+            "감세",
+            "다카이치",
+            "참의원",
+            "의원정수",
+            "야당"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261206-1",
+          "date": "2026.12.06",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "달러/엔 160엔대 유지…일은 12월 인상 관측 속 미 고용·FOMC가 변수",
+          "summary": "달러/엔이 한때 161엔대 중반까지 올라 7월 말 이후 고점을 찍고 160엔대에서 주를 마쳤다. 미 고용이 6,000명 줄었는데도 엔화는 160엔대를 지켰다.",
+          "why": "일본은행이 12월 인상을 시사했는데도 엔 매수가 제한적이었다.",
+          "soWhat": "다음 주 FOMC와 미 CPI, 당국의 개입 경계가 엔 흐름을 좌우한다.",
+          "context": {
+            "background": "우에다 총재는 12월 17~18일 회의를 포함해 추가 인상을 검토하겠다고 밝혔다.",
+            "issueContext": "OIS 시장은 12월 인상 확률을 90% 넘게 반영하고 있다.",
+            "coreQuestion": "일은의 인상은 엔저 흐름을 바꿀 수 있을까요?",
+            "resolution": "6일 현재 개입이나 인상 결정은 없다."
+          },
+          "sources": [
+            {
+              "name": "OANDA증권",
+              "url": "https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261205/"
+            }
+          ],
+          "related": {
+            "title": "ドル円見通し｜米雇用6,000人減でも160円台 円安の流れは変わる？",
+            "source": "외환닷컴",
+            "url": "https://gaitame.com/media/entry/2026/12/05/110000",
+            "type": "유사"
+          },
+          "topics": [
+            "엔화",
+            "엔저",
+            "일본은행",
+            "금리",
+            "연준",
+            "환율"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-eco-20261205-1",
           "date": "2026.12.05",
