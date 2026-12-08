@@ -113,10 +113,118 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.06",
-      "period": "2026.12.05 08:00 ~ 2026.12.06 08:00",
-      "updatedAt": "2026.12.06 08:00 KST",
+      "latestDate": "2026.12.08",
+      "period": "2026.12.07 08:00 ~ 2026.12.08 08:00",
+      "updatedAt": "2026.12.08 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261208-1",
+          "date": "2026.12.08",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "한준호 행안부 장관 후보자, 학력 누락 논란…10일 인사청문회",
+          "summary": "한준호 행정안전부 장관 후보자가 연세대 편입 전 원광보건대 졸업 이력을 청문요청안에서 빠뜨려 사과했고, 국민의힘은 사퇴를 요구하고 있다. 행안위는 10일 청문회를 연다.",
+          "why": "국회에 제출된 인사청문요청안과 기존 약력에 원광보건대 졸업 이력이 빠져 있었기 때문이다.",
+          "soWhat": "10일 청문회에서 학력 은폐 여부가 핵심 쟁점이 되고, 결과에 따라 지명 유지 여부가 갈릴 수 있다.",
+          "context": {
+            "background": "후보자 측은 1992년 원광보건대 입학, 1997년 졸업 후 같은 해 연세대 수학과에 편입했다고 밝혔다.",
+            "issueContext": "후보자 측은 학부 최종 학력만 내면 되는 줄 알았다고 해명했으나, 야당은 고의 은폐라고 주장한다.",
+            "coreQuestion": "학력 누락은 단순 착오일까요, 고의적 은폐일까요?",
+            "resolution": "후보자 측은 사과했고 민주당은 크게 문제 될 사안이 아니라는 입장이다. 국민의힘은 허위 이력 공표라며 사퇴를 요구 중이다."
+          },
+          "sources": [
+            {
+              "name": "세계일보",
+              "url": "https://www.segye.com/newsView/20261204509285"
+            }
+          ],
+          "related": {
+            "title": "한준호 “연세대 편입 전, 원광보건대 졸업 학력 누락”···청문회 앞두고 사과",
+            "source": "주간경향",
+            "url": "https://weekly.khan.co.kr/article/202612031811001",
+            "type": "반박"
+          },
+          "topics": [
+            "인사청문회",
+            "국민의힘",
+            "민주당",
+            "행정",
+            "검증"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-pol-20261208-2",
+          "date": "2026.12.08",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "여야, 내년도 예산안 합의…정부안보다 4.1조 순증",
+          "summary": "여야가 예산안 처리 시한 당일 정부안보다 4조 1천억 원 늘린 예산안에 합의하고 본회의에서 처리하기로 했다. 미래대응기금 자체변경 한도는 30%에서 20%로 줄였다.",
+          "why": "헌법상 예산안 처리 시한이 12월 2일 자정이었고, 미래대응기금과 국채 상환 규모가 쟁점이었기 때문이다.",
+          "soWhat": "국채 발행 축소 폭이 정부안보다 커지고 기금 운용의 재량이 줄어든다.",
+          "context": {
+            "background": "12월 1일 원내대표·원내수석 2+2 협상에도 미래대응기금과 국채 상환 규모를 두고 합의가 불발됐다.",
+            "issueContext": "국민의힘 장동혁 대표는 원내지도부 합의에도 미래대응기금을 쌈짓돈이라고 비판했다.",
+            "coreQuestion": "이번 합의는 기금 통제와 재정 건전성 요구를 모두 충족한 것일까요?",
+            "resolution": "여야 원내지도부가 막판에 합의해 본회의 처리 절차로 넘어갔다. 최종 가결 여부는 이번 검색에서 확인하지 못했다."
+          },
+          "sources": [
+            {
+              "name": "코리아센터뉴스",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448177"
+            }
+          ],
+          "related": {
+            "title": "국고채 축소 정부안보다 5조 더",
+            "source": "세계일보",
+            "url": "https://www.segye.com/newsView/20261202517250",
+            "type": "유사"
+          },
+          "topics": [
+            "예산",
+            "미래대응기금",
+            "국채",
+            "국회",
+            "국민의힘"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261208-1",
+          "date": "2026.12.08",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "코스피 5% 급락…AI 투자심리 위축에 외국인 1.3조 순매도",
+          "summary": "AI 투자심리가 다시 위축되며 12월 4일 코스피가 5%대 하락한 5,241로 마감했고 외국인은 1조 3천억 원 넘게 순매도했다.",
+          "why": "엔비디아 보고서 제출 지연 보도 등으로 AI 관련주 매도가 확산됐기 때문이다.",
+          "soWhat": "다음 주 12월 FOMC와 미국 11월 CPI 결과에 따라 단기 조정이 이어질 수 있다.",
+          "context": {
+            "background": "코스피는 12월 2일 5,348.86으로 마감하며 5거래일 연속 올랐다.",
+            "issueContext": "AI 주도 상승 이후 급락으로 변동성이 커졌다.",
+            "coreQuestion": "이번 급락은 단기 조정일까요, 추세 전환일까요?",
+            "resolution": "급락 이후 시장은 FOMC와 CPI를 주시하고 있다."
+          },
+          "sources": [
+            {
+              "name": "KB증권 KBthink",
+              "url": "https://kbthink.com/investment/today-pick/2612/261204-2.html"
+            }
+          ],
+          "related": {
+            "title": "외국인 4거래일째 '사자'…코스피 5300선 회복 [MTN 마감시황]",
+            "source": "MTN",
+            "url": "https://news.mtn.co.kr/article/2026120216002098923",
+            "type": "다름"
+          },
+          "topics": [
+            "코스피",
+            "AI",
+            "외국인",
+            "연준",
+            "증시"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261206-1",
           "date": "2026.12.06",
@@ -17951,10 +18059,82 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.06",
-      "period": "2026.12.05 08:00 ~ 2026.12.06 08:00",
-      "updatedAt": "2026.12.06 08:00 KST",
+      "latestDate": "2026.12.08",
+      "period": "2026.12.07 08:00 ~ 2026.12.08 08:00",
+      "updatedAt": "2026.12.08 08:00 KST",
       "issues": [
+        {
+          "id": "us-eco-20261208-1",
+          "date": "2026.12.08",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "엔비디아 분기보고서 제출 지연 보도에 나스닥 2.4% 급락",
+          "summary": "엔비디아가 분기보고서(10-Q) 제출을 늦출 것이라는 보도에 12월 4일 S&P500은 1.47%, 나스닥은 2.36% 하락했다.",
+          "why": "위험 공시 추가 검토 등으로 지연이 예상된다는 보도에 AI 거래 불안이 커졌다. 오픈AI 매출 목표 미달 보도도 겹쳤다.",
+          "soWhat": "AI 투자 열기의 지속성에 대한 의구심이 커지고 공시 일정 결과가 시장 심리를 좌우할 수 있다.",
+          "context": {
+            "background": "콜렛 크레스 CFO는 12월 1일 보고서가 거의 완성됐다고 밝혔다.",
+            "issueContext": "지연 사유는 알려지지 않았고 이사회 조사와 PwC 내부통제 검토 등이 거론된다.",
+            "coreQuestion": "이번 지연은 단순한 절차 문제일까요, 회계·지배구조 문제의 신호일까요?",
+            "resolution": "기업은 지연 통보로 5일의 추가 기간을 받을 수 있다. 엔비디아의 공식 설명은 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "Virginia Business(AP)",
+              "url": "https://virginiabusiness.com/wall-street-falls-nvidia-delays-filing-ai-concerns/"
+            }
+          ],
+          "related": {
+            "title": "Nvidia expected to delay quarterly filing after CFO reassurance",
+            "source": "Unite.AI",
+            "url": "https://unite.ai/nvidia-expected-to-delay-quarterly-filing-after-cfo-reassurance",
+            "type": "다름"
+          },
+          "topics": [
+            "엔비디아",
+            "AI",
+            "나스닥",
+            "공시",
+            "증시"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261208-2",
+          "date": "2026.12.08",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "12월 FOMC 앞두고 미 증시 반등 시험대",
+          "summary": "올해 마지막 연준 회의(12월 8~9일)가 취약한 증시 반등의 시험대가 된다. 워시 의장 기자회견과 새 경제전망이 초점이다.",
+          "why": "연준이 9월 3년 만에 금리를 올린 뒤 10월 3.75~4%에서 동결해 추가 인상 여부에 관심이 쏠린다.",
+          "soWhat": "매파적 전망이 나오면 최근 변동성이 되살아날 수 있다.",
+          "context": {
+            "background": "연준은 9월 금리를 올렸고 10월에는 동결했다.",
+            "issueContext": "OECD는 12월과 2027년 초 각 25bp 추가 인상을 전망했다.",
+            "coreQuestion": "연준은 추가 인상을 시사할까요, 동결 기조를 이어갈까요?",
+            "resolution": "결정은 12월 9일 발표 예정이며 결과는 이번 검색에서 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "Kitco(Reuters)",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+            }
+          ],
+          "related": {
+            "title": "Fed Expected To Raise Rates In December And Early 2027, Says OECD",
+            "source": "StockTwits",
+            "url": "https://stocktwits.com/news-articles/markets/equity/fed-expected-to-raise-rates-in-december-and-early-2027-says-oecd-sees-us-inflation-returning-to-target-in-2028/cN54UILR9rC",
+            "type": "유사"
+          },
+          "topics": [
+            "연준",
+            "금리",
+            "통화정책",
+            "증시",
+            "인플레이션"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261206-1",
           "date": "2026.12.06",
@@ -51467,10 +51647,82 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.06",
-      "period": "2026.12.05 08:00 ~ 2026.12.06 08:00",
-      "updatedAt": "2026.12.06 08:00 KST",
+      "latestDate": "2026.12.08",
+      "period": "2026.12.07 08:00 ~ 2026.12.08 08:00",
+      "updatedAt": "2026.12.08 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261208-1",
+          "date": "2026.12.08",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "안보3문서 개정 방위비 조정, 이번 주 막바지",
+          "summary": "안보 관련 3문서 개정을 둘러싼 방위비 조율이 이번 주 막바지에 접어든다. 정부 내에서는 관련 경비 대상을 넓히는 방안이 검토된다.",
+          "why": "여당과 방위성이 방위비 자체를 충분히 확보하려 하기 때문이다.",
+          "soWhat": "연내 개정을 목표로 방위비와 관련 경비 규모, 재원 방식이 정해진다.",
+          "context": {
+            "background": "방위비와 관련 경비를 합해 2031년도 GDP 대비 3% 안팎으로 맞추는 방향이 거론됐다.",
+            "issueContext": "증세·적자국채 불가와 행정개혁 재원 등 재원 논쟁과 비핵3원칙 견지 요구가 맞선다.",
+            "coreQuestion": "방위비 증액의 재원은 어디서 나올까요?",
+            "resolution": "최종 합의는 이번 검색에서 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261206de87372"
+            }
+          ],
+          "related": {
+            "title": "<社説>安保文書の改定議論 米国への迎合をやめよ",
+            "source": "琉球新報",
+            "url": "https://ryukyushimpo.jp/editorial/entry-4806991.html",
+            "type": "반박"
+          },
+          "topics": [
+            "방위",
+            "다카이치",
+            "비핵3원칙",
+            "재원",
+            "안보"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261208-1",
+          "date": "2026.12.08",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "닛케이 6만 엔 붕괴…오픈AI 보도에 AI·반도체주 급락",
+          "summary": "12월 4일 닛케이평균이 1,665엔(2.70%) 급락한 59,944.73으로 마감하며 6만 엔 선을 내줬다.",
+          "why": "미국 언론의 오픈AI 실적 관측 보도로 AI·반도체주 매도가 확산됐다.",
+          "soWhat": "미국 AI주 흐름과 이어지며 변동성이 이어질 수 있다.",
+          "context": {
+            "background": "닛케이는 7거래일 연속 상승 뒤 급반락했다.",
+            "issueContext": "도쿄일렉트론·디스코와 소프트뱅크그룹(-7.0%)이 크게 하락했다.",
+            "coreQuestion": "이번 급락은 일시적 조정일까요, AI 랠리의 전환점일까요?",
+            "resolution": "미국 시장에서도 나스닥이 2% 넘게 하락했다."
+          },
+          "sources": [
+            {
+              "name": "미닛카부",
+              "url": "https://minkabu.jp/news/4678997"
+            }
+          ],
+          "related": {
+            "title": "日経平均が6万円割れ、1,665円安 オープンAIの報道でAI・半導体株に売り",
+            "source": "OANDA",
+            "url": "https://oanda.jp/lab-education/market_news/20261204_nikkei_60000_drop/",
+            "type": "유사"
+          },
+          "topics": [
+            "닛케이",
+            "AI",
+            "반도체",
+            "소프트뱅크",
+            "증시"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261206-1",
           "date": "2026.12.06",
