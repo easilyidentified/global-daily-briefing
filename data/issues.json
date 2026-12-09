@@ -113,10 +113,82 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.08",
-      "period": "2026.12.07 08:00 ~ 2026.12.08 08:00",
-      "updatedAt": "2026.12.08 08:00 KST",
+      "latestDate": "2026.12.09",
+      "period": "2026.12.08 08:00 ~ 2026.12.09 08:00",
+      "updatedAt": "2026.12.09 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261209-1",
+          "date": "2026.12.09",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "한준호 행안부 장관 후보자 임명 반대 53.9%…청문회 D-1 여론 싸늘",
+          "summary": "청문회를 하루 앞두고 나온 여론조사에서 한준호 후보자 임명에 반대하는 응답이 53.9%로 찬성 24.9%를 크게 앞섰다. 여당 지도부는 청문회를 예정대로 진행한다는 입장이다.",
+          "why": "학력 누락과 주소지 이전, 채용 관련 의혹이 이어지며 지명에 대한 부정 여론이 커졌기 때문이다.",
+          "soWhat": "10일 청문회 결과와 여론의 향방에 따라 지명 유지 여부를 둘러싼 논란이 커질 수 있다.",
+          "context": {
+            "background": "후보자 측은 원광보건대 졸업 후 연세대에 편입한 이력을 청문요청안에서 누락해 사과했다.",
+            "issueContext": "학력 외에도 실거주 여부와 보좌진 채용 의혹이 거론되지만 후보자 측은 후원금과 채용은 별개라며 부인한다.",
+            "coreQuestion": "부정적 여론 속에서도 청문회를 그대로 열고 임명을 추진하는 것이 맞을까요?",
+            "resolution": "행안위는 10일 청문회를 열기로 했고 증인·참고인은 채택되지 않았다. 국민의힘은 지명 철회를 요구 중이다."
+          },
+          "sources": [
+            {
+              "name": "경향신문",
+              "url": "https://www.khan.co.kr/article/202612091922001/"
+            }
+          ],
+          "related": {
+            "title": "학력 누락은 사과, 채용 의혹은 반박…한준호 '청문회 정면돌파' 가닥",
+            "source": "네이트뉴스",
+            "url": "https://m.news.nate.com/view/20261208n11387",
+            "type": "반박"
+          },
+          "topics": [
+            "인사청문회",
+            "여론조사",
+            "국민의힘",
+            "민주당",
+            "검증"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261209-1",
+          "date": "2026.12.09",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "코스피 1.27% 하락한 5260선…외국인 9천억 순매도",
+          "summary": "코스피가 외국인과 기관의 매도로 1.27% 내린 5260.88에 마감했다. 삼성전자·SK하이닉스 등 반도체주 약세가 컸다.",
+          "why": "엔비디아 관련 수출규제 불확실성과 AI 투자 부담 우려, 미국 FOMC를 앞둔 경계심리가 겹쳤기 때문이다.",
+          "soWhat": "외국인 매도세가 이어지면 반도체 중심의 지수 변동성이 당분간 커질 수 있다.",
+          "context": {
+            "background": "코스피는 반도체 강세를 바탕으로 5000선 위에서 거래되어 왔다.",
+            "issueContext": "외국인은 4거래일 연속 순매도했고 기관도 매도에 나서 개인이 일부 방어했다.",
+            "coreQuestion": "이번 하락은 일시적 조정일까요, 추세 전환의 신호일까요?",
+            "resolution": "코스닥도 0.67% 내린 724.63에 마감했고 시장은 FOMC 결과를 주시하고 있다."
+          },
+          "sources": [
+            {
+              "name": "머니투데이",
+              "url": "https://www.mt.co.kr/stock/2026/12/09/2026120915511056128"
+            }
+          ],
+          "related": {
+            "title": "코스피, 외인·기관 1.2조 '팔자'에 하락…1% 내린 5260선 마감",
+            "source": "글로벌이코노믹",
+            "url": "https://www.g-enews.com/article/Economy/2026/12/202612091544592812923c501012_1",
+            "type": "유사"
+          },
+          "topics": [
+            "코스피",
+            "외국인투자",
+            "반도체",
+            "연준",
+            "수출통제"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261208-1",
           "date": "2026.12.08",
@@ -18059,10 +18131,46 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.08",
-      "period": "2026.12.07 08:00 ~ 2026.12.08 08:00",
-      "updatedAt": "2026.12.08 08:00 KST",
+      "latestDate": "2026.12.09",
+      "period": "2026.12.08 08:00 ~ 2026.12.09 08:00",
+      "updatedAt": "2026.12.09 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261209-1",
+          "date": "2026.12.09",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "트럼프, 셧다운 시 우크라이나 지원 중단·미군 철수 위협",
+          "summary": "트럼프 대통령이 11일 자금 시한까지 셧다운을 막지 못하면 우크라이나 지원을 끊고 해외 주둔 미군을 철수시키겠다고 위협했다. 국방부 지침은 셧다운에도 군사 작전이 계속된다고 달리 밝혔다.",
+          "why": "연방정부 임시예산 시한이 11일로 다가왔는데 의회 합의가 이뤄지지 않았기 때문이다.",
+          "soWhat": "시한까지 합의가 안 되면 12일부터 업무 중단이 시작되고 동맹국 안보 공약을 둘러싼 논란이 커질 수 있다.",
+          "context": {
+            "background": "임시예산은 11일 밤까지이며 의회는 이미 여러 차례 시한을 넘긴 바 있다.",
+            "issueContext": "의회는 단기 연장안과 연말 대규모 패키지안으로 나뉘어 있다.",
+            "coreQuestion": "대통령의 위협은 협상 압박일까요, 실제 정책 방향일까요?",
+            "resolution": "아직 새 예산법은 통과되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "워싱턴포스트",
+              "url": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/"
+            }
+          ],
+          "related": {
+            "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+            "type": "반박"
+          },
+          "topics": [
+            "셧다운",
+            "트럼프",
+            "예산",
+            "우크라이나",
+            "국방"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-eco-20261208-1",
           "date": "2026.12.08",
