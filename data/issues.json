@@ -113,10 +113,154 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.09",
-      "period": "2026.12.08 08:00 ~ 2026.12.09 08:00",
-      "updatedAt": "2026.12.09 08:00 KST",
+      "latestDate": "2026.12.10",
+      "period": "2026.12.09 08:00 ~ 2026.12.10 08:00",
+      "updatedAt": "2026.12.10 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261210-1",
+          "date": "2026.12.10",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "한준호 행안부 장관 후보자 청문회…학력·이력 의혹 놓고 여야 격돌",
+          "summary": "10일 열린 인사청문회에서 한준호 후보자는 학력 콤플렉스가 있었다며 이력 부풀리기를 인정하고 사과했다. 국민의힘은 낙마를 압박했고 민주당은 인신공격이라고 맞섰다.",
+          "why": "학력 누락과 이력 의혹이 잇따라 제기되며 후보자의 해명 신뢰성이 검증 대상이 됐기 때문이다.",
+          "soWhat": "청문경과보고서 채택 여부와 지명 유지 여부를 둘러싼 정치적 공방이 이어질 전망이다.",
+          "context": {
+            "background": "후보자 측은 연세대 편입 전 원광보건대 졸업 이력을 청문요청안에서 누락해 사과한 바 있다.",
+            "issueContext": "야당은 의혹이 수십 건이라며 청문 기간 연장을 요구하고, 여당은 직무 검증이 빠졌다고 반박한다.",
+            "coreQuestion": "이력 논란이 있는 후보자에게 행정안전부 장관 직무를 맡기는 것이 적절할까요?",
+            "resolution": "증인·참고인은 채택되지 않았고, 청문회 뒤 행안위가 경과보고서 채택을 논의한다."
+          },
+          "sources": [
+            {
+              "name": "헤럴드경제",
+              "url": "https://biz.heraldcorp.com/article/10965271"
+            }
+          ],
+          "related": {
+            "title": "한준호 청문회서 격돌...野 \"여의도 전청조\" vs 與 \"인격 모독\"",
+            "source": "아주경제",
+            "url": "https://www.ajunews.com/view/20261210143001272",
+            "type": "반박"
+          },
+          "topics": [
+            "인사청문회",
+            "국민의힘",
+            "민주당",
+            "검증",
+            "국회"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261210-1",
+          "date": "2026.12.10",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "코스피 1.27% 하락한 5260.88 마감…외국인 9천억 순매도",
+          "summary": "코스피가 9일 전일보다 67.53포인트(1.27%) 내린 5260.88에 마감했다. 외국인이 9218억원어치를 순매도했고 반도체 대형주가 낙폭을 키웠다.",
+          "why": "FOMC 결과를 앞둔 경계감과 반도체 약세가 겹쳤기 때문이다.",
+          "soWhat": "연준 결정과 외국인 수급에 따라 단기 변동성이 커질 수 있다.",
+          "context": {
+            "background": "코스피는 올해 들어 큰 폭으로 올라 5000선 위에서 거래되고 있다.",
+            "issueContext": "미국 금리 인상 기조가 이어지는 가운데 외국인 매도가 지수를 눌렀다.",
+            "coreQuestion": "FOMC 이후에도 외국인 매도세가 이어질까요, 진정될까요?",
+            "resolution": "코스닥도 0.67% 내린 724.63에 마감했고 원/달러 환율은 1320원 안팎이었다."
+          },
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/finance/general-stock/6381381"
+            }
+          ],
+          "related": {
+            "title": "코스피, FOMC 경계감·외국인 매도에 1.27% 하락 마감 … 5260선 후퇴",
+            "source": "뉴데일리",
+            "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html",
+            "type": "유사"
+          },
+          "topics": [
+            "코스피",
+            "외국인",
+            "반도체",
+            "연준",
+            "환율"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-oth-20261210-1",
+          "date": "2026.12.10",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "제2우주센터 고흥 확정…국비 1조원대, 선정위원 이해충돌 논란",
+          "summary": "우주항공청이 9일 국가우주위원회에서 제2우주센터 건립지를 전남 고흥 봉래면 일원으로 확정했다. 국비 1조1400억원 규모이며 2034년 인프라 구축이 목표다.",
+          "why": "발사 인프라 확충을 위해 공모에 나선 고흥과 제주 서귀포 중 고흥이 낙점됐다.",
+          "soWhat": "2028년 사업 착수를 앞두고 선정 공정성 논란이 후속 쟁점이 될 수 있다.",
+          "context": {
+            "background": "제2우주센터는 민간 발사 수요 증가에 대비해 추진돼 왔다.",
+            "issueContext": "선정위원 중 고흥에 이해관계가 있는 기업 임원이 포함됐다는 지적이 나온다.",
+            "coreQuestion": "선정 과정은 공정했다고 볼 수 있을까요?",
+            "resolution": "우주항공청은 평가위원들이 요건과 지표에 따라 공정하게 평가했다고 밝혔다."
+          },
+          "sources": [
+            {
+              "name": "쿠키뉴스",
+              "url": "https://www.kukinews.com/article/view/kuk202612100106"
+            }
+          ],
+          "related": {
+            "title": "[단독] 제2우주센터 고흥 낙점…선정위원 '이해충돌' 논란",
+            "source": "네이트뉴스",
+            "url": "https://m.news.nate.com/view/20261207n01964",
+            "type": "반박"
+          },
+          "topics": [
+            "우주항공청",
+            "우주",
+            "발사",
+            "이해충돌",
+            "지자체"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-pol-20261210-2",
+          "date": "2026.12.10",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "북한, 평양 일대서 단거리탄도미사일 수 발 발사…800㎞ 넘게 비행",
+          "summary": "합참은 북한이 9일 오후 평양 일대에서 동해상으로 단거리 탄도미사일 여러 발을 발사했다고 밝혔다. 10월 31일 이후 39일 만이며 800㎞ 이상 비행했다.",
+          "why": "한미가 워싱턴에서 핵협의그룹(NCG) 회의를 마친 직후여서 무력시위 성격이라는 분석이 나온다.",
+          "soWhat": "한미 확장억제 논의에 대한 북한의 반발이 긴장을 높일 수 있다.",
+          "context": {
+            "background": "한미는 7~8일 NCG 제7차 회의를 열어 북핵 대응을 협의했다.",
+            "issueContext": "국가안보실은 이번 발사를 유엔 안보리 결의 위반으로 규정했다.",
+            "coreQuestion": "북한의 연이은 발사에 한미 대응 수위를 높여야 할까요?",
+            "resolution": "합참은 추가 발사에 대비해 감시·경계를 강화했다."
+          },
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6381651"
+            }
+          ],
+          "related": {
+            "title": "북한 '단거리' 탄도미사일 800km 넘게 날았다…한미 NCG 끝나자마자 동해로 발사",
+            "source": "위키트리",
+            "url": "https://www.wikitree.co.kr/articles/1181937",
+            "type": "유사"
+          },
+          "topics": [
+            "북한",
+            "탄도미사일",
+            "한미동맹",
+            "핵억지",
+            "안보리"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261209-1",
           "date": "2026.12.09",
@@ -18131,10 +18275,118 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.09",
-      "period": "2026.12.08 08:00 ~ 2026.12.09 08:00",
-      "updatedAt": "2026.12.09 08:00 KST",
+      "latestDate": "2026.12.10",
+      "period": "2026.12.09 08:00 ~ 2026.12.10 08:00",
+      "updatedAt": "2026.12.10 08:00 KST",
       "issues": [
+        {
+          "id": "us-eco-20261210-1",
+          "date": "2026.12.10",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "연준, 기준금리 0.25%p 인상…2027년 추가 인상 시사",
+          "summary": "연준이 9일 기준금리를 0.25%p 올려 4.00~4.25%로 정했다. 올해 두 번째 인상이며 내년에도 추가 인상을 시사했다.",
+          "why": "물가가 목표치를 웃도는 상황에서 연준이 긴축 기조를 이어가기로 했기 때문이다.",
+          "soWhat": "트럼프 대통령의 금리 인하 압박과 충돌하며 시장 변동성이 커질 수 있다.",
+          "context": {
+            "background": "트럼프 행정부는 연준에 금리 인하를 요구해 왔다.",
+            "issueContext": "11월 고용이 감소한 가운데 인상이 단행돼 경기 부담 논란이 있다.",
+            "coreQuestion": "고용 둔화 속 금리 인상은 과도한 긴축일까요, 필요한 선제 대응일까요?",
+            "resolution": "연준은 만장일치로 인상했고 워시 의장이 기자회견을 열었다."
+          },
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+            }
+          ],
+          "related": {
+            "title": "Apollo's Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \"Big Mistake\"",
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/economy/policy/articles/apollo-slok-says-inflation-peaked-123843709.html",
+            "type": "반박"
+          },
+          "topics": [
+            "연준",
+            "금리",
+            "인플레이션",
+            "트럼프",
+            "고용"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-pol-20261210-1",
+          "date": "2026.12.10",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "연방대법원, '제3국 추방' 정책 첫 구두변론…미국 정부 제동 가능성은 낮아",
+          "summary": "대법원이 9일 이민자를 연고 없는 제3국으로 보내는 트럼프 행정부 정책의 구두변론을 열었다. 일부 대법관은 24시간 통지 관행을 문제 삼았다.",
+          "why": "정책이 시작된 뒤 대법원이 직접 변론을 들은 것은 처음이다.",
+          "soWhat": "판결은 내년 6~7월께 나올 전망이며 그때까지 정책은 유지된다.",
+          "context": {
+            "background": "하급심이 막은 추방을 대법원이 세 차례 풀어줬다.",
+            "issueContext": "적법절차 보장 수준과 집단소송 가능 여부가 쟁점이다.",
+            "coreQuestion": "제3국 추방에서 이민자의 적법절차는 어디까지 보장되어야 할까요?",
+            "resolution": "대법원은 아직 판결하지 않았다."
+          },
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+            }
+          ],
+          "related": {
+            "title": "The Latest: Supreme Court seems unlikely to block deportations to third countries",
+            "source": "The Washington Post",
+            "url": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-immigration-trump-deportations/abcf4a44-f3d2-11f1-86fa-1c77a3d526b5_story.html",
+            "type": "반박"
+          },
+          "topics": [
+            "이민",
+            "대법원",
+            "트럼프",
+            "행정명령",
+            "인권"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-pol-20261210-2",
+          "date": "2026.12.10",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "백악관 공보국장 스티븐 청, 내년 초 사임 발표",
+          "summary": "스티븐 청 백악관 공보국장이 8일 내년 초 자리에서 물러난다고 밝혔다. 후임은 아직 발표되지 않았다.",
+          "why": "청 국장은 2년간의 백악관 근무를 마치고 민간 활동에 집중하겠다고 밝혔다.",
+          "soWhat": "공보 라인 개편이 이어지는 가운데 후임 인선이 관심사다.",
+          "context": {
+            "background": "레빗 대변인은 8월 물러났고 월츠 유엔대사가 1월 대변인을 맡는다.",
+            "issueContext": "중간선거를 앞두고 백악관 참모진이 줄줄이 바뀐다.",
+            "coreQuestion": "잇단 참모 교체는 백악관 메시지 관리에 부담이 될까요?",
+            "resolution": "후임은 발표되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house"
+            }
+          ],
+          "related": {
+            "title": "Steven Cheung stepping down as head of White House communications",
+            "source": "The Washington Times",
+            "url": "https://www.washingtontimes.com/news/2026/dec/8/steven-cheung-stepping-head-white-house-communications/",
+            "type": "유사"
+          },
+          "topics": [
+            "백악관",
+            "인사",
+            "트럼프",
+            "대변인",
+            "중간선거"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261209-1",
           "date": "2026.12.09",
@@ -35673,10 +35925,82 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.06",
-      "period": "2026.12.05 08:00 ~ 2026.12.06 08:00",
-      "updatedAt": "2026.12.06 08:00 KST",
+      "latestDate": "2026.12.10",
+      "period": "2026.12.09 08:00 ~ 2026.12.10 08:00",
+      "updatedAt": "2026.12.10 08:00 KST",
       "issues": [
+        {
+          "id": "cn-eco-20261210-1",
+          "date": "2026.12.10",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "11월 CPI 0.6%↑·PPI 5.3%↑…PPI 4개월 만에 전월비 하락",
+          "summary": "국가통계국은 11월 CPI가 전년 대비 0.6%, PPI가 5.3% 올랐다고 9일 발표했다. PPI는 전월 대비 0.3% 내려 4개월 만에 하락 전환했다.",
+          "why": "국제 원유·비철금속 가격이 내리고 국내 석탄 가격도 떨어졌기 때문이다.",
+          "soWhat": "국제 원자재 가격이 계속 내리면 PPI 상승폭이 더 줄 가능성이 있다.",
+          "context": {
+            "background": "올해 PPI는 높은 상승률을 유지해 왔다.",
+            "issueContext": "CPI는 전월비 0.2% 하락했고 근원 CPI는 0.8%였다.",
+            "coreQuestion": "물가 상승세 둔화는 일시적일까요, 추세적일까요?",
+            "resolution": "1~11월 평균 CPI는 0.9%, PPI는 2.9% 상승했다."
+          },
+          "sources": [
+            {
+              "name": "中国金融信息网",
+              "url": "https://m.cnfin.com/hg-lb//zixun/20261209/4506502_1.html"
+            }
+          ],
+          "related": {
+            "title": "PPI高位回落，后续怎么走？【国盛宏观熊园团队】",
+            "source": "搜狐(国盛宏观)",
+            "url": "https://www.sohu.com/a/1112606307_122014422",
+            "type": "다름"
+          },
+          "topics": [
+            "물가",
+            "통계",
+            "원유",
+            "디플레이션",
+            "인플레이션"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-pol-20261210-1",
+          "date": "2026.12.10",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "시진핑, 중앙군사위 주석 명의로 '군 전략기획 업무조례' 공포",
+          "summary": "시진핑 중앙군사위 주석이 '군대 전략기획 업무조례'를 공포하는 명령에 서명했다. 조례는 10장 60조이며 2027년 1월 1일 시행된다.",
+          "why": "군 전략기획의 관리체계와 편성·집행·평가 절차를 제도화하려는 것이다.",
+          "soWhat": "내년부터 전략기획이 조례에 따라 운용된다.",
+          "context": {
+            "background": "중국군은 제도·규정 정비를 이어가고 있다.",
+            "issueContext": "조례는 감독 제도도 함께 규정한다.",
+            "coreQuestion": "제도화는 군 운영의 통일성을 높일 수 있을까요?",
+            "resolution": "조례는 2027년 1월 1일부터 시행된다."
+          },
+          "sources": [
+            {
+              "name": "人民网",
+              "url": "http://politics.people.com.cn/n1/2026/1209/c1024-40848546.html"
+            }
+          ],
+          "related": {
+            "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+            "source": "21财经",
+            "url": "https://m.21jingji.com/article/20261209/herald/b46c185cbc0dfb2ec10aeff115e315ba.html",
+            "type": "유사"
+          },
+          "topics": [
+            "시진핑",
+            "중앙군사위",
+            "국방",
+            "제도",
+            "군사훈련"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-pol-20261206-1",
           "date": "2026.12.06",
@@ -51755,10 +52079,82 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.08",
-      "period": "2026.12.07 08:00 ~ 2026.12.08 08:00",
-      "updatedAt": "2026.12.08 08:00 KST",
+      "latestDate": "2026.12.10",
+      "period": "2026.12.09 08:00 ~ 2026.12.10 08:00",
+      "updatedAt": "2026.12.10 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261210-1",
+          "date": "2026.12.10",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "식료품 소비세 감세법안, 11일 참의원 특별위 채결 놓고 여야 대립",
+          "summary": "자민당이 식료품 소비세 감세 관련 법안을 11일 참의원 특별위에서 채결하고 본회의에 긴급 상정하자고 제안했으나 입헌민주당은 다카이치 총리 추가 질의를 요구하며 거부했다.",
+          "why": "회기 말인 12일이 다가와 일정이 촉박하기 때문이다.",
+          "soWhat": "위원회에서 부결돼도 본회의 처리를 노리는 여당과 야당의 충돌이 커질 수 있다.",
+          "context": {
+            "background": "법안은 식료품 세율을 8%에서 1%로 낮추는 안으로 중의원을 통과했다.",
+            "issueContext": "야당은 재원 제시가 없다고 비판한다.",
+            "coreQuestion": "재원 논란 속에서 회기 내 처리를 서두르는 것이 맞을까요?",
+            "resolution": "채결 결과는 아직 나오지 않았다."
+          },
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261209de88970"
+            }
+          ],
+          "related": {
+            "title": "食品価格「消費減税分下がらず」68% 経済学者、効果を疑問視",
+            "source": "日本経済新聞",
+            "url": "https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/",
+            "type": "반박"
+          },
+          "topics": [
+            "소비세",
+            "감세",
+            "참의원",
+            "다카이치",
+            "재원"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261210-1",
+          "date": "2026.12.10",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "닛케이평균 657엔 하락한 5만9354엔…6만엔 밑돌아",
+          "summary": "9일 닛케이평균은 전일보다 657.34엔 내린 59,354.99엔에 마감해 6만엔을 밑돌았다. 전날 미국 반도체주 약세 영향이다.",
+          "why": "미국 반도체주 하락과 FOMC 결과 발표를 앞둔 경계감이 겹쳤다.",
+          "soWhat": "연준 결과에 따라 변동성이 이어질 수 있다.",
+          "context": {
+            "background": "닛케이평균은 6만엔 안팎에서 움직여 왔다.",
+            "issueContext": "엔화는 달러당 161엔대였다.",
+            "coreQuestion": "연준 결과 이후 일본 증시는 반등할까요?",
+            "resolution": "FOMC 결과는 일본시간 10일 오전에 나왔다."
+          },
+          "sources": [
+            {
+              "name": "世界一やさしい投資の学校",
+              "url": "https://tbladvisory.com/20261209nk/"
+            }
+          ],
+          "related": {
+            "title": "日経平均サマリー（9日）",
+            "source": "OANDA",
+            "url": "https://www.oanda.jp/lab-education/market_news/mn_1048065_202612091759/",
+            "type": "유사"
+          },
+          "topics": [
+            "닛케이",
+            "주가",
+            "반도체",
+            "연준",
+            "엔화"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261208-1",
           "date": "2026.12.08",
