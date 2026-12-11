@@ -113,10 +113,85 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.10",
-      "period": "2026.12.09 08:00 ~ 2026.12.10 08:00",
-      "updatedAt": "2026.12.10 08:00 KST",
+      "latestDate": "2026.12.11",
+      "period": "2026.12.10 08:00 ~ 2026.12.11 08:00",
+      "updatedAt": "2026.12.11 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261211-1",
+          "date": "2026.12.11",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "조국혁신당·진보당도 한준호 후보자 자진 사퇴 촉구…범여권 이탈",
+          "summary": "조국혁신당과 진보당이 11일 한준호 행안부 장관 후보자의 자진 사퇴를 공식 요구했다. 국민의힘에 이어 범여권까지 등을 돌렸지만 민주당 지도부는 엄호 기조를 유지한다.",
+          "why": "15시간 청문회에서 학력·이력 과장이 잇따라 확인되며 정직성 문제가 부각됐기 때문이다.",
+          "soWhat": "경과보고서 채택 불발 시 대통령의 재송부 요청 후 임명 강행 여부가 정국의 부담이 될 전망이다.",
+          "context": {
+            "background": "후보자는 학력 누락과 이력 불일치를 청문회에서 인정하고 사과했다.",
+            "issueContext": "야당뿐 아니라 범여권 정당까지 사퇴를 요구하는 가운데 여당은 장관 업무와 무관한 문제라며 방어한다.",
+            "coreQuestion": "이력 논란이 있는 후보자를 임명하는 것과 지명을 철회하는 것 중 어느 쪽이 국정 부담을 줄일까요?",
+            "resolution": "청문보고서는 채택되지 않았고 국회 심사 시한은 12월 16일이다."
+          },
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202612110955560496"
+            }
+          ],
+          "related": {
+            "title": "與, 한준호 청문회 이후에도 엄호...野 “임명 강행은 청년 모욕”",
+            "source": "M이코노미뉴스",
+            "url": "https://www.m-economynews.com/news/article.html?no=74319",
+            "type": "반박"
+          },
+          "topics": [
+            "인사청문회",
+            "국민의힘",
+            "민주당",
+            "검증",
+            "진보정당",
+            "국회"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261211-1",
+          "date": "2026.12.11",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "코스피 5.36% 급락 5,064 마감…AI 자금난 공포에 외국인 2.7조 매도",
+          "summary": "11일 코스피는 286.77포인트(5.36%) 급락한 5,064.32에 마감했다. 미국 AI 데이터센터 자금난 우려와 긴축 경계감에 외국인이 2조 원 넘게 팔았고 장 초반 매도 사이드카도 발동됐다.",
+          "why": "영국 클라우드 업체 엔스케일의 미국 데이터센터 공사 중단이 AI 투자 지속성 우려를 키웠기 때문이다.",
+          "soWhat": "외국인 매도와 투자심리 위축에 따른 변동성이 당분간 이어질 가능성이 크다.",
+          "context": {
+            "background": "올해 코스피는 6,000선을 넘나들며 반도체 대형주가 시장을 이끌었다.",
+            "issueContext": "삼성전자 5.89%, SK하이닉스 8.12% 급락 등 반도체 쏠림이 하락폭을 키웠다.",
+            "coreQuestion": "이번 급락은 일시적 과잉 반응일까요, AI 투자 사이클 변곡점의 신호일까요?",
+            "resolution": "원·달러 환율은 1,327.7원에 마쳤고 증권가는 단기 변동성 지속을 예상한다."
+          },
+          "sources": [
+            {
+              "name": "서울신문",
+              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209"
+            }
+          ],
+          "related": {
+            "title": "AI투자 불안에 또 무너진 반도체...코스피 5% 급락",
+            "source": "비즈워치",
+            "url": "https://news.bizwatch.co.kr/article/market/2026/12/11/0027",
+            "type": "유사"
+          },
+          "topics": [
+            "코스피",
+            "반도체",
+            "삼성전자",
+            "SK하이닉스",
+            "외국인",
+            "AI",
+            "사이드카"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261210-1",
           "date": "2026.12.10",
@@ -18275,10 +18350,86 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.10",
-      "period": "2026.12.09 08:00 ~ 2026.12.10 08:00",
-      "updatedAt": "2026.12.10 08:00 KST",
+      "latestDate": "2026.12.11",
+      "period": "2026.12.10 08:00 ~ 2026.12.11 08:00",
+      "updatedAt": "2026.12.11 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261211-1",
+          "date": "2026.12.11",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "트럼프 \"중국과 무역휴전 연장\"…1월 10일 만료 앞두고 시진핑 회동 예고",
+          "summary": "트럼프 대통령이 10일 1월 10일 만료 예정인 미중 무역휴전을 연장하겠다고 밝혔다. 기간 등 세부 내용은 제시하지 않았고 14~15일 마이애미 G20에서 시진핑 주석과 만날 예정이다.",
+          "why": "휴전 만료가 다가오는 가운데 대두 구매와 희토류 공급 문제를 정상회담 전에 정리하려는 의도다.",
+          "soWhat": "G20 정상회담에서 연장 기간과 중국의 이행 약속이 구체화될지가 관건이다.",
+          "context": {
+            "background": "양국은 관세 인하와 희토류·농산물 구매를 맞바꾸는 휴전을 여러 차례 연장해 왔다.",
+            "issueContext": "트럼프의 발언에 중국이 무엇을 약속했는지 불분명해 협상 레버리지가 약해질 수 있다는 지적이 나온다.",
+            "coreQuestion": "이번 연장은 갈등 해소의 단계일까요, 문제를 미루는 임시방편일까요?",
+            "resolution": "중국 외교부는 양측이 정상 간 합의를 이행하고 경제무역 관계를 안정시켜야 한다고 밝혔다."
+          },
+          "sources": [
+            {
+              "name": "U.S. News (AP)",
+              "url": "https://www.usnews.com/news/business/articles/2026-12-10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi"
+            }
+          ],
+          "related": {
+            "title": "Trump says US will extend its trade truce with China",
+            "source": "The Star (Bloomberg)",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/11/trump-says-us-will-extend-its-trade-truce-with-china",
+            "type": "반박"
+          },
+          "topics": [
+            "미중",
+            "관세",
+            "트럼프",
+            "무역",
+            "대두",
+            "희토류",
+            "G20"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261211-1",
+          "date": "2026.12.11",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "다우 1,586포인트 폭락…엔스케일 데이터센터 중단·긴축 우려에 AI주 투매",
+          "summary": "10일 다우지수가 1,586.58포인트(3.13%) 급락한 49,148.59에 마감했다. 엔비디아가 5.46% 떨어지는 등 AI·반도체주가 매도를 주도했다.",
+          "why": "엔비디아 지원을 받는 엔스케일이 자금 확보 문제로 웨스트버지니아 데이터센터 공사를 중단했고, 연준의 추가 인상 신호가 겹쳤다.",
+          "soWhat": "AI 인프라 자금 조달과 금리 경로가 시장의 핵심 변수로 부각될 전망이다.",
+          "context": {
+            "background": "연준은 9일 기준금리를 0.25%p 올려 4.00~4.25%로 정했고 내년 추가 인상을 시사했다.",
+            "issueContext": "AI 투자 수익성에 대한 의구심과 높은 물가가 동시에 주가를 눌렀다.",
+            "coreQuestion": "이번 폭락은 AI 투자 거품 붕괴의 시작일까요, 금융 조건 악화에 따른 일시 조정일까요?",
+            "resolution": "S&P500은 2.91%, 나스닥은 3.03% 하락했다."
+          },
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html"
+            }
+          ],
+          "related": {
+            "title": "AI Financing Fears Sparked A Global Tech Selloff",
+            "source": "Finimize",
+            "url": "https://finimize.com/content/ai-financing-fears-sparked-a-global-tech-selloff",
+            "type": "다름"
+          },
+          "topics": [
+            "연준",
+            "금리",
+            "나스닥",
+            "엔비디아",
+            "데이터센터",
+            "AI",
+            "인플레이션"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-eco-20261210-1",
           "date": "2026.12.10",
@@ -35925,10 +36076,84 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.10",
-      "period": "2026.12.09 08:00 ~ 2026.12.10 08:00",
-      "updatedAt": "2026.12.10 08:00 KST",
+      "latestDate": "2026.12.11",
+      "period": "2026.12.10 08:00 ~ 2026.12.11 08:00",
+      "updatedAt": "2026.12.11 08:00 KST",
       "issues": [
+        {
+          "id": "cn-pol-20261211-1",
+          "date": "2026.12.11",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "중앙경제공작회의 폐막…2027년 '더 적극적이고 효과적인' 재정·적당히 완화적 통화",
+          "summary": "중앙경제공작회의가 시진핑 주석 주재로 열려 2027년 경제 운영의 총기조를 '안정 속 전진'으로 정했다. 내수 확대와 취업 우선, 적극적 재정과 적당히 완화적 통화정책을 내세웠다.",
+          "why": "15차 5개년계획 초기 해에 내수 부진과 대외 불확실성에 대응할 정책 방향을 확정해야 했기 때문이다.",
+          "soWhat": "재정 효능 강조와 'AI+' 추진, 지방 재정 부담 완화가 내년 정책의 축이 될 전망이다.",
+          "context": {
+            "background": "중앙경제공작회의는 매년 12월 다음 해 경제정책 기조를 정하는 최고위급 회의다.",
+            "issueContext": "'더욱 적극적'이던 재정정책 표현이 '더욱 적극적이고 효과적'으로 바뀌어 규모보다 효율에 방점이 찍혔다.",
+            "coreQuestion": "규모 확대 없이 효율을 강조한 정책만으로 내수 회복이 가능할까요?",
+            "resolution": "회의는 인공지능 거버넌스 구축과 자본시장 안정 메커니즘 보완도 함께 주문했다."
+          },
+          "sources": [
+            {
+              "name": "경제참고보(신화)",
+              "url": "http://www.jjckb.cn/20261210/9259b43d9cd74e1397838ac498cf890d/c.html"
+            }
+          ],
+          "related": {
+            "title": "专家解读中央经济工作会议：降准降息时点仍待观察",
+            "source": "财联社",
+            "url": "https://www.cls.cn/detail/2559019",
+            "type": "유사"
+          },
+          "topics": [
+            "경제정책",
+            "재정",
+            "통화정책",
+            "내수",
+            "AI",
+            "5개년계획"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-eco-20261211-1",
+          "date": "2026.12.11",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "중국 11월 CPI 0.6%↑·PPI 5.3%↑…물가 상승세 둔화",
+          "summary": "국가통계국은 11월 CPI가 전년 대비 0.6%, PPI가 5.3% 올랐다고 발표했다. 두 지수 모두 전월보다 상승폭이 줄었고 CPI는 전월 대비 0.2% 내렸다.",
+          "why": "원유·비철금속 가격이 내리고 석탄 공급 긴장이 완화되면서 PPI 오름폭이 줄었다.",
+          "soWhat": "연간 CPI 상승률이 목표(약 2%)에 못 미치는 약 0.8%에 그쳐 내수 부양 압력이 이어질 전망이다.",
+          "context": {
+            "background": "올해 중국은 에너지·원자재 가격 영향으로 PPI가 높은 플러스를 보였다.",
+            "issueContext": "식품 가격은 3.7% 하락했고 근원 CPI는 0.8%로 보합이다.",
+            "coreQuestion": "물가 반등은 수요 회복의 신호일까요, 비용 요인에 따른 일시적 현상일까요?",
+            "resolution": "시장 예상(CPI 0.6%, PPI 5.2%)과 대체로 부합했다."
+          },
+          "sources": [
+            {
+              "name": "People's Daily Online",
+              "url": "http://en.people.cn/n3/2026/1209/c90000-20527669.html"
+            }
+          ],
+          "related": {
+            "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+            "source": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+            "type": "반박"
+          },
+          "topics": [
+            "물가",
+            "CPI",
+            "PPI",
+            "내수",
+            "디플레이션",
+            "통계"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-eco-20261210-1",
           "date": "2026.12.10",
@@ -52079,10 +52304,84 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.10",
-      "period": "2026.12.09 08:00 ~ 2026.12.10 08:00",
-      "updatedAt": "2026.12.10 08:00 KST",
+      "latestDate": "2026.12.11",
+      "period": "2026.12.10 08:00 ~ 2026.12.11 08:00",
+      "updatedAt": "2026.12.11 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261211-1",
+          "date": "2026.12.11",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "참의원 특별위, 식품 소비세 1% 감세법안 1표 차 부결…여당은 본회의 역전 가결 노려",
+          "summary": "참의원 특별위원회가 11일 식료품 소비세 감세 관련 법안을 1표 차로 부결했다. 야당 5당이 일제히 반대했고 여당은 본회의에서 역전 가결을 노린다.",
+          "why": "법안은 내년 4월부터 2년간 식료품 소비세율을 8%에서 1%로 낮추는 내용인데 야당은 재원 불명확 등을 이유로 반대했다.",
+          "soWhat": "회기 말(12일)을 앞두고 회기 연장과 본회의 처리 여부가 쟁점이 된다.",
+          "context": {
+            "background": "다카이치 정권은 중의원을 통과시킨 뒤 참의원에서 소수 여당 구조의 벽에 부딪혔다.",
+            "issueContext": "위원회 부결 뒤 본회의 가결은 1979년 이후 사례가 없다는 비판이 나온다.",
+            "coreQuestion": "위원회에서 부결된 법안을 본회의에서 뒤집는 것이 정당할까요?",
+            "resolution": "자민당과 입헌민주당은 11일 위원회 채결에 합의했고 결과는 부결이었다."
+          },
+          "sources": [
+            {
+              "name": "テレビ朝日系(ANN)",
+              "url": "https://news.yahoo.co.jp/articles/9075d3d2881062f369324c04db09f21fd71ff3fa"
+            }
+          ],
+          "related": {
+            "title": "立民代表、自民幹部を批判 消費減税法案の参院採決",
+            "source": "東京新聞(共同通信)",
+            "url": "https://www.tokyo-np.co.jp/article/533836",
+            "type": "반박"
+          },
+          "topics": [
+            "소비세",
+            "감세",
+            "참의원",
+            "자민당",
+            "입헌민주당",
+            "다카이치"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261211-1",
+          "date": "2026.12.11",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "닛케이평균 2,249엔 급락 5만7,564엔…미 AI주 급락에 5만8천 엔 붕괴",
+          "summary": "11일 닛케이평균은 전일 대비 2,249.43엔(3.76%) 하락한 5만7,564.61엔에 마감해 5만8,000엔을 밑돌았다. 미국 증시 급락과 AI 투자 우려로 반도체·하이테크주가 전면 약세였다.",
+          "why": "영국 업체의 미국 데이터센터 계획 중단으로 뉴욕 다우가 1,586달러 급락한 영향이 이어졌다.",
+          "soWhat": "17~18일 일본은행 회의와 미국 PPI 발표를 앞두고 변동성 장세가 이어질 전망이다.",
+          "context": {
+            "background": "닛케이평균은 AI·반도체 관련주 주도로 5만 엔대 후반까지 올라 있었다.",
+            "issueContext": "장 초반 2,000엔 넘게 빠진 뒤 저가권에서 횡보했고 11월 26일 이후 최저 수준이다.",
+            "coreQuestion": "AI 관련주 쏠림이 큰 일본 증시는 조정이 더 깊어질까요, 반등 기회가 될까요?",
+            "resolution": "주간 전망에서는 AI 투자 우려와 고금리가 부담으로 지목됐다."
+          },
+          "sources": [
+            {
+              "name": "デイリースポーツ(共同通信)",
+              "url": "https://www.daily.co.jp/society/economics/2026/12/11/0021126479.shtml"
+            }
+          ],
+          "related": {
+            "title": "来週の日経平均見通し（12/14～12/18）",
+            "source": "外為どっとコム",
+            "url": "https://gaitame.com/media/entry/2026/12/11/163800",
+            "type": "유사"
+          },
+          "topics": [
+            "닛케이",
+            "주가",
+            "AI",
+            "반도체",
+            "일본은행",
+            "금리"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261210-1",
           "date": "2026.12.10",
