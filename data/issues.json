@@ -113,10 +113,86 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.12",
-      "period": "2026.12.11 08:00 ~ 2026.12.12 08:00",
-      "updatedAt": "2026.12.12 08:00 KST",
+      "latestDate": "2026.12.13",
+      "period": "2026.12.12 08:00 ~ 2026.12.13 08:00",
+      "updatedAt": "2026.12.13 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261213-1",
+          "date": "2026.12.13",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "국민의힘, 헌재 앞 의총·규탄대회로 대법원장 탄핵 기각 압박",
+          "summary": "국민의힘이 11일 헌법재판소 인근에서 의원총회와 '사법독립 수호 범국민대회'를 열고 조희대 대법원장 탄핵안의 신속한 각하·기각을 촉구했다. 여당은 사법부 책임을 묻는 정당한 절차라는 입장이다.",
+          "why": "탄핵소추안이 10일 가결돼 직무가 정지되고 사건이 헌재로 넘어갔기 때문이다.",
+          "soWhat": "헌재가 주심 배당 뒤 변론준비절차 여부를 정하면 여야의 장외 공방이 심판 일정과 맞물려 길어질 전망이다.",
+          "context": {
+            "background": "범여권 5당이 10일 탄핵소추안을 169표로 가결했고 국민의힘은 표결에 불참했다.",
+            "issueContext": "국민의힘은 정치적 탄핵이라며 보이콧과 장외 투쟁에 나섰고, 민주당은 헌재의 법리 판단을 요구한다.",
+            "coreQuestion": "대법원장 탄핵을 둘러싼 장외 압박은 사법 독립을 지키는 일일까요, 헌재를 압박하는 일일까요?",
+            "resolution": "직무가 정지된 상태로 헌재 심판이 시작됐고 결정 시점은 정해지지 않았다."
+          },
+          "sources": [
+            {
+              "name": "한국센터",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453007"
+            }
+          ],
+          "related": {
+            "title": "민주당 주도 탄핵안 찬성 169표로 가결…헌재 판단에 거취 달려",
+            "source": "CEO스코어데일리",
+            "url": "https://www.ceoscoredaily.com/page/view/2026121019033696463",
+            "type": "반박"
+          },
+          "topics": [
+            "탄핵",
+            "대법원",
+            "조희대",
+            "사법부",
+            "국민의힘",
+            "헌법재판소",
+            "장외투쟁"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261213-1",
+          "date": "2026.12.13",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "코스피 5.36% 급락 5064 마감…매도 사이드카 발동",
+          "summary": "코스피가 11일 전 거래일보다 286.77포인트(5.36%) 내린 5064.32에 마감했다. 장 초반 매도 사이드카가 발동됐고 외국인이 약 2조6900억원을 순매도했다.",
+          "why": "미국 AI 데이터센터 투자 차질과 미 연준의 추가 긴축 우려가 겹쳤기 때문이다.",
+          "soWhat": "다음 주 미국 물가·AI 업종 흐름에 따라 변동성이 이어질 수 있다.",
+          "context": {
+            "background": "연준이 이번 주 금리를 올리고 내년 추가 인상을 예고하며 위험자산 선호가 약해졌다.",
+            "issueContext": "삼성전자 등 반도체 대형주 낙폭이 컸고 개인만 순매수했다.",
+            "coreQuestion": "이번 급락은 일시적 조정일까요, 긴축과 AI 자금난이 만든 추세 전환의 시작일까요?",
+            "resolution": "지수는 장중 저점 부근에서 마감했고 시장은 다음 주를 고비로 보고 있다."
+          },
+          "sources": [
+            {
+              "name": "머니투데이",
+              "url": "https://www.mt.co.kr/article/2026121115435141074"
+            }
+          ],
+          "related": {
+            "title": "삼전닉스 와르르…'검은 금요일' 코스피 5.3% 폭락",
+            "source": "SBS Biz",
+            "url": "https://biz.sbs.co.kr/amp/article/20000352265",
+            "type": "유사"
+          },
+          "topics": [
+            "코스피",
+            "사이드카",
+            "반도체",
+            "삼성전자",
+            "연준",
+            "급락",
+            "AI"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261212-1",
           "date": "2026.12.12",
@@ -18535,10 +18611,158 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.12",
-      "period": "2026.12.11 08:00 ~ 2026.12.12 08:00",
-      "updatedAt": "2026.12.12 08:00 KST",
+      "latestDate": "2026.12.13",
+      "period": "2026.12.12 08:00 ~ 2026.12.13 08:00",
+      "updatedAt": "2026.12.13 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261213-1",
+          "date": "2026.12.13",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "AOC, 2028년 뉴욕 상원의원 도전 선언…대선 출마는 접어",
+          "summary": "알렉산드리아 오카시오코르테스 하원의원이 8일 슈머 의원의 은퇴로 비는 뉴욕 상원 의석에 2028년 도전하겠다고 밝혔다. 대선 출마는 하지 않겠다고 했지만 장래 도전을 배제하진 않았다.",
+          "why": "척 슈머 상원 원내대표가 은퇴를 발표한 직후 후계 구도가 열렸기 때문이다.",
+          "soWhat": "2028 민주당 대선 구도에서 진보 진영의 유력 주자가 빠져 경선 판도가 달라질 수 있다.",
+          "context": {
+            "background": "슈머 의원이 은퇴를 발표했고 AOC는 그동안 상원과 대선 사이에서 거취를 고민해 왔다.",
+            "issueContext": "일부 진보 인사는 확정이 아닌 의향일 뿐이라며 재고를 촉구했다.",
+            "coreQuestion": "AOC의 상원행은 진보 진영의 현실적 선택일까요, 대선 기회를 놓치는 후퇴일까요?",
+            "resolution": "본인이 상원 도전을 공식 발표했고 대선 여부는 열어 두었다."
+          },
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://axios.com/2026/12/08/aoc-senate-2028-president"
+            }
+          ],
+          "related": {
+            "title": "Ocasio-Cortez announces 2028 US Senate bid after Schumer's retirement",
+            "source": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news",
+            "type": "유사"
+          },
+          "topics": [
+            "민주당",
+            "상원",
+            "선거",
+            "슈머",
+            "2028대선",
+            "진보"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-pol-20261213-2",
+          "date": "2026.12.13",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "백악관, 틱톡 합의금 3억달러를 트럼프 워싱턴 공사에 전용",
+          "summary": "백악관이 아동 개인정보 침해 건으로 받은 틱톡 합의금 중 3억달러를 트럼프 대통령의 워싱턴 건설·미화 사업에 쓰겠다고 밝혔다. 민주당과 감시단체는 의회 승인 없는 불법 전용이라고 비판한다.",
+          "why": "트럼프 행정부가 의회 예산을 거치지 않고 대통령 구상 사업의 재원을 마련하려 했기 때문이다.",
+          "soWhat": "전용의 적법성을 둘러싼 의회 조사와 소송이 이어질 가능성이 크다.",
+          "context": {
+            "background": "법무부는 8월 틱톡과 4억달러 규모 합의를 맺었고 합의 조건에 국립공원관리청 계좌 이체가 포함됐다고 밝혔다.",
+            "issueContext": "공개된 합의문에는 이런 용도가 명시되지 않았고 국가 재정은 의회 권한이라는 반론이 나온다.",
+            "coreQuestion": "합의금을 대통령 사업에 쓰는 것은 행정부 재량일까요, 의회 예산권 침해일까요?",
+            "resolution": "정부는 적법하다고 옹호했고 일부 자금은 이미 사용된 것으로 보도됐다."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects"
+            }
+          ],
+          "related": {
+            "title": "Trump admin defends use of TikTok settlement funds for DC beautification projects",
+            "source": "Scripps News",
+            "url": "https://scrippsnews.com/politics/the-president/trump-admin-defends-use-of-tiktok-settlement-funds-for-dc-beautification-projects",
+            "type": "반박"
+          },
+          "topics": [
+            "트럼프행정부",
+            "틱톡",
+            "예산",
+            "의회",
+            "백악관",
+            "소송"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261213-1",
+          "date": "2026.12.13",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "연준, 2026년 마지막 회의서 25bp 인상…내년 두 차례 추가 시사",
+          "summary": "연준이 9일 만장일치로 기준금리를 0.25%포인트 올려 4~4.25%로 정했고 점도표는 내년 두 차례 추가 인상을 가리켰다. 워시 의장이 첫 인상 국면을 이끌고 있다.",
+          "why": "물가 압력을 잡기 위한 긴축 기조를 이어가려는 판단이다.",
+          "soWhat": "달러 강세와 신흥국·아시아 증시 압박이 커질 수 있다.",
+          "context": {
+            "background": "연준은 9월 3년 만에 금리를 올린 뒤 10월 동결했다.",
+            "issueContext": "11월 고용이 예상 밖 감소해 긴축 속도에 의문이 제기된다.",
+            "coreQuestion": "연준의 추가 긴축은 물가를 잡는 데 필요한 조치일까요, 둔화하는 경기를 해치는 과잉 대응일까요?",
+            "resolution": "인상이 결정됐고 점도표상 2027년 추가 인상이 예고됐다."
+          },
+          "sources": [
+            {
+              "name": "Central Banking",
+              "url": "https://www.centralbanking.com/node/7978186"
+            }
+          ],
+          "related": {
+            "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
+            "source": "The Star",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/07/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound",
+            "type": "다름"
+          },
+          "topics": [
+            "연준",
+            "금리",
+            "통화정책",
+            "긴축",
+            "고용",
+            "달러"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261213-2",
+          "date": "2026.12.13",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "Nscale, 앤트로픽용 웨스트버지니아 데이터센터 공사 중단",
+          "summary": "엔비디아가 투자한 영국 AI 클라우드 기업 Nscale이 자금 조달 차질로 앤트로픽용 모나크 캠퍼스 공사를 일시 중단했다. 코어위브 등 관련주가 3~4% 하락했다.",
+          "why": "신규 자본 조달이 지연되며 AI 인프라 업체들의 자금난이 드러났기 때문이다.",
+          "soWhat": "AI 데이터센터 투자 사이클의 과열 우려가 커지며 반도체·AI 주가에 부담이 될 수 있다.",
+          "context": {
+            "background": "Nscale은 IPO를 미루고 16.5억달러 규모 인수 계약도 파트너십으로 바꿨다.",
+            "issueContext": "엔비디아의 분기보고서 제출 지연과 맞물려 AI 투자 신뢰가 흔들린다.",
+            "coreQuestion": "이번 중단은 일부 업체의 자금 문제일까요, AI 인프라 투자 거품 붕괴의 신호일까요?",
+            "resolution": "공사는 내년 초 신규 자금 조달 전까지 보류될 수 있다."
+          },
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+            }
+          ],
+          "related": {
+            "title": "Nscale may hit pause on its $35 billion IPO",
+            "source": "Finimize",
+            "url": "https://finimize.com/content/nscale-may-hit-pause-on-its-35-billion-ipo",
+            "type": "다름"
+          },
+          "topics": [
+            "AI",
+            "데이터센터",
+            "엔비디아",
+            "앤트로픽",
+            "코어위브",
+            "투자"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261212-1",
           "date": "2026.12.12",
@@ -36409,10 +36633,85 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.12",
-      "period": "2026.12.11 08:00 ~ 2026.12.12 08:00",
-      "updatedAt": "2026.12.12 08:00 KST",
+      "latestDate": "2026.12.13",
+      "period": "2026.12.12 08:00 ~ 2026.12.13 08:00",
+      "updatedAt": "2026.12.13 08:00 KST",
       "issues": [
+        {
+          "id": "cn-eco-20261213-1",
+          "date": "2026.12.13",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "중앙경제공작회의 폐막…2027년 '적극적 재정·적당히 완화적 통화' 기조",
+          "summary": "중국이 9~10일 베이징에서 중앙경제공작회의를 열어 2027년 경제 운용 방향을 정했다. 더 적극적인 재정정책과 적절히 완화적인 통화정책, 내수 확대와 취업 우선이 핵심이다.",
+          "why": "15차 5개년계획 첫해 성장 동력을 확보하고 내수 중심 성장을 굳히려는 것이다.",
+          "soWhat": "내년 재정·통화 규모와 소비 부양책이 3월 양회에서 구체화될 전망이다.",
+          "context": {
+            "background": "올해 1~3분기 GDP는 4.6% 성장했고 내수 기여율이 70%를 넘었다.",
+            "issueContext": "정책 여력과 구조 조정, 리스크 관리 사이의 균형이 과제다.",
+            "coreQuestion": "내년 거시정책은 성장 방어에 충분할까요, 구조 개혁의 속도를 늦추게 될까요?",
+            "resolution": "회의에서 2027년 정책 방향이 확정됐다."
+          },
+          "sources": [
+            {
+              "name": "신랑뉴스",
+              "url": "https://news.sina.cn/2026-12-11/detail-inkctkts6025281.d.html"
+            }
+          ],
+          "related": {
+            "title": "八个维度读懂明年经济工作,中央经济工作会议最新解读来了",
+            "source": "凤凰网财经",
+            "url": "https://finance.ifeng.com/c/8ykehISzh9E",
+            "type": "유사"
+          },
+          "topics": [
+            "경제정책",
+            "재정",
+            "통화정책",
+            "내수",
+            "5개년계획",
+            "GDP",
+            "국무원"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-eco-20261213-2",
+          "date": "2026.12.13",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "중국 1~11월 교역 20.8% 증가…수입이 수출보다 빨리 늘어",
+          "summary": "중국 해관총서는 1~11월 화물 무역 총액이 49.8조위안으로 전년 대비 20.8% 늘었다고 8일 발표했다. 수출은 18.1%, 수입은 24.6% 증가했다.",
+          "why": "아세안 교역 확대와 기계·전자 제품 수출이 성장을 이끌었다.",
+          "soWhat": "교역 상대국과의 무역 마찰과 환율 부담이 커질 수 있다.",
+          "context": {
+            "background": "작년 같은 기간 증가율은 3.6%였다.",
+            "issueContext": "대미 교역은 8.6%, 대EU는 8.9% 늘어 아세안(24.8%)에 못 미쳤다.",
+            "coreQuestion": "중국의 교역 급증은 지속 가능한 성장일까요, 무역 불균형을 키우는 요인일까요?",
+            "resolution": "11월 한 달 교역은 4.99조위안으로 27.8% 늘었다."
+          },
+          "sources": [
+            {
+              "name": "신화망",
+              "url": "https://www.xinhuanet.com/20261208/9c10a20045fb4281bae394b733e90068/c.html"
+            }
+          ],
+          "related": {
+            "title": "China's trade surplus is on track for a record year",
+            "source": "Investment Executive",
+            "url": "https://www.investmentexecutive.com/news/economy/chinas-trade-surplus-is-on-track-for-a-record-year/",
+            "type": "다름"
+          },
+          "topics": [
+            "무역",
+            "수출",
+            "수입",
+            "아세안",
+            "무역흑자",
+            "통상"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-pol-20261212-1",
           "date": "2026.12.12",
@@ -52745,10 +53044,85 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.12",
-      "period": "2026.12.11 08:00 ~ 2026.12.12 08:00",
-      "updatedAt": "2026.12.12 08:00 KST",
+      "latestDate": "2026.12.13",
+      "period": "2026.12.12 08:00 ~ 2026.12.13 08:00",
+      "updatedAt": "2026.12.13 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261213-1",
+          "date": "2026.12.13",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "식료품 소비세 감세법안, 참의원 특별위에서 1표 차 부결…회기 23일까지 연장",
+          "summary": "식료품 소비세 감세 법안이 11일 밤 참의원 특별위원회에서 1표 차로 부결됐다. 중의원은 회기를 23일까지 11일 연장했고 본회의 표결은 14일 이후가 될 전망이다.",
+          "why": "야당이 일제히 반대했고 여당은 연내 법안 성립을 노려 회기를 늘렸다.",
+          "soWhat": "본회의에서 여당이 보수당 등의 표를 보태 124표로 역전 가결을 노린다.",
+          "context": {
+            "background": "자민·유신이 식료품 감세와 중의원 정수 31석 삭감법을 함께 처리하려 했다.",
+            "issueContext": "본회의 과반선이 123표로 여당 119표에 소수 표가 더해져야 한다.",
+            "coreQuestion": "특별위 부결을 본회의에서 뒤집는 것은 정치적 정당성이 있을까요, 여당의 무리수일까요?",
+            "resolution": "회기는 23일까지 연장됐고 본회의 표결이 남았다."
+          },
+          "sources": [
+            {
+              "name": "OANDA증권",
+              "url": "https://www.oanda.jp/lab-education/market_news/20261211_food_tax_senate_vote/"
+            }
+          ],
+          "related": {
+            "title": "日本共産党 赤旗 — 会期延長に反対、消費税関連法案は廃案に",
+            "source": "しんぶん赤旗",
+            "url": "https://www.jcp.or.jp/akahata/aik26/2026-12-11/2026121101_01_0.php",
+            "type": "반박"
+          },
+          "topics": [
+            "소비세",
+            "감세",
+            "참의원",
+            "자민당",
+            "유신회",
+            "선거제도",
+            "다카이치"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261213-1",
+          "date": "2026.12.13",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "엔화 달러당 161엔대 후반…7월 이후 최약세, 재무상 '과감한 조치'",
+          "summary": "11일 외환시장에서 엔화가 1달러=161엔대 후반까지 떨어져 7월 이후 최약세를 보였다. 가타야마 재무상은 필요하면 언제든 주저 없이 과감한 조치를 취하겠다고 밝혔다.",
+          "why": "연준이 금리를 올리고 내년에도 추가 인상을 예고해 미일 금리차 확대가 의식됐기 때문이다.",
+          "soWhat": "17일 일본은행 금융정책회의에서 금리 인상 여부와 개입 가능성이 시장의 초점이다.",
+          "context": {
+            "background": "FRB의 인상 지속 관측으로 엔 매도·달러 매수가 이어졌다.",
+            "issueContext": "일본은행은 17일부터 회의에서 금리 인상 방향으로 논의할 것으로 보도됐다.",
+            "coreQuestion": "엔저를 막으려면 일본은행의 금리 인상이 먼저일까요, 외환 개입이 먼저일까요?",
+            "resolution": "정부는 구두 경고로 시장을 견제하고 있다."
+          },
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90282"
+            }
+          ],
+          "related": {
+            "title": "東京円、161円台後半",
+            "source": "구마니치",
+            "url": "https://kumanichi.com/articles/2067550",
+            "type": "유사"
+          },
+          "topics": [
+            "엔화",
+            "엔저",
+            "환율",
+            "일본은행",
+            "금리",
+            "연준"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261212-1",
           "date": "2026.12.12",
