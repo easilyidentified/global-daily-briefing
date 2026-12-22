@@ -113,10 +113,189 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.16",
-      "period": "2026.12.15 08:00 ~ 2026.12.16 08:00",
-      "updatedAt": "2026.12.16 08:00 KST",
+      "latestDate": "2026.12.22",
+      "period": "2026.12.21 08:00 ~ 2026.12.22 08:00",
+      "updatedAt": "2026.12.22 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261222-1",
+          "date": "2026.12.22",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "조희대 탄핵 후 첫 본회의…여당 법안 처리 시도, 국민의힘 필리버스터 대응",
+          "summary": "대법원장 탄핵소추안 처리 후 첫 본회의가 22일 열려 민주당은 민생·일몰 법안 처리를, 국민의힘은 필리버스터를 예고했다.",
+          "why": "탄핵 후폭풍으로 여야 대치가 이어지는 가운데 연말 일몰 법안의 처리 시한이 다가왔기 때문이다.",
+          "soWhat": "필리버스터 범위에 따라 일몰 법안 처리 시점이 갈리고 연말 정국 경색이 길어질 수 있다.",
+          "context": {
+            "background": "국회는 조희대 대법원장 탄핵소추안을 가결했고 헌법재판소가 심판을 맡았다.",
+            "issueContext": "민주당은 탄핵 판단을 헌재에 맡기고 민생법안을 처리하자는 입장이고, 국민의힘은 법안 상정 때 필리버스터로 맞선다.",
+            "coreQuestion": "여야는 일몰 법안을 합의 처리할까요, 필리버스터 대치로 시한을 넘길까요?",
+            "resolution": "필리버스터 범위는 당일 결정될 예정이며 최종 처리 결과는 미정이다."
+          },
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/politics/assembly/6394388"
+            }
+          ],
+          "related": {
+            "title": "민주당 본회의 강행 예고…조희대 탄핵 후폭풍에 연말 정국 경색",
+            "source": "독립신문",
+            "url": "https://www.ainews1.co.kr/news/articleView.html?idxno=40075",
+            "type": "유사"
+          },
+          "topics": [
+            "국회",
+            "필리버스터",
+            "탄핵",
+            "대법원",
+            "국민의힘"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-pol-20261222-2",
+          "date": "2026.12.22",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "조희대 탄핵 논의 본격화…헌재, 재판관 회의 개최",
+          "summary": "헌법재판소가 조희대 대법원장 탄핵심판과 관련해 재판관 회의를 열고 본격 논의에 들어갔다.",
+          "why": "소추의결서 접수 뒤 심리 절차를 정해야 하는 단계이기 때문이다.",
+          "soWhat": "준비기일과 증거 정리 결과에 따라 심판 일정이 가늠된다.",
+          "context": {
+            "background": "대법원장 탄핵소추안이 국회를 통과해 헌재에 접수됐다.",
+            "issueContext": "헌재가 국회와 조 대법원장 측에 입증계획과 증거목록 제출을 요구했다.",
+            "coreQuestion": "헌재의 결론은 인용일까요, 기각일까요?",
+            "resolution": "첫 변론준비기일은 29일로 지정됐고 선고 시점은 정해지지 않았다."
+          },
+          "sources": [
+            {
+              "name": "네이트 뉴스",
+              "url": "https://m.news.nate.com/view/20261221n03763"
+            }
+          ],
+          "related": {
+            "title": "헌재, 조희대·국회에 \"22일까지 증거목록 내라\"...29일 첫 준비기일",
+            "source": "파이낸셜뉴스",
+            "url": "https://www.fnnews.com/news/202612161114002856",
+            "type": "다름"
+          },
+          "topics": [
+            "탄핵",
+            "대법원",
+            "조희대",
+            "헌법재판소",
+            "재판"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261222-1",
+          "date": "2026.12.22",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "코스피 2.7% 급등한 5290 마감…외국인 매도에도 기관이 떠받쳐",
+          "summary": "코스피가 21일 2.72% 오른 5,290.34에 마감했고 외국인은 매도했지만 기관이 1조 원 넘게 순매수했다.",
+          "why": "기관 매수세와 삼성전자·현대차 등 대형주 강세가 지수를 끌어올렸다.",
+          "soWhat": "외국인 매도세가 이어지는 한 지수 상승의 지속 여부는 불확실하다.",
+          "context": {
+            "background": "코스피는 최근 외국인 연속 매도 속에 변동성이 컸다.",
+            "issueContext": "외국인이 12거래일 연속 순매도했지만 지수는 반등했다.",
+            "coreQuestion": "이번 반등은 일시적일까요, 추세 전환일까요?",
+            "resolution": "원·달러 환율은 5.7원 내린 1332.4원에 주간 거래를 마쳤다."
+          },
+          "sources": [
+            {
+              "name": "와우TV",
+              "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210188"
+            }
+          ],
+          "related": {
+            "title": "악재마다 무너지던 코스피…드디어 '맷집' 생기나",
+            "source": "파이낸셜뉴스",
+            "url": "https://www.fnnews.com/news/202612220923164600",
+            "type": "다름"
+          },
+          "topics": [
+            "코스피",
+            "증시",
+            "외국인",
+            "삼성전자",
+            "환율"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261222-2",
+          "date": "2026.12.22",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "조희대 탄핵 뒤 첫 본회의…일몰 3일 남은 기촉법 기로",
+          "summary": "기업구조조정촉진법이 25일 일몰을 앞두고 있어 22일 본회의 처리 여부가 관건이다.",
+          "why": "여야 대치로 일몰 법안 처리 일정이 불투명해졌기 때문이다.",
+          "soWhat": "처리되지 않으면 기업 구조조정 제도에 공백이 생길 수 있다.",
+          "context": {
+            "background": "기촉법은 기한이 정해진 한시법이다.",
+            "issueContext": "예금자보호법·청년고용촉진특별법은 31일 일몰 예정이다.",
+            "coreQuestion": "기촉법은 시한 안에 처리될까요, 일몰될까요?",
+            "resolution": "필리버스터 종결 표결 이후 처리 가능성이 거론된다."
+          },
+          "sources": [
+            {
+              "name": "네이트 뉴스",
+              "url": "https://m.news.nate.com/view/20261222n17050"
+            }
+          ],
+          "related": {
+            "title": "대법원장 탄핵소추 후 첫 본회의 개회… 여야 '민생법안 처리' vs '필리버스터' 대치",
+            "source": "타임뉴스",
+            "url": "https://www.timenews.co.kr/article/1802336",
+            "type": "유사"
+          },
+          "topics": [
+            "구조조정",
+            "국회",
+            "필리버스터",
+            "법안",
+            "금융당국"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-oth-20261222-1",
+          "date": "2026.12.22",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "동지 아침 최저 -7도 영하권 추위…수도권·충청 미세먼지 '나쁨'",
+          "summary": "동지인 22일 아침 최저기온이 영하 7도까지 내려가고 수도권·충청은 미세먼지 '나쁨'이 예상됐다.",
+          "why": "서풍을 타고 온 국외 미세먼지와 대기 정체가 겹쳤기 때문이다.",
+          "soWhat": "성탄절부터는 북극 한파가 예보돼 추위 대비가 필요하다.",
+          "context": {
+            "background": "21일에도 아침 추위와 한파 영향예보가 나왔다.",
+            "issueContext": "추위가 잠시 누그러지는 사이 중부지방에서 미세먼지 농도가 높아진다.",
+            "coreQuestion": "성탄절 한파는 올겨울 가장 매서울까요?",
+            "resolution": "기상청은 성탄절 무렵 북극 한파를 예보했다."
+          },
+          "sources": [
+            {
+              "name": "네이트 뉴스",
+              "url": "https://m.news.nate.com/view/20261221n31354"
+            }
+          ],
+          "related": {
+            "title": "[내일날씨] \"날씨가 왜 이래\"…'황사'에 '한파'까지 밀려와",
+            "source": "아이뉴스24",
+            "url": "https://inews24.com/view/1961889",
+            "type": "다름"
+          },
+          "topics": [
+            "한파",
+            "미세먼지",
+            "기상청",
+            "기온"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261216-1",
           "date": "2026.12.16",
@@ -18827,10 +19006,82 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.16",
-      "period": "2026.12.15 08:00 ~ 2026.12.16 08:00",
-      "updatedAt": "2026.12.16 08:00 KST",
+      "latestDate": "2026.12.22",
+      "period": "2026.12.21 08:00 ~ 2026.12.22 08:00",
+      "updatedAt": "2026.12.22 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261222-1",
+          "date": "2026.12.22",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "트럼프 \"이란 패배 직전\"…민주당, 국방수권법 저지",
+          "summary": "트럼프 대통령이 이란이 패배 직전이라며 국방수권법 통과를 촉구했으나 상원 절차 표결은 필요 60표에 4표 모자랐다.",
+          "why": "민주당이 내년 1월 의회 다수당 전환을 앞두고 이란 군사작전 제한을 요구하고 있기 때문이다.",
+          "soWhat": "1월 1일까지 처리되지 않으면 65년 만의 국방수권법 불발이 된다.",
+          "context": {
+            "background": "의회는 이달 임시예산을 통과시켜 3월 19일까지 정부 자금을 확보했다.",
+            "issueContext": "상원은 국방수권법 절차 표결에서 56대 42로 60표에 못 미쳤다.",
+            "coreQuestion": "국방수권법은 연내 처리될까요, 불발될까요?",
+            "resolution": "처리 시한은 1월 1일이며 결론은 나지 않았다."
+          },
+          "sources": [
+            {
+              "name": "The National",
+              "url": "https://thenationalnews.com/news/us/2026/12/21/trump-iran-ndaa-defeat"
+            }
+          ],
+          "related": {
+            "title": "Congress Funds Iran War Into 2027 as House Rejects Annual Defense Bill",
+            "source": "NIAC",
+            "url": "https://insights.niacouncil.org/p/congress-funds-iran-war-into-2027",
+            "type": "다름"
+          },
+          "topics": [
+            "이란",
+            "국방",
+            "상원",
+            "트럼프",
+            "민주당"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261222-1",
+          "date": "2026.12.22",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "S&P500 0.66% 상승한 7,349 마감…4거래일 연속 올라",
+          "summary": "미국 증시가 21일 4거래일 연속 상승했고 S&P500은 7,349.16, 나스닥은 25,017.28로 마감했다.",
+          "why": "AI 관련주 강세가 상승을 이끌었다.",
+          "soWhat": "23일 3분기 GDP 확정치와 PCE 물가 발표가 다음 변수다.",
+          "context": {
+            "background": "지난주 S&P500은 3.3% 올랐다.",
+            "issueContext": "10년물 국채금리가 5%대에서 유지되고 AI 위험과 유가, 연준 금리 전망이 부담으로 거론된다.",
+            "coreQuestion": "이 반등은 이어질까요, 금리 부담에 막힐까요?",
+            "resolution": "지수는 여전히 사상 최고치 아래에 있다."
+          },
+          "sources": [
+            {
+              "name": "CEOeconomy",
+              "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
+            }
+          ],
+          "related": {
+            "title": "U.S. Stocks Rise as AI Risks, Fed Rates and Oil Weigh",
+            "source": "Eurasia Business News",
+            "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
+            "type": "다름"
+          },
+          "topics": [
+            "증시",
+            "나스닥",
+            "금리",
+            "국채금리",
+            "AI"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261216-1",
           "date": "2026.12.16",
@@ -37029,10 +37280,45 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.16",
-      "period": "2026.12.15 08:00 ~ 2026.12.16 08:00",
-      "updatedAt": "2026.12.16 08:00 KST",
+      "latestDate": "2026.12.22",
+      "period": "2026.12.21 08:00 ~ 2026.12.22 08:00",
+      "updatedAt": "2026.12.22 08:00 KST",
       "issues": [
+        {
+          "id": "cn-pol-20261222-1",
+          "date": "2026.12.22",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "중국-중앙아시아 외교장관 제7차 회담 열려 공동성명 발표",
+          "summary": "왕이 외교부장이 푸젠성 취안저우에서 중국-중앙아시아 외교장관 제7차 회담을 주재하고 공동성명을 발표했다.",
+          "why": "내년 중국-중앙아시아 수교 35주년을 앞두고 협력 틀을 점검하기 위해서다.",
+          "soWhat": "수교 35주년 기념 행사가 이어질 예정이다.",
+          "context": {
+            "background": "중국-중앙아시아 외교장관 회담은 정례 협의체다.",
+            "issueContext": "공동성명에 내년 공동 기념행사 개최가 담겼다.",
+            "coreQuestion": "중앙아시아와의 협력은 더 깊어질까요?",
+            "resolution": "공동성명이 발표됐다."
+          },
+          "sources": [
+            {
+              "name": "신화망",
+              "url": "https://www.news.cn/politics/leaders/20261221/01f885b325774c29bec65a90b8c62dd5/c.html"
+            }
+          ],
+          "related": {
+            "title": "中国－中亚外长第七次会晤联合声明",
+            "source": "中新网",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752445.shtml",
+            "type": "유사"
+          },
+          "topics": [
+            "중앙아시아",
+            "외교",
+            "왕이",
+            "협력"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-pol-20261216-1",
           "date": "2026.12.16",
@@ -53584,10 +53870,150 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.16",
-      "period": "2026.12.15 08:00 ~ 2026.12.16 08:00",
-      "updatedAt": "2026.12.16 08:00 KST",
+      "latestDate": "2026.12.22",
+      "period": "2026.12.21 08:00 ~ 2026.12.22 08:00",
+      "updatedAt": "2026.12.22 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261222-1",
+          "date": "2026.12.22",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "다카이치 총리, 정노사 회의서 고수준 임금 인상 지속 요청",
+          "summary": "다카이치 총리가 정노사 회의에서 높은 수준의 임금 인상 지속과 중소기업의 환경 정비를 요청했다.",
+          "why": "물가 상승 속에서 임금 인상 흐름을 이어가려는 것이다.",
+          "soWhat": "중소기업의 가격 전가와 거래 적정화가 과제로 부각된다.",
+          "context": {
+            "background": "정부·노동계·경영계는 매년 연말 임금 환경을 논의한다.",
+            "issueContext": "중소기업이 지속적으로 임금을 올릴 환경 조성이 쟁점이다.",
+            "coreQuestion": "중소기업까지 임금 인상이 번질까요?",
+            "resolution": "총리가 요청했고 구체 조치는 이후 논의된다."
+          },
+          "sources": [
+            {
+              "name": "시사닷컴",
+              "url": "https://www.jiji.com/jc/article?k=2026122100918&g=pol"
+            }
+          ],
+          "related": {
+            "title": "政労使の意見交換",
+            "source": "首相官邸",
+            "url": "https://www.kantei.go.jp/jp/105/actions/202612/21seiroushi.html",
+            "type": "유사"
+          },
+          "topics": [
+            "임금",
+            "임금협상",
+            "다카이치",
+            "중소기업"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-pol-20261222-2",
+          "date": "2026.12.22",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "다카이치 총리, 내년도 예산안을 이번 주 각의 결정 방침",
+          "summary": "다카이치 총리가 2027년도 예산안을 올해 2차 보정예산안과 함께 이번 주 각의 결정하겠다고 밝혔다.",
+          "why": "연말 예산 편성 일정에 맞춘 것이다.",
+          "soWhat": "예산안 규모와 내용이 이번 주 확정된다.",
+          "context": {
+            "background": "정부는 매년 연말 예산안을 각의 결정한다.",
+            "issueContext": "자민당 역원회에서 방침이 공개됐다.",
+            "coreQuestion": "예산안은 어떤 내용으로 확정될까요?",
+            "resolution": "각의 결정 결과는 이번 주 확인된다."
+          },
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95317"
+            }
+          ],
+          "related": {
+            "title": "高市首相、政策アピールを指示 統一選踏まえ「年末年始、地元に成果を」",
+            "source": "시사닷컴",
+            "url": "https://www.jiji.com/jc/article?k=2026122101014&g=pol&m=rss",
+            "type": "다름"
+          },
+          "topics": [
+            "예산",
+            "보정예산",
+            "다카이치",
+            "자민당"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261222-1",
+          "date": "2026.12.22",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "닛케이평균 956엔 오른 61,438엔…3일 연속 상승",
+          "summary": "21일 닛케이평균이 956.41엔 오른 61,438.76엔으로 마감해 2주 만에 6만 1천 엔대를 회복했다.",
+          "why": "소프트뱅크그룹과 방위 관련주가 지수를 끌어올렸다.",
+          "soWhat": "연말을 앞두고 상승 흐름이 이어질지가 관건이다.",
+          "context": {
+            "background": "닛케이평균은 직전 거래일 60,482.35엔이었다.",
+            "issueContext": "달러엔은 161엔대에서 움직였다.",
+            "coreQuestion": "상승세는 연말까지 이어질까요?",
+            "resolution": "3일 연속 올랐다."
+          },
+          "sources": [
+            {
+              "name": "가부탄",
+              "url": "https://kabutan.jp/news/marketnews/?b=n202612211015"
+            }
+          ],
+          "related": {
+            "title": "東証終値、９５６円高",
+            "source": "新潟日報",
+            "url": "https://www.niigata-nippo.co.jp/articles/-/965650",
+            "type": "유사"
+          },
+          "topics": [
+            "닛케이평균",
+            "증시",
+            "엔화",
+            "소프트뱅크"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-oth-20261222-1",
+          "date": "2026.12.22",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "홋카이도·산리쿠 앞바다 후발지진 주의정보 속 북일본 추위",
+          "summary": "18일 홋카이도 동쪽 앞바다 대지진에 따른 후발지진 주의정보가 발표된 가운데 22일에도 북일본에 강한 추위가 예상됐다.",
+          "why": "대지진 뒤 같은 지역에서 추가 지진 가능성이 커지기 때문이다.",
+          "soWhat": "방재 대비와 방한 대책을 함께 챙겨야 한다.",
+          "context": {
+            "background": "18일 홋카이도 동쪽 앞바다에서 대지진이 발생했다.",
+            "issueContext": "후발지진 주의정보가 유지되는 동안 대피 준비가 요청된다.",
+            "coreQuestion": "추가 지진에 충분히 대비돼 있을까요?",
+            "resolution": "주의정보가 발표되어 있다."
+          },
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261221de94791"
+            }
+          ],
+          "related": {
+            "title": "「後発地震注意情報」発表のなか深まる寒さ いわき市でも雪景色に",
+            "source": "Yahoo!ニュース",
+            "url": "https://news.yahoo.co.jp/articles/b6a0046e0296b91301ff62bb5a0ca3e07411a199",
+            "type": "유사"
+          },
+          "topics": [
+            "지진",
+            "방재",
+            "기온",
+            "대피"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261216-1",
           "date": "2026.12.16",
