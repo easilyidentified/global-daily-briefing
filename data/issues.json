@@ -113,10 +113,118 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.22",
-      "period": "2026.12.21 08:00 ~ 2026.12.22 08:00",
-      "updatedAt": "2026.12.22 08:00 KST",
+      "latestDate": "2026.12.24",
+      "period": "2026.12.23 08:00 ~ 2026.12.24 08:00",
+      "updatedAt": "2026.12.24 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261224-1",
+          "date": "2026.12.24",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "국민의힘, 본회의 남은 일몰법 8건 전부 필리버스터…민주당 '합의 파기' 반발",
+          "summary": "국민의힘이 23일 본회의에 상정된 일몰법 중 기촉법 외 8건에도 의원 전원이 필리버스터를 하겠다고 밝혔고, 민주당은 합의 파기라며 반발했다.",
+          "why": "조희대 대법원장 탄핵 소추에 맞설 수단이 필리버스터뿐이라는 것이 국민의힘의 입장이기 때문이다.",
+          "soWhat": "필리버스터가 연말까지 이어지면 일몰 법안 처리가 빠듯해지고 여야 대치가 길어질 수 있다.",
+          "context": {
+            "background": "국회는 대법원장 탄핵소추안을 처리했고 12월 임시국회에서 일몰 법안 처리가 쟁점이 됐다.",
+            "issueContext": "국민의힘은 기촉법 1건에만 필리버스터를 하기로 했다가 나머지 8건도 하기로 방침을 바꿨고 표결에는 불참할 방침이다.",
+            "coreQuestion": "여야는 연내 민생 법안을 처리할까요, 필리버스터 대치로 시한을 넘길까요?",
+            "resolution": "기촉법 개정안은 여당 주도로 통과됐고 나머지 법안은 필리버스터가 이어질 전망이다."
+          },
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202612231436341805"
+            }
+          ],
+          "related": {
+            "title": "필버정국 연말까지 간다…국힘 “탄핵 맞선 유일한 방법”",
+            "source": "헤럴드경제",
+            "url": "https://biz.heraldcorp.com/article/10978619",
+            "type": "반박"
+          },
+          "topics": [
+            "국회",
+            "필리버스터",
+            "탄핵",
+            "대법원",
+            "국민의힘"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261224-1",
+          "date": "2026.12.24",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "정부, 2027년 경제정책방향 발표…내년 성장률 3.9%·민생 50조원 투입",
+          "summary": "정부가 22일 2027년 경제정책방향을 확정해 내년 성장률을 3.9%로 전망하고 50조원 규모 민생 투자를 하겠다고 밝혔다.",
+          "why": "반도체·AI 호조의 성과를 일자리·금융·주거로 확산시키려는 취지다.",
+          "soWhat": "재정 집행 속도를 경기에 따라 조절하는 방향으로 바뀌어 상반기 조기집행 관행이 달라진다.",
+          "context": {
+            "background": "올해 성장률 전망은 3.8%이고 수출은 반도체 경기 호조에 힘입었다.",
+            "issueContext": "정부는 3대 민생프로젝트로 약 700만 명을 지원하고 반도체·AI 투자를 가속화하겠다는 계획이다.",
+            "coreQuestion": "반도체·AI 중심 성장의 온기는 민생까지 번질까요?",
+            "resolution": "정책 방향이 발표됐으며 구체적 집행은 내년 예산과 후속 대책에 달려 있다."
+          },
+          "sources": [
+            {
+              "name": "전자신문",
+              "url": "https://www.etnews.com/20261222000129"
+            }
+          ],
+          "related": {
+            "title": "정부, 2027년 경제정책방향 발표",
+            "source": "노컷뉴스",
+            "url": "https://www.nocutnews.co.kr/news/6625580",
+            "type": "유사"
+          },
+          "topics": [
+            "성장률",
+            "재정",
+            "반도체",
+            "AI",
+            "수출"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-oth-20261224-1",
+          "date": "2026.12.24",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "과총 '올해의 10대 과학기술 뉴스' 발표…누리호 5차 발사·AI기본법 선정",
+          "summary": "과총이 23일 발표한 올해의 10대 과학기술 뉴스에 누리호 5차 발사, AI기본법 시행, 대한민국 인공지능행동계획 등이 올랐다.",
+          "why": "연말을 맞아 한 해 과학기술계 성과와 정책 이슈를 정리하는 연례 발표다.",
+          "soWhat": "우주개발과 AI 전략이 내년 과학기술 정책의 중심축이 될 가능성이 높다.",
+          "context": {
+            "background": "AI기본법이 올해 1월 시행됐고 누리호는 차례로 발사에 성공했다.",
+            "issueContext": "우주·AI·R&D 혁신 분야가 주요 이슈로 꼽혔다.",
+            "coreQuestion": "올해 성과는 내년 R&D 투자 확대로 이어질까요?",
+            "resolution": "10대 뉴스 선정 결과가 발표됐다."
+          },
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202612231519396542"
+            }
+          ],
+          "related": {
+            "title": "누리호 5차 발사·AI기본법·PBS 폐지…과총, 올해 10대 과학기술 뉴스 발표",
+            "source": "아시아경제",
+            "url": "https://view.asiae.co.kr/article/2026122316290823206",
+            "type": "유사"
+          },
+          "topics": [
+            "누리호",
+            "AI",
+            "우주",
+            "연구",
+            "과학기술인상"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261222-1",
           "date": "2026.12.22",
@@ -19006,10 +19114,82 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.22",
-      "period": "2026.12.21 08:00 ~ 2026.12.22 08:00",
-      "updatedAt": "2026.12.22 08:00 KST",
+      "latestDate": "2026.12.24",
+      "period": "2026.12.23 08:00 ~ 2026.12.24 08:00",
+      "updatedAt": "2026.12.24 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261224-1",
+          "date": "2026.12.24",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "美 의회, 대중 반도체 수출통제 강화법 통과…트럼프 서명·거부 여부 주목",
+          "summary": "미 의회가 첨단 칩과 장비의 대중 수출통제를 강화하는 법안을 상원 만장일치, 하원 331대 0으로 통과시켜 트럼프 대통령의 서명만 남았다.",
+          "why": "엔비디아 청문회 이후 대중 칩 수출에 대한 의회의 우려가 초당적으로 커졌기 때문이다.",
+          "soWhat": "서명되면 동맹국에 장비 통제 동참 압박이 커지고 중국의 보복 가능성이 높아진다.",
+          "context": {
+            "background": "행정부는 그간 칩 수출 판단을 대통령 재량에 두려 했다.",
+            "issueContext": "백악관이 법안 거부를 촉구했다는 보도와 서명이 예상된다는 보도가 엇갈린다.",
+            "coreQuestion": "트럼프 대통령은 법안에 서명할까요, 거부할까요?",
+            "resolution": "서명 또는 거부 여부는 아직 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "Roll Call",
+              "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+            }
+          ],
+          "related": {
+            "title": "White House urges Congress to reject bill restricting Nvidia chip exports to China - report",
+            "source": "Seeking Alpha",
+            "url": "https://seekingalpha.com/news/4524267-white-house-urges-congress-to-reject-bill-restricting-nvidia-chip-exports-to-china---report",
+            "type": "반박"
+          },
+          "topics": [
+            "반도체",
+            "수출통제",
+            "엔비디아",
+            "미중",
+            "의회"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261224-1",
+          "date": "2026.12.24",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "미중, 부산 무역휴전 6개월 연장…내년 7월 10일까지",
+          "summary": "베선트 재무장관이 23일 미중 무역휴전을 내년 7월 10일까지 6개월 연장하기로 했다고 밝혔다.",
+          "why": "휴전이 내년 1월 10일 만료를 앞두고 있었고 트럼프-시진핑 회동이 있었기 때문이다.",
+          "soWhat": "상반기 미중 관계 안정에 도움이 되지만 칩 수출통제법이 변수다.",
+          "context": {
+            "background": "휴전은 9월에 2개월만 연장된 바 있다.",
+            "issueContext": "의회가 대중 칩 규제법을 통과시켜 중국이 보복을 경고한 가운데 연장이 발표됐다.",
+            "coreQuestion": "휴전 연장은 칩 규제 갈등 속에서도 유지될까요?",
+            "resolution": "연장이 합의됐으나 중국 측 공식 반응은 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+            }
+          ],
+          "related": {
+            "title": "China, United States extend trade truce by six months",
+            "source": "UPI",
+            "url": "https://www.upi.com/Top_News/US/2026/12/23/china-agree-to-extend-trade-truce/2741798064945",
+            "type": "유사"
+          },
+          "topics": [
+            "미중",
+            "무역",
+            "관세",
+            "반도체",
+            "트럼프"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261222-1",
           "date": "2026.12.22",
@@ -37280,10 +37460,82 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.22",
-      "period": "2026.12.21 08:00 ~ 2026.12.22 08:00",
-      "updatedAt": "2026.12.22 08:00 KST",
+      "latestDate": "2026.12.24",
+      "period": "2026.12.23 08:00 ~ 2026.12.24 08:00",
+      "updatedAt": "2026.12.24 08:00 KST",
       "issues": [
+        {
+          "id": "cn-pol-20261224-1",
+          "date": "2026.12.24",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "중국 상무부, 美 칩 수출통제법 통과에 '끝내 강행하면 반드시 반격' 경고",
+          "summary": "중국 상무부가 22일 미 의회의 수출통제현대화법 통과에 대해 안보 개념을 확대한 조치라며 강행하면 반드시 반격하겠다고 밝혔다.",
+          "why": "법안이 칩·장비는 물론 유지보수 서비스와 동맹국 정렬까지 겨냥하기 때문이다.",
+          "soWhat": "서명되면 중국의 맞대응과 미중 휴전 흐름에 영향을 줄 수 있다.",
+          "context": {
+            "background": "법안은 상원 만장일치, 하원 331대 0으로 통과돼 대통령 서명만 남았다.",
+            "issueContext": "법안은 네덜란드·일본 등에 150일 안에 통제 기준을 맞추라고 요구한다.",
+            "coreQuestion": "중국은 구체적 반격 조치에 나설까요, 경고에 그칠까요?",
+            "resolution": "구체적 반격 조치는 아직 발표되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "신랑과기(新浪科技)",
+              "url": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeyxxu2538515.shtml"
+            }
+          ],
+          "related": {
+            "title": "AI chip export bill: Why, when, and how China may choose to retaliate",
+            "source": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+            "type": "다름"
+          },
+          "topics": [
+            "반도체",
+            "수출통제",
+            "미중",
+            "상무부",
+            "보복"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-eco-20261224-1",
+          "date": "2026.12.24",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "중국 택배 연간 물량 사상 첫 2000억 건 돌파",
+          "summary": "국가우정국 집계로 중국의 택배 연간 물량이 21일 처음 2000억 건을 넘어 지난해 전체(1989.5억 건)를 앞질렀다.",
+          "why": "전자상거래와 내륙·서부 지역 물류 확대가 물량을 끌어올렸기 때문이다.",
+          "soWhat": "내수 소비와 물류 인프라 확장이 이어진다는 신호다.",
+          "context": {
+            "background": "작년 연간 물량은 1989.5억 건이었다.",
+            "issueContext": "2000억 번째 물건은 항저우에서 네이멍구로 가는 서버였고 중서부 비중이 늘었다.",
+            "coreQuestion": "물량 증가는 소비 회복의 신호일까요, 가격 경쟁의 결과일까요?",
+            "resolution": "기록 경신이 공식 집계로 확인됐다."
+          },
+          "sources": [
+            {
+              "name": "신화망(新华网)",
+              "url": "https://www.news.cn/fortune/20261222/67aaa183ca214933b8953094c214a1f7/c.html"
+            }
+          ],
+          "related": {
+            "title": "我国快递年业务量首次突破2000亿件 创历史新高",
+            "source": "21세기경제보도",
+            "url": "https://m.21jingji.com/article/20261222/herald/3f5b0acb18e476be585027e1c3ef1815.html",
+            "type": "유사"
+          },
+          "topics": [
+            "물류",
+            "소비",
+            "전자상거래",
+            "내수",
+            "중국"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-pol-20261222-1",
           "date": "2026.12.22",
@@ -53870,10 +54122,82 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.22",
-      "period": "2026.12.21 08:00 ~ 2026.12.22 08:00",
-      "updatedAt": "2026.12.22 08:00 KST",
+      "latestDate": "2026.12.24",
+      "period": "2026.12.23 08:00 ~ 2026.12.24 08:00",
+      "updatedAt": "2026.12.24 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261224-1",
+          "date": "2026.12.24",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "日 임시국회 폐회…소비세 감세법·중의원 정수 31석 감축법 성립",
+          "summary": "제222회 임시국회가 23일 폐회했고 식료품 소비세 감세 관련법과 중의원 비례 정수 31석 감축법이 성립했다.",
+          "why": "정부·여당이 최중요 법안 처리를 위해 회기를 11일 연장해 밀어붙였기 때문이다.",
+          "soWhat": "야당의 강한 반발과 문부과학상 정치자금 문제 추궁이 다음 국회로 이어질 전망이다.",
+          "context": {
+            "background": "다카이치 정권은 소수 여당 체제에서 감세와 정수 삭감을 핵심 공약으로 내걸었다.",
+            "issueContext": "정수 삭감법은 참의원에서 찬성 145 반대 99로 가결됐고 입헌민주당은 표결을 거부했다.",
+            "coreQuestion": "숫자의 힘으로 처리한 법안은 정치적 부담이 될까요, 성과로 평가받을까요?",
+            "resolution": "정부 제출 법안 21건이 모두 성립하며 회기가 끝났다."
+          },
+          "sources": [
+            {
+              "name": "시사통신",
+              "url": "https://www.jiji.com/jc/article?k=2026122300969&g=pol&m=rss"
+            }
+          ],
+          "related": {
+            "title": "重要法案「数の力」で成立 臨時国会閉会 合意形成を軽視、与野党双方に深い溝",
+            "source": "홋카이도신문",
+            "url": "https://news.yahoo.co.jp/articles/eb7aa5f356a54a583f91d4e0431708ebafe93c7a",
+            "type": "반박"
+          },
+          "topics": [
+            "국회",
+            "소비세",
+            "감세",
+            "다카이치",
+            "선거제도"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261224-1",
+          "date": "2026.12.24",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "닛케이평균 2일 연속 하락…반도체주 매도로 6만 196엔 마감",
+          "summary": "도쿄 증시에서 닛케이평균은 23일 816엔 하락한 6만196엔에 마감해 6만 엔 선은 지켰다.",
+          "why": "미국의 대중 반도체 수출규제 강화 우려로 반도체 장비주가 팔렸기 때문이다.",
+          "soWhat": "규제법 서명과 중국의 보복 여부에 따라 변동성이 이어질 수 있다.",
+          "context": {
+            "background": "닛케이평균은 6월 25일 사상 최고치 7만2366엔을 찍은 뒤 조정을 받고 있다.",
+            "issueContext": "중국 매출 비중이 높은 도쿄일렉트론 등이 크게 하락했다.",
+            "coreQuestion": "닛케이평균은 6만 엔 선을 지킬까요, 내줄까요?",
+            "resolution": "6만 엔 선은 유지한 채 장을 마쳤다."
+          },
+          "sources": [
+            {
+              "name": "닛케이",
+              "url": "https://www.nikkei.com/article/DGXZQOFL230M3TT21C26A2000000/"
+            }
+          ],
+          "related": {
+            "title": "東証続落、終値は６万０１９６円 エヌビディア格下げで売り",
+            "source": "주니치신문",
+            "url": "https://www.chunichi.co.jp/article/1357235",
+            "type": "다름"
+          },
+          "topics": [
+            "닛케이평균",
+            "반도체",
+            "수출통제",
+            "주가",
+            "엔화"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261222-1",
           "date": "2026.12.22",
