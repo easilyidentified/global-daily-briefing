@@ -113,10 +113,118 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.26",
-      "period": "2026.12.25 08:00 ~ 2026.12.26 08:00",
-      "updatedAt": "2026.12.26 08:00 KST",
+      "latestDate": "2026.12.27",
+      "period": "2026.12.26 08:00 ~ 2026.12.27 08:00",
+      "updatedAt": "2026.12.27 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261227-1",
+          "date": "2026.12.27",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "이 대통령 \"필리버스터 철회를\" vs 야당 \"탄핵 입장표명부터\"",
+          "summary": "이재명 대통령이 일몰 법안 처리를 막는 필리버스터를 철회해 달라고 국민의힘에 요청했고, 야당은 대법원장 탄핵 입장 표명이 먼저라며 맞섰다.",
+          "why": "청년고용촉진법 등 기한이 끝나면 효력을 잃는 일몰 법안의 연장이 필리버스터로 늦어지고 있기 때문이다.",
+          "soWhat": "여야가 대법원장 탄핵소추를 둘러싼 입장차를 좁히지 못하면 일몰 법안이 실효될 수 있다.",
+          "context": {
+            "background": "여당 주도로 대법원장 탄핵소추가 추진된 뒤 야당이 국회에서 필리버스터로 대응해 왔다.",
+            "issueContext": "대통령이 직접 철회를 요청했지만 야당은 탄핵 문제에 대한 입장 표명을 요구하며 응하지 않고 있다.",
+            "coreQuestion": "일몰 법안 처리와 대법원장 탄핵 문제를 맞바꾸는 협상은 가능할까요, 여야 대치는 더 길어질까요?",
+            "resolution": "26일 기준 여야 합의나 필리버스터 종료는 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "네이트 뉴스",
+              "url": "https://news.nate.com/view/20261226n04565"
+            }
+          ],
+          "related": {
+            "title": "국힘, 李대통령 성탄메시지 맹공…“도대체 무슨 낯으로…”",
+            "source": "헤럴드경제",
+            "url": "https://biz.heraldcorp.com/article/10980553",
+            "type": "반박"
+          },
+          "topics": [
+            "대통령",
+            "대법원장",
+            "탄핵",
+            "국회",
+            "국민의힘",
+            "여야갈등"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261227-1",
+          "date": "2026.12.27",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "연간 수출 1조 달러 돌파…올해 물가·수출 최종 성적표 곧 나온다",
+          "summary": "올해 누적 수출이 1조 달러를 넘어섰고, 31일 연간 소비자물가, 다음 달 1일 연간 수출입 동향이 공개된다.",
+          "why": "반도체 호황이 수출을 끌어올렸기 때문이다.",
+          "soWhat": "수출 호조가 내수와 자영업까지 퍼지는지가 내년 경기의 관건이 된다.",
+          "context": {
+            "background": "관세청 집계로 20일까지 누적 수출은 지난해 같은 기간보다 크게 늘었다.",
+            "issueContext": "지표는 좋지만 연말 체감 경기는 썰렁하다는 지적이 함께 나온다.",
+            "coreQuestion": "수출 호조는 내수 회복으로 이어질까요, 지표와 체감의 격차는 계속될까요?",
+            "resolution": "정부는 지역사랑상품권 확대 등 민생 대책을 내놨다."
+          },
+          "sources": [
+            {
+              "name": "네이트 뉴스",
+              "url": "https://news.nate.com/view/20261227n03300"
+            }
+          ],
+          "related": {
+            "title": "[박근종 칼럼] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 숨통 틔워줄 활성화 대책 절실",
+            "source": "시사일보",
+            "url": "http://www.koreasisailbo.com/2524571",
+            "type": "반박"
+          },
+          "topics": [
+            "수출",
+            "반도체",
+            "내수",
+            "물가",
+            "성장률"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-oth-20261227-1",
+          "date": "2026.12.27",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "성탄절 지나자 최강 한파…서울 체감온도 영하 21도",
+          "summary": "26일 전국 대부분에 한파특보가 내려졌고 서울 체감온도가 영하 21도까지 떨어졌으며, 강추위는 27일까지 이어진다.",
+          "why": "찬 대륙 기단이 내려오면서 올겨울 가장 강한 추위가 왔기 때문이다.",
+          "soWhat": "서해안·제주 폭설과 겹쳐 눈길 교통사고 등 피해가 커질 수 있다.",
+          "context": {
+            "background": "기상청은 올가을 이후 처음으로 한파경보를 발령했다.",
+            "issueContext": "한파특보가 전국 235개 구역 중 220곳에 내려졌고 호남 서해안에는 대설 재난문자가 발송됐다.",
+            "coreQuestion": "이번 추위는 언제까지 이어지고 폭설 피해는 어디까지 번질까요?",
+            "resolution": "기상청이 27일까지 강추위를 예보하고 있다."
+          },
+          "sources": [
+            {
+              "name": "아시아투데이",
+              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261226010010364"
+            }
+          ],
+          "related": {
+            "title": "올겨울 최강 한파…서해안 폭설 최대 20cm 이상",
+            "source": "네이트 뉴스",
+            "url": "https://news.nate.com/view/20261226n00978",
+            "type": "유사"
+          },
+          "topics": [
+            "한파",
+            "폭설",
+            "기상청",
+            "기온"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261226-1",
           "date": "2026.12.26",
@@ -19255,10 +19363,81 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.26",
-      "period": "2026.12.25 08:00 ~ 2026.12.26 08:00",
-      "updatedAt": "2026.12.26 08:00 KST",
+      "latestDate": "2026.12.27",
+      "period": "2026.12.26 08:00 ~ 2026.12.27 08:00",
+      "updatedAt": "2026.12.27 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261227-1",
+          "date": "2026.12.27",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "미 군함 쿠바 인근 포착…트럼프 \"몇 주 안에 군사행동 결정\"",
+          "summary": "트럼프 대통령이 쿠바에 대한 군사행동 여부를 몇 주 안에 결정하겠다고 밝혔고 미 군함이 쿠바 인근에서 목격됐으며 여야 의원들이 반대하고 있다.",
+          "why": "쿠바가 미국에 위협이 되는 무기를 보유해서는 안 된다는 것이 트럼프 대통령의 입장이다.",
+          "soWhat": "의회 승인 없는 군사행동이면 헌법 논란과 전쟁권한 결의안 표결로 번질 수 있다.",
+          "context": {
+            "background": "미 국방부가 쿠바 대상 군사 옵션을 마련 중이라고 보도됐고 루비오 국무장관은 쿠바 측과 접촉해 왔다.",
+            "issueContext": "민주당 상원의원들이 전쟁권한 결의안을 제출했고 공화당 일부도 의회 승인을 요구한다.",
+            "coreQuestion": "트럼프 행정부는 쿠바에 군사행동을 할까요, 협상으로 풀까요?",
+            "resolution": "아직 작전 명령은 없고 결정은 몇 주 뒤로 미뤄진 상태다."
+          },
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+            }
+          ],
+          "related": {
+            "title": "Trump Says He Will Decide on Cuba Strike in 'Next Couple of Weeks'",
+            "source": "Breitbart",
+            "url": "https://www.breitbart.com/politics/2026/12/26/ttrump-says-he-will-decide-on-cuba-strike-in-next-couple-of-weeks/",
+            "type": "반박"
+          },
+          "topics": [
+            "쿠바",
+            "트럼프",
+            "의회",
+            "전쟁",
+            "미국"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-oth-20261227-1",
+          "date": "2026.12.27",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "성탄 연휴 겨울폭풍…북동부 정전·홍수, 항공편 대거 결항",
+          "summary": "겨울폭풍이 성탄 연휴 미 전역의 항공편을 마비시켰고 북동부에서는 홍수와 정전이 발생했으며, 귀경길에는 노리이스터까지 예보됐다.",
+          "why": "연휴 기간에 강풍·폭우·폭설을 동반한 폭풍이 연이어 북동부와 시애틀 일대를 덮쳤기 때문이다.",
+          "soWhat": "귀경 인파와 겹쳐 항공·도로 교통 혼란과 정전 복구 지연이 이어질 수 있다.",
+          "context": {
+            "background": "목요일 하루에만 수백 편이 결항됐고 항공사들은 변경 수수료를 면제했다.",
+            "issueContext": "26일 오후에도 수천 편이 지연됐고 일부 지역은 정전 상태다.",
+            "coreQuestion": "연휴 이후 귀경 대란은 피할 수 있을까요?",
+            "resolution": "항공사들이 수수료 면제로 대응하고 있으나 추가 폭풍 위험은 남아 있다."
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+            }
+          ],
+          "related": {
+            "title": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
+            "source": "CNN(KESQ)",
+            "url": "https://kesq.com/cnn-weather-environment/2026/12/26/winter-storm-wallops-the-northeast-wiping-out-power-and-stranding-holiday-travelers-nationwide",
+            "type": "유사"
+          },
+          "topics": [
+            "기상",
+            "항공",
+            "교통",
+            "재난"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261226-1",
           "date": "2026.12.26",
@@ -37707,10 +37886,81 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.26",
-      "period": "2026.12.25 08:00 ~ 2026.12.26 08:00",
-      "updatedAt": "2026.12.26 08:00 KST",
+      "latestDate": "2026.12.27",
+      "period": "2026.12.26 08:00 ~ 2026.12.27 08:00",
+      "updatedAt": "2026.12.27 08:00 KST",
       "issues": [
+        {
+          "id": "cn-eco-20261227-1",
+          "date": "2026.12.27",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "1~11월 규모 이상 공업기업 이윤 14.8% 증가",
+          "summary": "국가통계국은 1~11월 규모 이상 공업기업 이윤이 7조4548억 위안으로 전년 동기보다 14.8% 늘었다고 27일 발표했다.",
+          "why": "AI 수요가 컴퓨팅 칩·스마트 단말 이윤을 끌어올렸고, 전자 업종 이윤이 두 배로 늘었기 때문이다.",
+          "soWhat": "지난해 0.6%에 그친 증가율이 크게 회복돼 내년 제조업 경기에 대한 기대가 커진다.",
+          "context": {
+            "background": "2025년 전체 공업기업 이윤 증가율은 0.6%에 그쳤다.",
+            "issueContext": "11월 한 달 증가율은 4.9%로 누계보다 낮고 전력·열 업종 이윤은 줄었다.",
+            "coreQuestion": "AI발 이윤 증가는 다른 업종으로 번질까요, 전자 업종에 쏠린 일시적 호조일까요?",
+            "resolution": "통계국은 영업이익률이 5.68%로 0.41%p 올랐다고 밝혔다."
+          },
+          "sources": [
+            {
+              "name": "신화망",
+              "url": "https://www.news.cn/fortune/20261227/ab8d3e4e3a2f4c1ea15a197ceec88582/c.html"
+            }
+          ],
+          "related": {
+            "title": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+            "source": "중신망",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml",
+            "type": "유사"
+          },
+          "topics": [
+            "산업이익",
+            "제조업",
+            "AI",
+            "반도체"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-eco-20261227-2",
+          "date": "2026.12.27",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "전국 재정공작회의 \"2027년 재정정책 더 적극적으로\"",
+          "summary": "중국 재정부는 24~25일 전국 재정공작회의에서 2027년 재정정책을 더 적극적이고 효과적으로 운용하고 내수 확대와 지방 숨은 부채 해소를 추진하겠다고 밝혔다.",
+          "why": "중앙경제공작회의가 내수 확대를 내년 최우선 과제로 정했기 때문이다.",
+          "soWhat": "지방정부 숨은 부채 정리와 내수 부양이 내년 재정 운용의 핵심이 된다.",
+          "context": {
+            "background": "12월 9~10일 중앙경제공작회의가 2027년 경제 업무를 이미 배치했다.",
+            "issueContext": "10개 중점 업무에 거시 재정 조절, 내수 지원, 지방 숨은 부채 해소가 포함됐다.",
+            "coreQuestion": "재정 확대와 부채 정리를 동시에 해낼 수 있을까요?",
+            "resolution": "재정부가 구체적 수치는 아직 내놓지 않았다."
+          },
+          "sources": [
+            {
+              "name": "중앙통신사(CNA)",
+              "url": "https://www.cna.com.tw/news/acn/202612250194.aspx"
+            }
+          ],
+          "related": {
+            "title": "China Announces Key Economic Policies for 2027, Including Pension Hikes and Debt Risk Management",
+            "source": "KuCoin News",
+            "url": "https://kucoin.com/news/flash/china-announces-key-economic-policies-for-2027-including-pension-hikes-and-debt-risk-management",
+            "type": "다름"
+          },
+          "topics": [
+            "재정",
+            "내수",
+            "경기부양",
+            "부채",
+            "지방정부"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-eco-20261226-1",
           "date": "2026.12.26",
