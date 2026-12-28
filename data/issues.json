@@ -113,10 +113,82 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.27",
-      "period": "2026.12.26 08:00 ~ 2026.12.27 08:00",
-      "updatedAt": "2026.12.27 08:00 KST",
+      "latestDate": "2026.12.28",
+      "period": "2026.12.27 08:00 ~ 2026.12.28 08:00",
+      "updatedAt": "2026.12.28 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261228-1",
+          "date": "2026.12.28",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "'일몰법 처리' 두고 與 \"민생 볼모\" 野 \"曺탄핵 취소\"",
+          "summary": "국민의힘이 조희대 대법원장 탄핵소추 취소를 필리버스터 중단의 조건으로 내걸면서, 연말 효력이 끝나는 일몰법안 8건의 처리가 불투명하다.",
+          "why": "국민의힘이 탄핵소추에 반발해 상정 법안 8건 전체로 필리버스터를 넓혔기 때문이다.",
+          "soWhat": "29일 본회의가 열려도 협상이 없으면 일몰법안이 연말에 실효될 수 있다.",
+          "context": {
+            "background": "국민의힘은 23일 본회의에서 필리버스터 대상을 기업구조조정촉진법 1건에서 8건으로 넓혔다.",
+            "issueContext": "민주당은 필리버스터 중단과 29일 본회의 참여를 요구하고, 국민의힘은 탄핵소추 취소를 선결 조건으로 맞서고 있다.",
+            "coreQuestion": "연말 시한 안에 탄핵 문제와 일몰법안 처리를 분리하는 합의가 가능할까요?",
+            "resolution": "28일 기준 합의는 확인되지 않았고, 필리버스터가 이어지면 31일 밤까지 토론이 계속될 전망이다."
+          },
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://fnnews.com/news/202612280501229995"
+            }
+          ],
+          "related": {
+            "title": "[사설]여야, 조희대 탄핵과 무관한 일몰법안에 입법 책임 다하라",
+            "source": "경향신문",
+            "url": "https://www.khan.co.kr/article/202612271810001/",
+            "type": "반박"
+          },
+          "topics": [
+            "필리버스터",
+            "대법원장",
+            "탄핵",
+            "국회",
+            "여야갈등",
+            "법안"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261228-1",
+          "date": "2026.12.28",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "사흘 남은 올해 증시…배당락 앞두고 외국인 수급에 쏠리는 눈",
+          "summary": "올해 증시 폐장을 사흘 앞두고 배당락과 연말 대주주 양도세 회피 매물이 마무리되는 가운데, 시장의 관심은 외국인 수급 개선 여부에 쏠려 있다.",
+          "why": "외국인이 12월 4일부터 13거래일 연속 매도 우위를 보이며 코스피를 짓눌러 왔기 때문이다.",
+          "soWhat": "원·달러 환율이 1340원 아래로 내려가고 삼성전자 매도세가 잦아들면 외국인 수급이 돌아설 수 있다는 분석이 나온다.",
+          "context": {
+            "background": "코스피는 24일 5246.43에 마감했고 외국인은 3천억~4천억원대 순매도를 보였다.",
+            "issueContext": "연말 개인·기관의 거래가 28일을 기점으로 일단락되며 외국인 수급이 방향을 좌우하게 된다.",
+            "coreQuestion": "외국인은 연말에 매도를 멈출까요, 배당락 이후에도 매도를 이어갈까요?",
+            "resolution": "증시는 30일 폐장하며 외국인 수급 전환 여부는 아직 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "네이트 뉴스",
+              "url": "https://m.news.nate.com/view/20261227n03278"
+            }
+          ],
+          "related": {
+            "title": "20년간 코스피 산타랠리 상승 확률 50%",
+            "source": "헤럴드경제",
+            "url": "https://biz.heraldcorp.com/article/10977583",
+            "type": "다름"
+          },
+          "topics": [
+            "코스피",
+            "증시",
+            "외국인",
+            "배당락"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261227-1",
           "date": "2026.12.27",
@@ -19363,10 +19435,46 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.27",
-      "period": "2026.12.26 08:00 ~ 2026.12.27 08:00",
-      "updatedAt": "2026.12.27 08:00 KST",
+      "latestDate": "2026.12.28",
+      "period": "2026.12.27 08:00 ~ 2026.12.28 08:00",
+      "updatedAt": "2026.12.28 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261228-1",
+          "date": "2026.12.28",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "미 군함 쿠바 동쪽 해상서 포착…트럼프 \"몇 주 안에 군사작전 결정\"",
+          "summary": "미 해군 원정기지함이 쿠바 동쪽 끝 인근에서 포착됐고, 트럼프 대통령은 몇 주 안에 쿠바 군사작전 여부를 결정하겠다고 밝혔다.",
+          "why": "트럼프 행정부가 쿠바 지도부 교체를 위한 여러 선택지를 검토하고 있다는 보도가 이어지고 있기 때문이다.",
+          "soWhat": "작전이 결정되면 의회 승인 논란과 함께 카리브해 긴장이 한층 커질 수 있다.",
+          "context": {
+            "background": "트럼프 대통령은 약 1년 전 베네수엘라에 특수부대를 보내 마두로를 붙잡은 사례를 쿠바에 견줘 왔다.",
+            "issueContext": "국방부는 해당 활동을 '훈련'이라고 설명했고, 쿠바 대통령은 전쟁을 원하지 않지만 두렵지도 않다고 말했다.",
+            "coreQuestion": "미국은 실제 군사행동에 나설까요, 압박용 무력 시위에 그칠까요?",
+            "resolution": "28일 기준 작전 명령은 확인되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+            }
+          ],
+          "related": {
+            "title": "Trump's potential military plans in Cuba face Republican pushback: full list",
+            "source": "Newsweek",
+            "url": "https://newsweek.com/trumps-potential-military-plans-in-cuba-face-republican-pushback-full-list-12864625",
+            "type": "반박"
+          },
+          "topics": [
+            "쿠바",
+            "트럼프",
+            "국방부",
+            "의회",
+            "베네수엘라"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261227-1",
           "date": "2026.12.27",
@@ -37886,10 +37994,45 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.27",
-      "period": "2026.12.26 08:00 ~ 2026.12.27 08:00",
-      "updatedAt": "2026.12.27 08:00 KST",
+      "latestDate": "2026.12.28",
+      "period": "2026.12.27 08:00 ~ 2026.12.28 08:00",
+      "updatedAt": "2026.12.28 08:00 KST",
       "issues": [
+        {
+          "id": "cn-eco-20261228-1",
+          "date": "2026.12.28",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "중국 상무부 \"대미 무역장벽조사 완료, 결론은 적절한 때 공표\"",
+          "summary": "중국 상무부는 미국을 겨냥한 무역장벽조사 2건이 기한 안에 끝났고 최종 결론을 도출했으며, 내용은 적절한 시점에 공표하겠다고 밝혔다.",
+          "why": "미국의 301조 조사에 대한 맞대응으로 3월 시작한 조사의 기한이 12월 27일이었기 때문이다.",
+          "soWhat": "결론 공표 시점과 수위에 따라 미중 무역휴전 국면의 변수가 될 수 있다.",
+          "context": {
+            "background": "상무부는 3월 27일 '글로벌 공급망 훼손'과 '녹색제품 무역 방해' 두 건의 조사를 시작했다.",
+            "issueContext": "조사는 9월 말 3개월 연장돼 12월 27일 마감됐으며 구체적 결론은 공개되지 않았다.",
+            "coreQuestion": "중국은 조사 결론을 협상 카드로 쥐고 있을까요, 곧바로 조치로 이어갈까요?",
+            "resolution": "결론은 아직 공표되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "CCTV",
+              "url": "https://news.cctv.cn/2026/12/27/ARTIXkiRRvWn5r5q4EWHqPtR261227.shtml"
+            }
+          ],
+          "related": {
+            "title": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
+            "source": "凤凰网",
+            "url": "https://finance.ifeng.com/c/8zCSopxfR1z",
+            "type": "유사"
+          },
+          "topics": [
+            "상무부",
+            "미중",
+            "무역",
+            "통상"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-eco-20261227-1",
           "date": "2026.12.27",
@@ -54691,10 +54834,45 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.26",
-      "period": "2026.12.25 08:00 ~ 2026.12.26 08:00",
-      "updatedAt": "2026.12.26 08:00 KST",
+      "latestDate": "2026.12.28",
+      "period": "2026.12.27 08:00 ~ 2026.12.28 08:00",
+      "updatedAt": "2026.12.28 08:00 KST",
       "issues": [
+        {
+          "id": "jp-eco-20261228-1",
+          "date": "2026.12.28",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "닛케이평균 반락…얇은 거래 속 반도체 관련주 매도, 60,245엔 마감",
+          "summary": "25일 닛케이평균은 370.35엔(0.61%) 내린 60,245.04엔에 마감했고, 반도체 관련주가 매도를 주도했다.",
+          "why": "트럼프 대통령이 반도체 수출규제 강화 법안에 서명할 뜻을 보이며 미 필라델피아 반도체지수가 하락했기 때문이다.",
+          "soWhat": "규제가 실제로 시행되면 반도체 장비·전자부품 업종의 실적 부담이 커질 수 있다.",
+          "context": {
+            "background": "닛케이평균은 24일 60,615엔으로 반등해 6만 엔대를 지키고 있었다.",
+            "issueContext": "해외 투자자의 크리스마스 휴가로 거래가 줄었고, 한때 400엔 넘게 빠졌으나 6만 엔 부근에서 저가 매수가 들어왔다.",
+            "coreQuestion": "6만 엔선은 연말까지 지켜질까요, 반도체 규제 불안에 무너질까요?",
+            "resolution": "25일 종가는 6만 엔선을 지켰다."
+          },
+          "sources": [
+            {
+              "name": "미나부",
+              "url": "https://minkabu.jp/news/4693306"
+            }
+          ],
+          "related": {
+            "title": "様子見ムードながらAI関連株中心に売られ反落【クロージング】",
+            "source": "財経新聞",
+            "url": "https://www.zaikei.co.jp/article/20261225/884480.html",
+            "type": "유사"
+          },
+          "topics": [
+            "닛케이평균",
+            "반도체",
+            "수출통제",
+            "트럼프"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-eco-20261226-1",
           "date": "2026.12.26",
