@@ -113,10 +113,226 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.28",
-      "period": "2026.12.27 08:00 ~ 2026.12.28 08:00",
-      "updatedAt": "2026.12.28 08:00 KST",
+      "latestDate": "2026.12.31",
+      "period": "2026.12.30 08:00 ~ 2026.12.31 08:00",
+      "updatedAt": "2026.12.31 08:00 KST",
       "issues": [
+        {
+          "id": "kr-pol-20261231-1",
+          "date": "2026.12.31",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "일몰법 8건 중 3건만 처리…나머지 5건 필리버스터에 연내 처리 불투명",
+          "summary": "국민의힘이 필리버스터 대상을 8건에서 5건으로 줄였고, 청년고용촉진특별법 등 3건은 본회의를 통과했다. 나머지 5건은 연내 처리가 불투명하다.",
+          "why": "국민의힘이 조희대 대법원장 탄핵소추 취소 결의안 처리를 필리버스터 중단 조건으로 내걸었기 때문이다.",
+          "soWhat": "효력이 끝나는 일몰법이 연내 처리되지 못하면 해당 제도의 법적 근거에 공백이 생길 수 있다.",
+          "context": {
+            "background": "조희대 대법원장 탄핵소추안이 27일 가결되자 국민의힘이 일몰법안 전체로 필리버스터를 넓혔다.",
+            "issueContext": "범여권 4당은 해외 파병 연장 동의안이 민생법안보다 먼저 처리된 데 반발해 필리버스터 종결에 협조하지 않겠다고 밝혔다.",
+            "coreQuestion": "일몰법 5건은 연내에 처리될 수 있을까요, 탄핵 정국 속에 시한을 넘길까요?",
+            "resolution": "일부 법안만 처리됐고 나머지는 여야 대치가 이어지고 있다."
+          },
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/politics/assembly/6399139"
+            }
+          ],
+          "related": {
+            "title": "일몰법안을 탄핵과 엮은 것은 어쨌든 잘못이다",
+            "source": "파이낸셜뉴스",
+            "url": "https://fnnews.com/news/202612281836023616",
+            "type": "반박"
+          },
+          "topics": [
+            "일몰법",
+            "필리버스터",
+            "조희대",
+            "탄핵",
+            "국회"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-pol-20261231-2",
+          "date": "2026.12.31",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "헌재, 조희대 탄핵심판 첫 준비기일…국회에 소추사유 6개 보완 요구",
+          "summary": "헌법재판소가 29일 조희대 대법원장 탄핵심판 첫 변론준비기일에서 국회 측에 소추사유 6개를 구체화하라고 요구했다. 각하 여부는 아직 결정되지 않았다.",
+          "why": "탄핵소추안이 27일 가결돼 헌재가 곧바로 심판 절차에 들어갔기 때문이다.",
+          "soWhat": "2027년 1월 12일 두 번째 준비기일에서 증거와 증인 채택이 논의돼 심판의 윤곽이 드러날 전망이다.",
+          "context": {
+            "background": "소추사유에는 12·3 비상계엄 당시 사법권 수호 조치 부작위와 이재명 대통령 공직선거법 사건 상고심의 이례적 절차 운영 등이 포함된다.",
+            "issueContext": "조 대법원장 측은 탄핵소추가 소추권 남용이라며 본안 심리 전에 각하돼야 한다고 주장한다.",
+            "coreQuestion": "헌재는 소추를 받아들여 본안 심리로 갈까요, 각하할까요?",
+            "resolution": "헌재는 양측에 주장 보완과 사실관계 소명을 요구했고 다음 기일은 1월 12일로 잡혔다."
+          },
+          "sources": [
+            {
+              "name": "법률신문",
+              "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231860"
+            }
+          ],
+          "related": {
+            "title": "헌재, 조희대 탄핵심판서 양측에 주장 구체화 요구",
+            "source": "아시아경제",
+            "url": "https://view.asiae.co.kr/article/2026122918475019514",
+            "type": "유사"
+          },
+          "topics": [
+            "조희대",
+            "탄핵",
+            "헌법재판소",
+            "대법원장",
+            "사법부"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261231-1",
+          "date": "2026.12.31",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "코스피, 5,177.80으로 올해 마감…연간 22.9% 상승, 폐장일은 1.16% 하락",
+          "summary": "코스피가 올해 마지막 거래일인 30일 1.16% 내린 5,177.80에 마감했다. 연간으로는 22.9% 올랐지만 6월 22일 최고 종가 9,114.55보다 43% 낮다.",
+          "why": "전날 미국 증시의 반도체주 약세와 대중국 기술 수출 규제 강화 우려가 이어졌기 때문이다.",
+          "soWhat": "새해 첫 거래일은 1월 4일이어서 반도체주 반등 여부가 증시 방향을 가를 전망이다.",
+          "context": {
+            "background": "올해 코스피는 상반기에 101.1% 올랐다가 하반기에 38.9% 하락했다.",
+            "issueContext": "거래대금이 10조원대로 연중 최저였고 개인은 순매수, 외국인과 기관은 순매도였다.",
+            "coreQuestion": "새해 코스피는 반등할까요, 하락세를 이어갈까요?",
+            "resolution": "코스닥은 2.27% 오른 779.11로 마감해 두 시장이 엇갈렸다."
+          },
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202612301815459274"
+            }
+          ],
+          "related": {
+            "title": "[마감 시황] ‘9천피’ 찍고 롤러코스터 탄 2026년 증시…코스피 5,177선·코스닥 779선으로 폐장",
+            "source": "Businesskorea",
+            "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285012",
+            "type": "유사"
+          },
+          "topics": [
+            "코스피",
+            "증시",
+            "반도체",
+            "주가",
+            "수출통제"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20261231-2",
+          "date": "2026.12.31",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "원·달러 환율 1,333원 마감…연말 마지막 거래일 2.7원 상승",
+          "summary": "30일 서울 외환시장에서 원·달러 환율은 전일보다 2.7원 오른 1,333.0원에 마감했다. 이날이 올해 마지막 외환 거래일이다.",
+          "why": "연말 거래가 한산한 가운데 장중 1,331.0~1,337.4원 범위에서 움직였기 때문이다.",
+          "soWhat": "31일 휴장 뒤 새해 첫 거래에서 환율이 1,330원대를 지킬지가 관건이다.",
+          "context": {
+            "background": "전 거래일 환율은 1,330.3원이었다.",
+            "issueContext": "매체마다 기준 시점이 달라 하나은행 고시 기준 1,336.30원 등 수치가 서로 다르게 보도됐다.",
+            "coreQuestion": "연초 환율은 1,330원대에 머물까요, 방향을 틀까요?",
+            "resolution": "30일 종가는 1,333.0원으로 확정됐다."
+          },
+          "sources": [
+            {
+              "name": "뉴스핌",
+              "url": "https://www.newspim.com/news/view/20261230001042"
+            }
+          ],
+          "related": {
+            "title": "[오늘의 환율] 12월 30일 원·달러 환율 1336.30원…주요국 통화 일제히 상승",
+            "source": "잡포스트",
+            "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248503",
+            "type": "다름"
+          },
+          "topics": [
+            "환율",
+            "달러",
+            "외환",
+            "원화",
+            "금융당국"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-oth-20261231-1",
+          "date": "2026.12.31",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "새해 앞두고 한파·눈비…새해 첫날 아침 체감 영하 20도",
+          "summary": "기상청은 새해 첫날 중부지방 아침 기온이 영하 15도까지 떨어지고 체감온도는 영하 20도에 이를 것으로 예보했다. 31일부터 2일까지 전국 곳곳에 비나 눈도 내린다.",
+          "why": "찬 대륙성 고기압이 확장하면서 연말·연초 기온이 급강하하기 때문이다.",
+          "soWhat": "귀성·여행길의 빙판길과 한파 피해에 대비해야 하고 해상에는 강풍과 높은 물결도 예상된다.",
+          "context": {
+            "background": "30일 아침 최저기온은 전국 영하 11도에서 영상 1도였고 경기북부와 강원북부에 한파주의보가 내려졌다.",
+            "issueContext": "새해 연휴 동안 눈비와 한파가 겹쳐 교통·건강 피해 우려가 크다.",
+            "coreQuestion": "이번 한파는 새해 연휴 내내 이어질까요, 일찍 풀릴까요?",
+            "resolution": "당분간 한파가 지속될 것으로 예보됐다."
+          },
+          "sources": [
+            {
+              "name": "아시아경제",
+              "url": "https://view.asiae.co.kr/article/2026122917250242151"
+            }
+          ],
+          "related": {
+            "title": "연말·연초 한파에 눈비까지…새해 첫날 아침 체감 영하 20도",
+            "source": "이데일리",
+            "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04008166645683768",
+            "type": "유사"
+          },
+          "topics": [
+            "한파",
+            "기상",
+            "기상청",
+            "경보",
+            "연휴"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-oth-20261231-2",
+          "date": "2026.12.31",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "누리호 5차 발사 성공 등 2026 과학계 5대 뉴스 결산",
+          "summary": "2026년 과학계 결산에서 10월 누리호 5차 발사 성공과 양자컴퓨터 실현이 5대 뉴스로 꼽혔다. 언론사마다 선정 항목과 순위는 다르다.",
+          "why": "한 해를 마무리하는 시기에 각 매체가 과학 성과를 정리했기 때문이다.",
+          "soWhat": "누리호의 연속 성공은 국내 우주 수송 역량과 후속 발사 계획의 근거가 된다.",
+          "context": {
+            "background": "누리호는 5차 발사에서 위성 14기를 궤도에 올렸다.",
+            "issueContext": "이로운넷은 먹는 췌장암 표적치료제를 10대 뉴스 3위로 꼽는 등 매체별 평가가 갈린다.",
+            "coreQuestion": "올해 가장 중요한 과학 성과는 우주 발사일까요, 의료·기초과학일까요?",
+            "resolution": "결산마다 기준이 달라 하나의 순위로 정리되지는 않았다."
+          },
+          "sources": [
+            {
+              "name": "패밀리타임즈",
+              "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=706766"
+            }
+          ],
+          "related": {
+            "title": "[2026 결산] 이로운넷이 뽑은 올해의 과학 10대 뉴스…AI는 수학의 최전선에, 인류는 다시 달 곁으로",
+            "source": "이로운넷",
+            "url": "https://www.eroun.net/news/articleView.html?idxno=101085",
+            "type": "다름"
+          },
+          "topics": [
+            "누리호",
+            "발사",
+            "우주",
+            "과학",
+            "양자컴퓨터"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261228-1",
           "date": "2026.12.28",
@@ -19435,10 +19651,226 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.28",
-      "period": "2026.12.27 08:00 ~ 2026.12.28 08:00",
-      "updatedAt": "2026.12.28 08:00 KST",
+      "latestDate": "2026.12.31",
+      "period": "2026.12.30 08:00 ~ 2026.12.31 08:00",
+      "updatedAt": "2026.12.31 08:00 KST",
       "issues": [
+        {
+          "id": "us-pol-20261231-1",
+          "date": "2026.12.31",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "미국, 쿠바 하바나 조선소 정밀타격…트럼프 \"1단계는 끝이 아니다\"",
+          "summary": "미군 F-35가 하바나 카사블랑카 지구의 해군 조선소를 타격했고, 트럼프 대통령은 쿠바의 드론·미사일 프로그램을 겨냥했다며 추가 공격 가능성을 열어뒀다.",
+          "why": "트럼프 행정부가 수개월간 쿠바에 경고해 온 압박이 군사행동으로 이어졌기 때문이다.",
+          "soWhat": "추가 타격과 쿠바의 보복 여부에 따라 카리브해 긴장이 커지고 미 의회의 전쟁권한 논란이 번질 수 있다.",
+          "context": {
+            "background": "트럼프는 올해 1월 쿠바에 석유를 공급하는 국가에 관세를 부과하겠다는 행정명령을 내렸다.",
+            "issueContext": "쿠바 대통령은 부상자가 1명이라고 밝혔고, 일각에서는 쿠바 자체 드론이 미국에 닿을 수 없다며 위협 근거를 의문시한다.",
+            "coreQuestion": "미국의 쿠바 공격은 한 차례로 끝날까요, 확전될까요?",
+            "resolution": "트럼프는 루비오 국무장관이 쿠바 측과 접촉 중이라고 밝혔으나 쿠바는 이를 확인하지 않았다."
+          },
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+            }
+          ],
+          "related": {
+            "title": "UN Experts Condemn U.S. Military Strikes, Trump Defends Cuba Attack: Live Updates",
+            "source": "HuffPost",
+            "url": "https://www.huffpost.com/entry/live-updates_n_6b322d2fe4b08783e277c4a1",
+            "type": "반박"
+          },
+          "topics": [
+            "쿠바",
+            "트럼프",
+            "미사일",
+            "전쟁",
+            "국방"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-pol-20261231-2",
+          "date": "2026.12.31",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "쿠바 공격에 미 의회 갈라져…민주당 \"무모\", 공화당 대체로 지지",
+          "summary": "민주당은 쿠바 타격이 승인 없이 이뤄졌다며 1월 초 전쟁권한 표결을 추진하고, 공화당은 대체로 트럼프를 지지하되 일부가 이탈했다.",
+          "why": "트럼프 행정부가 사전 승인과 충분한 브리핑 없이 군사행동을 했다는 지적 때문이다.",
+          "soWhat": "전쟁권한 결의안 표결과 루비오 장관 청문회가 트럼프의 추가 군사행동 재량을 가를 수 있다.",
+          "context": {
+            "background": "슈머 원내대표는 행정부가 직접적이거나 임박한 위협을 하나도 제시하지 못했다고 비판했다.",
+            "issueContext": "공화당에서는 매시와 피츠패트릭이 의회 승인 없는 공격에 반대 목소리를 냈다.",
+            "coreQuestion": "의회는 트럼프의 군사행동에 제동을 걸 수 있을까요, 지켜만 볼까요?",
+            "resolution": "존슨 하원의장은 전 의원 대상 전체 브리핑을 요청했다."
+          },
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/"
+            }
+          ],
+          "related": {
+            "title": "Republicans divided over Trump's Cuba strikes and war powers",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
+            "type": "다름"
+          },
+          "topics": [
+            "쿠바",
+            "트럼프",
+            "의회",
+            "민주당",
+            "공화당"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261231-1",
+          "date": "2026.12.31",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "트럼프, 반도체 수출통제 법안 서명 없이 발효 허용…아시아 반도체주 하락",
+          "summary": "트럼프 대통령은 수출통제현대화법에 서명하지 않겠다고 밝혔으나 거부권도 쓰지 않아 법안이 서명 없이 발효될 전망이다. 아시아 반도체주가 하락했다.",
+          "why": "의회가 상원 만장일치, 하원 331대 0으로 법안을 통과시켜 거부권 행사가 사실상 어려웠기 때문이다.",
+          "soWhat": "AI 칩의 대중국 수출 승인 권한이 제한되고 중국은 \"단호한 반격\"을 예고해 미중 반도체 갈등이 커질 수 있다.",
+          "context": {
+            "background": "법안은 첨단 AI 칩 수출 제한, 밀수 방지, 의회의 수출 허가 감독 강화를 담고 있다.",
+            "issueContext": "트럼프는 법안이 불필요하고 중국과의 관계를 해친다고 주장했다.",
+            "coreQuestion": "중국은 실제로 반격에 나설까요, 휴전 기조를 유지할까요?",
+            "resolution": "법안은 1월 초 서명 없이 법이 될 것으로 예상된다."
+          },
+          "sources": [
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
+            }
+          ],
+          "related": {
+            "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+            "type": "유사"
+          },
+          "topics": [
+            "반도체",
+            "수출통제",
+            "트럼프",
+            "미중",
+            "엔비디아"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-eco-20261231-2",
+          "date": "2026.12.31",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "미 증시 3거래일 연속 하락…연준 의사록 \"추가 금리 인상 시사\"",
+          "summary": "30일 다우지수는 0.98% 내린 49,962.51로 5만 선 아래로 내려왔고, S&P500도 0.8% 안팎 하락했다. 연준 12월 의사록이 추가 인상 가능성을 시사했다.",
+          "why": "매파적 의사록으로 금리 인상 기대가 커지고 채권금리가 올랐기 때문이다.",
+          "soWhat": "연초 추가 금리 인상 가능성이 커지면 증시와 주택시장 부담이 이어질 수 있다.",
+          "context": {
+            "background": "연준은 이번 12월 회의에서 기준금리 목표를 4%~4.25%로 올렸다.",
+            "issueContext": "AI 투자 우려와 국채 금리 상승도 투자심리를 눌렀다.",
+            "coreQuestion": "연초 금리 인상은 실제로 이어질까요, 증시가 먼저 흔들릴까요?",
+            "resolution": "올해 마지막 거래일인 31일 신규 실업수당 청구가 발표된다."
+          },
+          "sources": [
+            {
+              "name": "Eurasia Business News",
+              "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+            }
+          ],
+          "related": {
+            "title": "U.S. stocks and Treasurys mixed ahead of the release of Fed minutes",
+            "source": "BNN Bloomberg",
+            "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/us-stocks-and-treasurys-mixed-ahead-of-the-release-of-fed-minutes/",
+            "type": "다름"
+          },
+          "topics": [
+            "연준",
+            "금리",
+            "증시",
+            "다우",
+            "채권"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-oth-20261231-1",
+          "date": "2026.12.31",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "캘리포니아에 대기의 강 상륙…홍수·눈보라, 새해 연휴 강타",
+          "summary": "강한 대기의 강 폭풍이 캘리포니아를 덮쳐 북부에서는 홍수와 대피령이, 시에라네바다에서는 눈보라가 이어지고 있다. 남부는 새해 전야와 첫날이 고비다.",
+          "why": "엘니뇨가 더 많은 대기의 강을 해안으로 보내고 따뜻한 바다가 폭풍을 더 습하게 만들기 때문이다.",
+          "soWhat": "기상청이 로스앤젤레스 일대에 새해 첫날 4단계 중 4단계 '고위험' 호우 경보를 내려 연휴 행사와 교통에 차질이 예상된다.",
+          "context": {
+            "background": "폭풍은 화요일 밤 베이에어리어를 강타해 마린 카운티 일부 도로가 물에 잠겼다.",
+            "issueContext": "로즈 퍼레이드 개최 여부를 두고 매체마다 보도가 엇갈린다.",
+            "coreQuestion": "새해 첫날 폭풍은 얼마나 큰 피해를 남길까요?",
+            "resolution": "ABC7은 퍼레이드가 열리지 않는다고 전했다."
+          },
+          "sources": [
+            {
+              "name": "FOX Weather",
+              "url": "https://www.foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions"
+            }
+          ],
+          "related": {
+            "title": "Live storm updates: Atmospheric river to bring days of rain to Southern California; Rose Parade will not happen New Year's Day",
+            "source": "ABC7 Los Angeles",
+            "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+            "type": "다름"
+          },
+          "topics": [
+            "폭우",
+            "홍수",
+            "기후",
+            "캘리포니아",
+            "재난"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-oth-20261231-2",
+          "date": "2026.12.31",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "2026년 AI 결산: 기술은 질주했지만 우려와 데이터센터 반발도 커졌다",
+          "summary": "연말 결산 기사는 올해 AI가 빠르게 발전하는 동안 불안과 데이터센터에 대한 지역 반발도 함께 커졌다고 정리했다.",
+          "why": "AI 투자가 데이터센터 건설로 이어지면서 전력·부지를 둘러싼 지역 갈등이 불거졌기 때문이다.",
+          "soWhat": "데이터센터 확보와 자금 조달이 AI 기업의 성장 속도를 좌우하는 변수가 되고 있다.",
+          "context": {
+            "background": "엔비디아는 오픈AI와 앤트로픽에 대규모로 투자해 AI 업계의 핵심 자금줄로 부상했다.",
+            "issueContext": "일부 데이터센터 프로젝트는 자금 조달 문제로 공사가 중단되는 등 부담이 드러나고 있다.",
+            "coreQuestion": "AI 열기는 지속될까요, 데이터센터 반발에 속도가 꺾일까요?",
+            "resolution": "연말 결산에서도 낙관과 우려가 엇갈린다."
+          },
+          "sources": [
+            {
+              "name": "Honolulu Star-Advertiser",
+              "url": "https://www.staradvertiser.com/2026/12/29/breaking-news/ai-raced-ahead-in-2026-as-fears-and-data-center-backlash-grew/"
+            }
+          ],
+          "related": {
+            "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+            "type": "다름"
+          },
+          "topics": [
+            "AI",
+            "데이터센터",
+            "엔비디아",
+            "앤트로픽",
+            "오픈AI"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261228-1",
           "date": "2026.12.28",
@@ -37994,10 +38426,226 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.28",
-      "period": "2026.12.27 08:00 ~ 2026.12.28 08:00",
-      "updatedAt": "2026.12.28 08:00 KST",
+      "latestDate": "2026.12.31",
+      "period": "2026.12.30 08:00 ~ 2026.12.31 08:00",
+      "updatedAt": "2026.12.31 08:00 KST",
       "issues": [
+        {
+          "id": "cn-pol-20261231-1",
+          "date": "2026.12.31",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "중국 \"미 반도체 수출통제법 발효 시 단호히 반격\"…구체 조치는 미공개",
+          "summary": "중국 외교부와 상무부는 미국이 칩 수출통제 법안을 밀어붙이면 반드시 단호히 반격하겠다고 거듭 밝혔으나 구체 조치는 공개하지 않았다.",
+          "why": "미 의회가 통과시킨 법안이 중국에 대한 AI 칩·장비 수출을 크게 제한하기 때문이다.",
+          "soWhat": "희토류 수출 관리 강화나 최종사용자 심사 강화 같은 맞대응이 거론되며 미중 휴전이 흔들릴 수 있다.",
+          "context": {
+            "background": "미중은 무역 휴전을 2027년 7월까지 연장했고 중국은 추가 희토류 통제 시행을 보류해 왔다.",
+            "issueContext": "상무부는 12월 22일엔 조건부로, 12월 25일 트럼프의 서명 시사 이후엔 조건 없이 반격하겠다고 말했다.",
+            "coreQuestion": "중국의 반격은 희토류 카드일까요, 다른 수단일까요?",
+            "resolution": "아직 공식 반격 조치는 발표되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "搜狐",
+              "url": "https://www.sohu.com/a/1120279449_122571000"
+            }
+          ],
+          "related": {
+            "title": "美国芯片管制法案若通过，中国反制措施不只是稀土，选项还有很多",
+            "source": "网易订阅",
+            "url": "https://www.163.com/dy/article/LFAQ9A0C05567ZYH.html",
+            "type": "다름"
+          },
+          "topics": [
+            "수출통제",
+            "반도체",
+            "미중",
+            "희토류",
+            "상무부"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-pol-20261231-2",
+          "date": "2026.12.31",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "신화망 신년 논평 \"중국식 현대화의 새 기상\"…시진핑 신년사 앞두고",
+          "summary": "신화망은 신년 논평에서 올해 경제가 안정적으로 나아갔고 새 질적 생산력의 견인 역할이 커졌으며 15차 5개년계획이 순조롭게 출발했다고 평가했다.",
+          "why": "시진핑 국가주석이 31일 저녁 신년사를 발표하는 것에 맞춰 관영 매체가 한 해를 결산하기 때문이다.",
+          "soWhat": "신년사와 논평은 내년 정책 기조를 가늠하는 신호로 읽힌다.",
+          "context": {
+            "background": "신화망 논평은 2026년을 15차 5개년계획 좋은 출발의 해로 정리했다.",
+            "issueContext": "이 글은 관영 논평이어서 정부 입장을 반영한 평가이며 독립적 검증은 아니다.",
+            "coreQuestion": "신년사는 어떤 경제 기조를 내놓을까요?",
+            "resolution": "31일 저녁 7시 신년사가 방송될 예정이다."
+          },
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/politics/leaders/20261231/030ae556f7c044168f7a7406022f0f5a/c.html"
+            }
+          ],
+          "related": {
+            "title": "时政微观察丨重温习主席新年贺词，感悟欣欣向荣的中国",
+            "source": "中国网",
+            "url": "http://news.china.com.cn/2026-12/31/content_118833986.shtml",
+            "type": "유사"
+          },
+          "topics": [
+            "시진핑",
+            "5개년계획",
+            "신질생산력",
+            "경제정책",
+            "공산당"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-eco-20261231-1",
+          "date": "2026.12.31",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "중국 12월 공식 제조업 PMI 49.5…전월보다 0.1포인트 상승",
+          "summary": "국가통계국에 따르면 12월 제조업 PMI는 49.5%로 전월보다 0.1포인트 올랐고 기준선 50을 여전히 밑돌았다. 비제조업 지수는 50.0%다.",
+          "why": "내수와 제조업 회복세가 아직 약해 기준선을 넘지 못했기 때문이다.",
+          "soWhat": "제조업이 기준선 아래에 머물러 15차 5개년계획 첫해 경기 부양 압력이 커질 수 있다.",
+          "context": {
+            "background": "11월 제조업 PMI는 49.4%였고 시장 예상치는 49.5%였다.",
+            "issueContext": "대형 기업은 50.8%였지만 중형 48.1%, 소형 47.0%로 규모별 격차가 컸다.",
+            "coreQuestion": "제조업 PMI는 내년 초 기준선을 넘을까요?",
+            "resolution": "종합 PMI 산출지수는 50.4%로 0.4포인트 올랐다."
+          },
+          "sources": [
+            {
+              "name": "汇通财经",
+              "url": "https://news.fx678.com/202612310931082610.shtml"
+            }
+          ],
+          "related": {
+            "title": "国家统计局服务业调查中心首席统计师霍丽慧：12月份，综合PMI产出指数为50.4%，比上月上升0.4个百分点",
+            "source": "时事新闻",
+            "url": "https://shishixinwen.news/news/jin10/20261231093539159800",
+            "type": "다름"
+          },
+          "topics": [
+            "PMI",
+            "제조업",
+            "경기",
+            "통계",
+            "내수"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-eco-20261231-2",
+          "date": "2026.12.31",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "위안화 중간환율 6.6998…올해 약 4.6% 절상, 내년도 완만한 강세 전망",
+          "summary": "인민은행은 30일 달러·위안 중간환율을 6.6998위안으로 4bp 절상 고시했다. 중간환율은 연초 7.0230에서 약 4.6% 절상됐다.",
+          "why": "무역흑자 확대와 기업의 외화 매도 증가가 위안화 강세를 뒷받침했기 때문이다.",
+          "soWhat": "위안화 강세는 수출 가격 경쟁력에 부담이 되지만 수입물가와 자본 유입에는 유리하다.",
+          "context": {
+            "background": "연초 중간환율은 7.0230이었다.",
+            "issueContext": "21재경은 역내 환율 기준 연중 최고 절상폭을 약 5.1%로 집계해 산정 기준에 따라 수치가 다르다.",
+            "coreQuestion": "위안화 강세는 내년에도 이어질까요?",
+            "resolution": "30일 오후 4시 13분 역내 위안화는 6.6626으로 하루 0.14% 올랐다."
+          },
+          "sources": [
+            {
+              "name": "中新网",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757005.shtml"
+            }
+          ],
+          "related": {
+            "title": "人民币汇率年内升值约5.1%！2027年将继续温和升值",
+            "source": "21世纪经济报道",
+            "url": "https://m.21jingji.com/article/20261230/herald/aa00cd579b0ad9ecaf2a5745c82dbcb7.html",
+            "type": "유사"
+          },
+          "topics": [
+            "위안화",
+            "환율",
+            "인민은행",
+            "무역흑자",
+            "외환"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-oth-20261231-1",
+          "date": "2026.12.31",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "새해 앞두고 '연말 한파' 전국 강타…중앙기상대 한파 청색경보",
+          "summary": "중앙기상대는 30일 오전 8시부터 2027년 1월 3일까지 한파 청색경보를 발령했다. 31일부터 1월 2일까지 중동부 대부분 지역에 강한 한파가 닥칠 전망이다.",
+          "why": "강한 찬 공기가 북쪽에서 남쪽으로 확장하면서 기온이 급락하기 때문이다.",
+          "soWhat": "중동부 대부분이 6~8도, 일부는 16도 넘게 기온이 떨어져 교통과 난방 수요에 영향이 예상된다.",
+          "context": {
+            "background": "티베트 동부·남부와 동북 동부, 산둥반도에는 중~대설 또는 폭설이 예보됐다.",
+            "issueContext": "같은 날 오후 6시에는 짙은 안개 황색경보와 강풍 청색경보도 함께 발령됐다.",
+            "coreQuestion": "이번 한파는 연휴 교통과 에너지 수급에 어떤 영향을 줄까요?",
+            "resolution": "사람들은 방한과 방동에 유의하라는 당부가 이어졌다."
+          },
+          "sources": [
+            {
+              "name": "腾讯新闻",
+              "url": "https://news.qq.com/rain/a/20261230A0591U00"
+            }
+          ],
+          "related": {
+            "title": "添衣保暖！31日起寒潮影响中东部大部地区",
+            "source": "光明网",
+            "url": "https://m.gmw.cn/2026-12/29/content_1304599237.htm",
+            "type": "유사"
+          },
+          "topics": [
+            "한파",
+            "기상",
+            "폭설",
+            "기온",
+            "연휴"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-oth-20261231-2",
+          "date": "2026.12.31",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "중국 올해 우주 발사 99회로 사상 최다…상업발사 66회",
+          "summary": "국가항천국은 올해 중국의 우주 발사가 99회로 사상 최다를 기록했고 이 중 상업 발사가 66회, 해상 발사가 11회라고 밝혔다.",
+          "why": "상업 우주 기업이 늘고 해상 발사 능력이 갖춰지면서 발사 횟수가 늘었기 때문이다.",
+          "soWhat": "국가항천국은 2027년 발사가 100회를 넘을 것으로 내다보고 재사용 로켓과 중형·대형 로켓 개발에 속도를 내겠다고 밝혔다.",
+          "context": {
+            "background": "12월에는 창정 2호 병이 시창에서, 지에룽 3호가 산둥 하이양 해역에서 발사됐다.",
+            "issueContext": "12월 18일 싱허둥리의 즈선싱 1호 검증기가 수직 이착륙 회수 기술 검증을 마쳤다.",
+            "coreQuestion": "중국은 내년에 발사 100회를 넘길 수 있을까요?",
+            "resolution": "재사용 로켓 복용 비행과 중형 로켓 개발이 다음 과제로 꼽혔다."
+          },
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/tech/20261229/64db235cfd6543c4be229d5543c43b4e/c.html"
+            }
+          ],
+          "related": {
+            "title": "创新高 2026年中国航天发射次数达99次",
+            "source": "WAM(UAE 통신)",
+            "url": "https://www.wam.ae/zh/article/17lnafk-%E5%88%9B%E6%96%B0%E9%AB%98-2026%E5%B9%B4%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E6%AC%A1%E6%95%B0%E8%BE%BE99%E6%AC%A1",
+            "type": "유사"
+          },
+          "topics": [
+            "우주",
+            "발사",
+            "상업우주",
+            "재사용로켓",
+            "위성"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-eco-20261228-1",
           "date": "2026.12.28",
@@ -54834,10 +55482,226 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.28",
-      "period": "2026.12.27 08:00 ~ 2026.12.28 08:00",
-      "updatedAt": "2026.12.28 08:00 KST",
+      "latestDate": "2026.12.31",
+      "period": "2026.12.30 08:00 ~ 2026.12.31 08:00",
+      "updatedAt": "2026.12.31 08:00 KST",
       "issues": [
+        {
+          "id": "jp-pol-20261231-1",
+          "date": "2026.12.31",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "다카이치 총리, 쿠바 공격에 \"재류 일본인 전원 안전 확인\"…지지 여부는 유보",
+          "summary": "다카이치 총리는 미국의 쿠바 공격과 관련해 재류 일본인 약 40명 전원의 무사를 확인했다고 밝혔다. 미국 공격을 지지하는지는 \"추이를 주시하겠다\"고 했다.",
+          "why": "미군의 쿠바 공격으로 현지 일본인 안전 확보가 정부의 최우선 과제가 됐기 때문이다.",
+          "soWhat": "정부는 미국과의 동맹과 국제법 존중 사이에서 입장 표명을 신중히 이어갈 전망이다.",
+          "context": {
+            "background": "일본 정부는 주쿠바 대사관에 대책본부를, 외무성 중남미국에 연락실을 설치했다.",
+            "issueContext": "당초 약 50명으로 알려진 재류 일본인은 확인 결과 약 40명으로 정정됐다.",
+            "coreQuestion": "일본 정부는 끝까지 미국 공격에 대한 평가를 유보할까요?",
+            "resolution": "모테기 외무상은 29일 계속 상황을 주시하며 일본인 보호에 만전을 기하겠다고 밝혔다."
+          },
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122900276&g=pol&m=rss"
+            }
+          ],
+          "related": {
+            "title": "キューバに邦人５０人滞在、高市首相「安全確保を最優先」…攻撃を支持するかは「推移を注視する」",
+            "source": "読売新聞(Infoseek)",
+            "url": "https://news.infoseek.co.jp/article/yomiuri_20261228_gyt1t00326/",
+            "type": "유사"
+          },
+          "topics": [
+            "쿠바",
+            "다카이치",
+            "외교",
+            "미일관계",
+            "트럼프"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-pol-20261231-2",
+          "date": "2026.12.31",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "세키 문부과학상 사임, 후임에 다카시나 에미코…개각 내각 2번째 각료 사임",
+          "summary": "세키 요시히로 문부과학상이 정치자금 문제로 28일 사임했고 후임에 다카시나 에미코 전 후생노동부대신이 임명됐다. 다카이치 내각에서 두 번째 각료 사임이다.",
+          "why": "정치자금 파티에 관료를 참석시킨 문제로 야당 추궁을 받았고 1월 소집될 정기국회에 미칠 영향이 고려됐기 때문이다.",
+          "soWhat": "정기국회에서 정치와 돈 문제가 다시 쟁점이 되면서 정권의 임명 책임 논란이 커질 수 있다.",
+          "context": {
+            "background": "앞서 야나 가즈오 전 농림수산상이 사임했다.",
+            "issueContext": "참의원에서 여당이 소수인 상황이 이어져 정기국회에서 야당과 협의가 불가피하다.",
+            "coreQuestion": "다카이치 내각은 정치자금 논란을 수습하고 정기국회를 넘길 수 있을까요?",
+            "resolution": "다카시나 신임 장관은 28일 황궁 인증식을 거쳐 취임했다."
+          },
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800189&g=pol"
+            }
+          ],
+          "related": {
+            "title": "高市早苗首相「史上最低の総理」批判に激怒？高階氏を起用した裏事情",
+            "source": "ライブドアニュース",
+            "url": "https://news.livedoor.com/topics/detail/33188524",
+            "type": "다름"
+          },
+          "topics": [
+            "내각",
+            "정치자금",
+            "다카이치",
+            "자민당",
+            "인사"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261231-1",
+          "date": "2026.12.31",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "닛케이평균 대납회 304엔 상승한 61,060엔…연간 상승폭 사상 최대",
+          "summary": "30일 대납회에서 닛케이평균은 304.65엔 오른 61,060.46엔에 마감했다. 연간 상승폭은 1만720엔(21.3%)으로 사상 최대다.",
+          "why": "연말 한산한 거래 속에서도 해운 등에 매수가 들어왔기 때문이다.",
+          "soWhat": "연말 종가가 3년 연속 사상 최고를 경신해 새해 일본 증시의 출발점이 높아졌다.",
+          "context": {
+            "background": "전년 말 종가는 50,339엔이었다.",
+            "issueContext": "올해 종가 기준 최고치는 6월 25일의 72,366.34엔으로 이후 조정을 받았다.",
+            "coreQuestion": "새해 닛케이평균은 6만 엔대를 지킬까요?",
+            "resolution": "연말 종가로는 처음 6만 엔을 넘어섰다."
+          },
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOFL301BW0Q6A231C2000000/"
+            }
+          ],
+          "related": {
+            "title": "【見通し】株式明日の戦略ー大納会は売りをこなしてプラスで終了、2026年の日経平均は21％高",
+            "source": "外為どっとコム",
+            "url": "https://www.gaitame.com/media/entry/2026/12/31/034032",
+            "type": "다름"
+          },
+          "topics": [
+            "닛케이평균",
+            "증시",
+            "주가",
+            "니케이",
+            "일본"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20261231-2",
+          "date": "2026.12.31",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "엔화 162엔 안팎 약세 지속…개입 경계로 오후 한때 엔 매수",
+          "summary": "30일 도쿄 외환시장에서 엔은 1달러=162엔대 중반에서 거래됐고, 오후에는 개입 경계감 속에 한때 엔 매수가 강해졌다.",
+          "why": "정부·일본은행의 7월 말 개입 직전 저점인 163엔대 후반에 가까워지며 개입 경계가 커졌기 때문이다.",
+          "soWhat": "엔 약세가 이어지면 수입물가 부담이 커지고 정부의 환율 개입 가능성이 높아진다.",
+          "context": {
+            "background": "일본은행은 올해 6월, 9월, 12월 세 차례 금리를 올려 정책금리를 1.5% 정도로 끌어올렸다.",
+            "issueContext": "금리 인상에도 엔 약세가 해소되지 않았다.",
+            "coreQuestion": "정부는 새해에 환율 개입에 나설까요?",
+            "resolution": "연말 한산한 장에서 개입 경계감에 반응이 커졌다는 평가가 나왔다."
+          },
+          "sources": [
+            {
+              "name": "中日新聞",
+              "url": "https://www.chunichi.co.jp/article/1360118"
+            }
+          ],
+          "related": {
+            "title": "午後に一時円買い強まる＝東京為替概況 - 2026年12月30日15:05",
+            "source": "みんかぶ",
+            "url": "https://fx.minkabu.jp/news/388406",
+            "type": "유사"
+          },
+          "topics": [
+            "엔화",
+            "엔저",
+            "일본은행",
+            "금리",
+            "외환"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-oth-20261231-1",
+          "date": "2026.12.31",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "H3 로켓, 민간 이관·상업화 진척…2026년은 우주개발 변혁의 해",
+          "summary": "닛칸고교신문은 H3 로켓이 새 형태 발사와 민간 이관으로 상업화에 들어서면서 2026년이 우주개발 변혁의 해였다고 평가했다.",
+          "why": "H3가 민간 운영 단계로 넘어가며 상업 발사 수주가 늘고 있기 때문이다.",
+          "soWhat": "방위성 위성 등 H3 발사가 줄줄이 예정돼 있어 일본 우주 수송 능력이 시험대에 오른다.",
+          "context": {
+            "background": "JAXA는 22일 H3 12호기로 방위성 위성을 2027년 2월 27일 다네가시마에서 발사한다고 발표했다.",
+            "issueContext": "미국 플래닛의 위성도 2027년 말 H3로 발사될 예정이다.",
+            "coreQuestion": "H3는 상업 발사에서 경쟁력을 보일 수 있을까요?",
+            "resolution": "다음 발사는 2027년 1월 11일 H3 11호기로 예정돼 있다."
+          },
+          "sources": [
+            {
+              "name": "ニュースイッチ(日刊工業新聞社)",
+              "url": "https://newswitch.jp/p/51165"
+            }
+          ],
+          "related": {
+            "title": "H3ロケット12号機 防衛省の衛星2月27日打ち上げ 鹿児島",
+            "source": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261222de95791",
+            "type": "다름"
+          },
+          "topics": [
+            "H3",
+            "발사",
+            "우주",
+            "JAXA",
+            "로켓"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-oth-20261231-2",
+          "date": "2026.12.31",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "연말연시 귀성길 대설·항공편 영향 우려…30일 이후 북일본 주의",
+          "summary": "웨더뉴스는 30일 이후 북일본 항공편에 영향이 있을 수 있다고 전망했고, 일본기상협회는 연말연시 호쿠리쿠 지방의 대설에 주의를 당부했다.",
+          "why": "강한 한기가 일본해 쪽에 대설을 가져오는 겨울형 기압배치가 반복되기 때문이다.",
+          "soWhat": "귀성·여행객은 고속도로 통행금지와 항공·철도 운휴에 대비해 최신 정보를 확인해야 한다.",
+          "context": {
+            "background": "26일 홋카이도에서는 JR 488편이 운휴하고 귀가 곤란자가 발생했다.",
+            "issueContext": "예보는 12월 22일 전후에 발표된 것으로 실제 상황은 기상청 발표를 확인해야 한다.",
+            "coreQuestion": "연말연시 귀성길은 대설로 얼마나 차질을 빚을까요?",
+            "resolution": "1월 2~3일 귀경 시기에는 북일본 일본해 쪽에서 눈이 강해질 수 있다고 한다."
+          },
+          "sources": [
+            {
+              "name": "マイナビニュース",
+              "url": "https://news.mynavi.jp/article/20261222-5582944/"
+            }
+          ],
+          "related": {
+            "title": "北陸地方 年末年始は大雪のおそれ 年末年始の帰省やレジャーに影響も",
+            "source": "tenki.jp",
+            "url": "https://tenki.jp/forecaster/h_aoym/2026/12/22/41722.html",
+            "type": "유사"
+          },
+          "topics": [
+            "대설",
+            "기상",
+            "교통",
+            "귀성",
+            "항공"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-eco-20261228-1",
           "date": "2026.12.28",
