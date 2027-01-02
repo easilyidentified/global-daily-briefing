@@ -113,10 +113,118 @@
     "KR": {
       "countryName": "대한민국",
       "countryNameEn": "South Korea",
-      "latestDate": "2026.12.31",
-      "period": "2026.12.30 08:00 ~ 2026.12.31 08:00",
-      "updatedAt": "2026.12.31 08:00 KST",
+      "latestDate": "2027.01.02",
+      "period": "2027.01.01 08:00 ~ 2027.01.02 08:00",
+      "updatedAt": "2027.01.02 08:00 KST",
       "issues": [
+        {
+          "id": "kr-oth-20270102-1",
+          "date": "2027.01.02",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "최강 한파 몰아친 새해 첫날…폭설에 하늘·뱃길 막혀",
+          "summary": "새해 첫날 전국에 강추위와 눈이 몰아쳐 동파와 정전이 잇따랐다. 제주 항공편 52편이 결항했고 울릉도 여객선 운항이 전면 중단됐다.",
+          "why": "강한 한파와 폭설이 겹쳤기 때문이다.",
+          "soWhat": "한파가 이어지면 동파·정전 피해와 교통 차질이 더 늘 수 있다.",
+          "context": {
+            "background": "정미년 첫 해돋이 행사 일부가 추위와 강풍으로 취소·축소됐다.",
+            "issueContext": "서울과 전남 등에서 눈길 연쇄 추돌 사고가 났다.",
+            "coreQuestion": "새해 첫 한파의 피해는 연휴 동안 더 커질까요?",
+            "resolution": "큰 인명 피해는 보도되지 않았고 복구와 운항 재개가 이어지고 있다."
+          },
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/society/incident-accident/6405469"
+            }
+          ],
+          "related": {
+            "title": "최강 한파 몰아친 새해 첫날, 곳곳서 차량 추돌 사고",
+            "source": "세계일보",
+            "url": "https://www.segye.com/newsView/20270101506996",
+            "type": "유사"
+          },
+          "topics": [
+            "한파",
+            "폭설",
+            "동파",
+            "교통",
+            "항공"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-eco-20270102-1",
+          "date": "2027.01.02",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "2026년 수출 1조1931억 달러 사상 최대…반도체가 45% 차지",
+          "summary": "산업통상부는 지난해 연간 수출이 전년보다 68.2% 늘어난 1조1931억 달러로 역대 최대라고 밝혔다. 반도체 수출이 5342억 달러로 전체의 약 45%를 차지했다.",
+          "why": "반도체 수출이 급증하며 전체 수출을 끌어올렸기 때문이다.",
+          "soWhat": "반도체 의존이 더 깊어져 업황이 꺾이면 무역수지와 증시가 함께 흔들릴 수 있다.",
+          "context": {
+            "background": "한국은 지난해 연간 수출 1조 달러를 처음 넘겼다.",
+            "issueContext": "수출 호조가 반도체에 쏠려 다른 업종과 중소기업으로 퍼지지 않는다는 지적이 있다.",
+            "coreQuestion": "수출 호황의 온기는 반도체 밖으로 퍼질까요, 반도체에만 머물까요?",
+            "resolution": "연간 무역수지는 4048억 달러 흑자로 집계됐다."
+          },
+          "sources": [
+            {
+              "name": "데일리안",
+              "url": "https://www.dailian.co.kr/news/view/1734714/2026%EB%85%84-%EC%88%98%EC%B6%9C-1%EC%A1%B01931%EC%96%B5-%EB%8B%AC%EB%9F%AC-2027"
+            }
+          ],
+          "related": {
+            "title": "[한국은 지금] 2026년 기록적 수출 증대…중소기업 수익 개선에는 변화 없어",
+            "source": "VOA코리아",
+            "url": "https://www.voakorea.com/a/korea-export/8242739.html",
+            "type": "다름"
+          },
+          "topics": [
+            "수출",
+            "반도체",
+            "무역흑자",
+            "중소기업",
+            "통계"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "kr-pol-20270102-1",
+          "date": "2027.01.02",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "이재명 대통령 2027년 신년사 “양극화는 구조적 재난…민생 역전”",
+          "summary": "이재명 대통령이 1일 신년사에서 양극화 극복을 새해 국정의 최우선 과제로 제시했다. 주거·일자리·서민금융을 3대 민생 과제로 꼽았다.",
+          "why": "집권 2년 차를 맞아 국정 기조를 민생과 양극화 해소로 분명히 하려는 것이다.",
+          "soWhat": "부동산 감독과 불공정거래 근절 등 후속 입법과 정책이 올해 국회 논의의 중심에 오를 수 있다.",
+          "context": {
+            "background": "지난해 국정 운영과 정국 대치 속에 새해를 맞았다.",
+            "issueContext": "대통령은 통합·포용의 정치를 강조했지만 야당은 반성이 없다고 반발했다.",
+            "coreQuestion": "신년사의 양극화 대책은 정쟁을 넘어 입법으로 이어질 수 있을까요?",
+            "resolution": "신년사는 발표됐고 구체적 입법 논의는 이제 시작 단계다."
+          },
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202701010501332038"
+            }
+          ],
+          "related": {
+            "title": "국힘, 李대통령 신년사에 “반성 없는 자화자찬·자기모순”",
+            "source": "세계일보",
+            "url": "https://www.segye.com/newsView/20270101507275",
+            "type": "반박"
+          },
+          "topics": [
+            "신년사",
+            "양극화",
+            "이재명",
+            "국민의힘",
+            "민생"
+          ],
+          "review": "pending"
+        },
         {
           "id": "kr-pol-20261231-1",
           "date": "2026.12.31",
@@ -19651,10 +19759,82 @@
     "US": {
       "countryName": "미국",
       "countryNameEn": "United States",
-      "latestDate": "2026.12.31",
-      "period": "2026.12.30 08:00 ~ 2026.12.31 08:00",
-      "updatedAt": "2026.12.31 08:00 KST",
+      "latestDate": "2027.01.02",
+      "period": "2027.01.01 08:00 ~ 2027.01.02 08:00",
+      "updatedAt": "2027.01.02 08:00 KST",
       "issues": [
+        {
+          "id": "us-eco-20270102-1",
+          "date": "2027.01.02",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "미국 증시 2026년 마감…S&P500 연 6% 상승, 유가 급등 속 4일 연속 하락",
+          "summary": "S&P500은 지난해 6.14%, 나스닥은 5.38%, 다우는 3.03% 올라 2022년 이후 가장 작은 연간 상승폭을 기록했다. 마지막 거래일에는 이란 공습 우려로 유가가 급등하며 지수가 하락했다.",
+          "why": "이란 추가 공습 보도로 브렌트유가 급등하고 장기금리가 높아졌기 때문이다.",
+          "soWhat": "유가와 금리 부담이 이어지면 올해 증시 변동성이 커질 수 있다.",
+          "context": {
+            "background": "이란 전쟁이 지난 2월 시작된 뒤 유가가 치솟았고 연준은 두 차례 금리를 올렸다.",
+            "issueContext": "10년물 국채금리는 5.2% 안팎으로 1999년 이후 최고 수준의 연말 종가를 기록했다.",
+            "coreQuestion": "높은 유가와 금리 속에서 증시는 올해 상승을 이어갈 수 있을까요?",
+            "resolution": "지수는 4년 연속 연간 상승으로 마감했다."
+          },
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+            }
+          ],
+          "related": {
+            "title": "Oil jumps 5.90% on Iran strike fears, the ten-year yield tops 5.21%, and the S&P 500 closes out 2026 with a fourth straight loss",
+            "source": "The Wall Street Republic",
+            "url": "https://thewallstreetrepublic.substack.com/p/oil-jumps-590-on-iran-strike-fears",
+            "type": "다름"
+          },
+          "topics": [
+            "증시",
+            "유가",
+            "국채금리",
+            "연준",
+            "이란전쟁"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "us-pol-20270102-1",
+          "date": "2027.01.02",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "미국·이스라엘, 이란에 새 공습…지도부와 화학무기 의심 시설 겨냥",
+          "summary": "미국과 이스라엘이 1일 이란 지도부와 군사·의심 무기 시설을 겨냥한 새 공습을 시작했다. 이란은 이스라엘을 향해 탄도미사일로 보복했다.",
+          "why": "트럼프 대통령은 이란의 노골적인 도발을 공습의 이유로 들었다.",
+          "soWhat": "전쟁이 다시 확대되며 유가와 중동 정세, 미 의회의 전쟁권한 공방이 커질 수 있다.",
+          "context": {
+            "background": "미국과 이란의 전쟁은 지난 2월 시작돼 약 10개월째 이어지고 있다.",
+            "issueContext": "이란 최고지도자의 상태 등 세부 내용은 확인되지 않았다.",
+            "coreQuestion": "이번 공습은 전쟁의 확전일까요, 제한적 타격일까요?",
+            "resolution": "양측의 공방이 계속돼 상황은 정리되지 않았다."
+          },
+          "sources": [
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+            }
+          ],
+          "related": {
+            "title": "Democrats, poised for new power, slam fresh Iran strikes",
+            "source": "Axios",
+            "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
+            "type": "반박"
+          },
+          "topics": [
+            "이란",
+            "이란전쟁",
+            "이스라엘",
+            "트럼프",
+            "중동"
+          ],
+          "review": "pending"
+        },
         {
           "id": "us-pol-20261231-1",
           "date": "2026.12.31",
@@ -38426,10 +38606,82 @@
     "CN": {
       "countryName": "중국",
       "countryNameEn": "China",
-      "latestDate": "2026.12.31",
-      "period": "2026.12.30 08:00 ~ 2026.12.31 08:00",
-      "updatedAt": "2026.12.31 08:00 KST",
+      "latestDate": "2027.01.02",
+      "period": "2027.01.01 08:00 ~ 2027.01.02 08:00",
+      "updatedAt": "2027.01.02 08:00 KST",
       "issues": [
+        {
+          "id": "cn-eco-20270102-1",
+          "date": "2027.01.02",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "12월 제조업 PMI 49.5%…한 달 새 0.1%p 올랐지만 여전히 기준선 아래",
+          "summary": "국가통계국은 12월 제조업 PMI가 49.5%로 전월보다 0.1%p 올랐다고 밝혔다. 신규주문 지수는 49.3%로 내렸고 대형 기업만 50.8%로 확장 구간에 들었다.",
+          "why": "수요가 약한 가운데 중소기업 경기가 위축된 영향이다.",
+          "soWhat": "내수 부진과 낮은 가격 지표가 이어지면 올해 경기 부양 압력이 커질 수 있다.",
+          "context": {
+            "background": "중국 제조업 PMI는 기준선 50 아래에 머물러 왔다.",
+            "issueContext": "출고가격 지수는 45.2%로 물가 하방 압력이 나타났다.",
+            "coreQuestion": "PMI 반등 조짐은 경기 회복의 신호일까요, 일시적 반등일까요?",
+            "resolution": "비제조업 활동지수는 50.0%, 종합 PMI 산출지수는 50.4%였다."
+          },
+          "sources": [
+            {
+              "name": "국가통계국",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html"
+            }
+          ],
+          "related": {
+            "title": "国家统计局：12月制造业PMI为49.5% 比上月上升0.1个百分点",
+            "source": "智通财经(Investing.com)",
+            "url": "https://cn.investing.com/news/stock-market-news/article-3733133",
+            "type": "유사"
+          },
+          "topics": [
+            "PMI",
+            "제조업",
+            "경기",
+            "물가",
+            "내수"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "cn-pol-20270102-1",
+          "date": "2027.01.02",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "시진핑 2027년 신년사…“십오오 개막의 해”, 올해 당 21차 당대회",
+          "summary": "시진핑 주석이 신년사에서 2026년 GDP가 약 148조 위안이라며 경제가 풍랑 속에서도 버텼다고 자평했다. 올해 당 21차 당대회와 인민군 100주년을 예고했다.",
+          "why": "집권 기조와 경제 성과를 내세워 새해 정치 일정을 앞두고 자신감을 보이려는 것이다.",
+          "soWhat": "당대회를 앞두고 경제·민생 메시지와 대외 기조가 한층 강조될 수 있다.",
+          "context": {
+            "background": "지난해는 15차 5개년 계획의 첫해였다.",
+            "issueContext": "신년사는 취업·의료·양로·보육 등 민생과 AI, 글로벌 에너지 충격 대응도 언급했다.",
+            "coreQuestion": "신년사의 자신감은 올해 실제 경기 회복으로 이어질까요?",
+            "resolution": "신년사는 12월 31일 밤 발표됐고 공식 전문이 공개됐다."
+          },
+          "sources": [
+            {
+              "name": "인민망",
+              "url": "http://politics.people.com.cn/n1/2027/0101/c1024-40861688.html"
+            }
+          ],
+          "related": {
+            "title": "Xi's New Year Speech: Stability at Home, a Bigger Role Abroad",
+            "source": "George Chen (Substack)",
+            "url": "https://georgechen.substack.com/p/xis-new-year-speech-stability-at",
+            "type": "유사"
+          },
+          "topics": [
+            "시진핑",
+            "5개년계획",
+            "GDP",
+            "당대회",
+            "공산당"
+          ],
+          "review": "pending"
+        },
         {
           "id": "cn-pol-20261231-1",
           "date": "2026.12.31",
@@ -55482,10 +55734,118 @@
     "JP": {
       "countryName": "일본",
       "countryNameEn": "Japan",
-      "latestDate": "2026.12.31",
-      "period": "2026.12.30 08:00 ~ 2026.12.31 08:00",
-      "updatedAt": "2026.12.31 08:00 KST",
+      "latestDate": "2027.01.02",
+      "period": "2027.01.01 08:00 ~ 2027.01.02 08:00",
+      "updatedAt": "2027.01.02 08:00 KST",
       "issues": [
+        {
+          "id": "jp-oth-20270102-1",
+          "date": "2027.01.02",
+          "category": "other",
+          "categoryLabel": "기타",
+          "title": "노토반도 지진 3년…피해자 절반 이상 “복구·부흥 실감 못 해”",
+          "summary": "노토반도 지진 발생 3년을 맞아 NHK 설문에서 피해자의 절반 이상이 복구·부흥이 진행되고 있다고 느끼지 못한다고 답했다. 지금도 많은 주민이 임시주택에서 생활한다.",
+          "why": "주택 재건과 생활 기반 복구가 더디기 때문이다.",
+          "soWhat": "장기 임시주택 생활이 이어지면 인구 유출과 고령 주민의 부담이 커질 수 있다.",
+          "context": {
+            "background": "지진은 2024년 1월 1일 발생해 최대 진도 7을 기록했다.",
+            "issueContext": "피해 지역의 주택 재건 속도가 현안이다.",
+            "coreQuestion": "노토의 부흥은 주민이 체감할 만큼 빨라질 수 있을까요?",
+            "resolution": "추모식이 열렸고 NHK는 8일 부흥 현황 특집을 예고했다."
+          },
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20270101de00141"
+            }
+          ],
+          "related": {
+            "title": "「能登半島地震」から3年 被災地の今と、私たちにできること",
+            "source": "tenki.jp",
+            "url": "https://tenki.jp/suppl/gureweather_46/2027/01/01/32866.html",
+            "type": "유사"
+          },
+          "topics": [
+            "지진",
+            "재난",
+            "복구",
+            "임시주택",
+            "부흥"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-eco-20270102-1",
+          "date": "2027.01.02",
+          "category": "economy",
+          "categoryLabel": "경제",
+          "title": "2027년 닛케이평균 전망…7만 엔대 회복 노릴까, 4일 대발회 주목",
+          "summary": "증권사들은 올해 닛케이평균이 7만 엔대를 다시 노릴 수 있다고 본다. 올해 첫 거래일인 대발회는 4일이고 노무라는 연말 6만6000엔을 예상한다.",
+          "why": "비AI 업종으로 이익 성장이 퍼질 것이란 기대가 반영돼 있다.",
+          "soWhat": "미국 증시와 엔 환율, 8일 미 고용통계가 올해 초 흐름을 좌우할 수 있다.",
+          "context": {
+            "background": "닛케이평균은 지난해 약 2할 올랐고 6월 고점은 7만2366엔이었다.",
+            "issueContext": "증권사 전망은 6만6000엔에서 8만 엔까지 엇갈린다.",
+            "coreQuestion": "닛케이평균은 올해 6월 고점을 넘을 수 있을까요?",
+            "resolution": "대발회는 아직 열리지 않았다."
+          },
+          "sources": [
+            {
+              "name": "외환닷컴 Market NEXT",
+              "url": "https://www.gaitame.com/media/entry/2027/01/01/070000"
+            }
+          ],
+          "related": {
+            "title": "日経平均7万円台回復にらむ 2027年の証券各社予想、非AIで利益成長",
+            "source": "닛케이",
+            "url": "https://www.nikkei.com/article/DGXZQOUB263E20W6A121C2000000/",
+            "type": "유사"
+          },
+          "topics": [
+            "닛케이평균",
+            "증시",
+            "엔화",
+            "전망",
+            "투자"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "jp-pol-20270102-1",
+          "date": "2027.01.02",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "title": "다카이치 총리 신년 소감 “책임 있는 적극재정 원년”",
+          "summary": "다카이치 총리가 1일 연두 소감에서 올해를 ‘책임 있는 적극재정의 원년’으로 규정하고 물가 대책을 이어가겠다고 밝혔다. 4월부터 식료품 소비세 감면 등을 시행하겠다는 방침도 다시 확인했다.",
+          "why": "물가 상승에 대한 국민 불안을 정책 기대로 바꾸려는 것이다.",
+          "soWhat": "재정 확대 기조가 이어지면 환율과 금리, 재정 건전성 논쟁이 커질 수 있다.",
+          "context": {
+            "background": "총리는 지난해 안보 3문서 개정과 민관 투자 촉진을 성과로 꼽았다.",
+            "issueContext": "온라인에서는 엔저·물가 대책이 우선이라는 반응이 나왔다.",
+            "coreQuestion": "적극재정은 물가 안정으로 이어질까요, 재정 부담만 키울까요?",
+            "resolution": "신년 소감은 발표됐고 노토 지역 방문 계획도 알려졌다."
+          },
+          "sources": [
+            {
+              "name": "닛케이",
+              "url": "https://www.nikkei.com/article/DGXZQOUA24AFB0U6A221C2000000/"
+            }
+          ],
+          "related": {
+            "title": "高市首相が2027年年頭所感を発表 積極的外交を最優先、ネット「円安・物価高対策、外国人対策が先だろう」",
+            "source": "NEWS OBSERVATORY JAPAN",
+            "url": "https://news-geispo.2chblog.jp/archives/2027-takaichi-new-year-policy/1086855730.html",
+            "type": "반박"
+          },
+          "topics": [
+            "다카이치",
+            "재정",
+            "물가",
+            "소비세",
+            "엔저"
+          ],
+          "review": "pending"
+        },
         {
           "id": "jp-pol-20261231-1",
           "date": "2026.12.31",
